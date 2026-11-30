@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "fetched_at": "2026-11-29T19:15:14.267Z",
+  "fetched_at": "2026-11-30T01:26:29.807Z",
   "summary": {
     "as_of": "2026-11-29",
-    "units": 240,
+    "units": 242,
     "active": 37,
     "ready": 46,
-    "notice": 7,
+    "notice": 8,
     "at_risk": 35,
     "unscheduled": 33,
-    "accruing": 16807.74,
+    "accruing": 16976.75,
     "avg_days_open": 51,
     "revenue_at_risk": 1696.07
   },
@@ -3738,8 +3738,8 @@
       "cost": {
         "code": "tc68-B41",
         "labor": 44.01,
-        "materials": 1143.7,
-        "total": 1187.71,
+        "materials": 1312.71,
+        "total": 1356.72,
         "estimate": 5523.22,
         "laborEntries": [
           {
@@ -3752,8 +3752,22 @@
         ],
         "materialEntries": [
           {
+            "d": "2026-11-23",
+            "amt": 73.43,
+            "cat": "Turn",
+            "ln": "mitchell",
+            "src": "ramp"
+          },
+          {
             "d": "2026-11-17",
             "amt": 1143.7,
+            "cat": "Turn",
+            "ln": "mitchell",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-11-13",
+            "amt": 95.58,
             "cat": "Turn",
             "ln": "mitchell",
             "src": "ramp"
@@ -20724,6 +20738,131 @@
       "status": "complete"
     },
     {
+      "key": "kn47|l207",
+      "prop": "kn47",
+      "unit": "L207",
+      "at_risk": [],
+      "property_name": "kn47 K1",
+      "city": "Kennewick",
+      "addr": "4711 W Metaline Avenue L207 Kennewick, WA 99336",
+      "unit_id": 974,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2027-02-20",
+      "available_on": "2027-03-12",
+      "ready_on": "2027-03-12",
+      "target_date": "2027-03-12",
+      "next_move_in": null,
+      "rent": "931.00",
+      "bed_bath": "1/1.00",
+      "sqft": 600,
+      "region": "Tri-Cities",
+      "pm": {
+        "projId": 190203,
+        "name": "Turn - 4711 W Metaline Avenue UNIT L207",
+        "status": "COMPLETE",
+        "done": 10,
+        "total": 10,
+        "first_appt": "2025-10-29",
+        "final_walk": "2025-11-10",
+        "final_walk_done": "2025-11-12",
+        "completed_date": "2025-11-14",
+        "due": "2025-11-18",
+        "next_task": null,
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "kn47-k1-L207",
+        "labor": 421.59,
+        "materials": 1030.8,
+        "total": 1452.39,
+        "estimate": 0,
+        "laborEntries": [
+          {
+            "d": "2026-02-11",
+            "emp": "Ryan G. Robson",
+            "hrs": 0.77,
+            "cost": 17.71,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-30",
+            "emp": "Ryan G. Robson",
+            "hrs": 8.88,
+            "cost": 204.24,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-29",
+            "emp": "Ryan G. Robson",
+            "hrs": 8.68,
+            "cost": 199.64,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2025-11-11",
+            "amt": 350,
+            "cat": "Turn",
+            "ln": "montiel",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-30",
+            "amt": 11.95,
+            "cat": "Turn",
+            "ln": "robson",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-29",
+            "amt": 274.07,
+            "cat": "Turn",
+            "ln": "robson",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-29",
+            "amt": 32.61,
+            "cat": "Turn",
+            "ln": "robson",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-28",
+            "amt": 96.79,
+            "cat": "Turn",
+            "ln": "saldana",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-28",
+            "amt": 68.99,
+            "cat": "Turn",
+            "ln": "saldana",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-07-22",
+            "amt": 196.39,
+            "cat": "Turn",
+            "ln": "saldana",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2025-11-12",
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": -465,
+      "status": "complete"
+    },
+    {
       "key": "kn47|m202",
       "prop": "kn47",
       "unit": "M202",
@@ -27444,6 +27583,69 @@
       "days_elapsed": null,
       "days_to_turn": null,
       "status": "complete"
+    },
+    {
+      "key": "ps25|a5",
+      "prop": "ps25",
+      "unit": "A5",
+      "at_risk": [],
+      "property_name": "ps25",
+      "city": "Pasco",
+      "addr": "2524 W Sylvester St. - A5 Pasco, WA 99301",
+      "unit_id": 363,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2027-02-28",
+      "available_on": "2027-03-20",
+      "ready_on": "2027-03-20",
+      "target_date": "2027-03-20",
+      "next_move_in": null,
+      "rent": "1395.00",
+      "bed_bath": "2/1.00",
+      "sqft": 811,
+      "region": "Tri-Cities",
+      "pm": {
+        "projId": 155937,
+        "name": "Turn - 2524 W Sylvester St. - A5 UNIT A5",
+        "status": "COMPLETE",
+        "done": 7,
+        "total": 7,
+        "first_appt": null,
+        "final_walk": null,
+        "final_walk_done": null,
+        "completed_date": "2025-03-10",
+        "due": "2026-11-04",
+        "next_task": {
+          "date": "2026-10-12",
+          "task": "maintenance"
+        },
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "ps25-A5",
+        "labor": 0,
+        "materials": 697.23,
+        "total": 697.23,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": [
+          {
+            "d": "2025-07-15",
+            "amt": 697.23,
+            "cat": "Turn",
+            "ln": "saldana",
+            "src": "ramp"
+          }
+        ]
+      },
+      "stage": "Maintenance",
+      "stage_ord": 3,
+      "days_elapsed": 0,
+      "days_to_turn": null,
+      "status": "notice"
     },
     {
       "key": "ps25|a6",
@@ -36182,8 +36384,8 @@
       "cost": {
         "code": "tc68-A11",
         "labor": 397.44,
-        "materials": 1092,
-        "total": 1489.44,
+        "materials": 1120.24,
+        "total": 1517.68,
         "estimate": 0,
         "laborEntries": [
           {
@@ -36247,6 +36449,20 @@
           {
             "d": "2026-11-25",
             "amt": 55.24,
+            "cat": "Turn",
+            "ln": "mitchell",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-11-25",
+            "amt": 23.74,
+            "cat": "Turn",
+            "ln": "mitchell",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-11-25",
+            "amt": 4.5,
             "cat": "Turn",
             "ln": "mitchell",
             "src": "ramp"
