@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T23:34:14.743Z",
+  "fetched_at": "2026-12-01T12:15:43.415Z",
   "units": {
     "6": {
       "moveOut": "2026-08-19",
@@ -42,13 +42,6 @@
       "prop": "a210",
       "unit": "8",
       "city": "Spokane Valley"
-    },
-    "177": {
-      "moveOut": "2026-07-28",
-      "status": "Vacant-Rented",
-      "prop": "b101",
-      "unit": "14",
-      "city": "Spokane"
     },
     "179": {
       "moveOut": "2026-07-08",
@@ -381,7 +374,7 @@
     },
     "510": {
       "moveOut": "2026-11-30",
-      "status": "Notice-Unrented",
+      "status": "Vacant-Unrented",
       "prop": "h731",
       "unit": "737 C",
       "city": "Spokane"
@@ -423,7 +416,7 @@
     },
     "562": {
       "moveOut": "2026-11-30",
-      "status": "Notice-Unrented",
+      "status": "Vacant-Unrented",
       "prop": "rl16",
       "unit": "C01",
       "city": "Richland"
@@ -440,13 +433,6 @@
       "status": "Vacant-Unrented",
       "prop": "rl16",
       "unit": "C24",
-      "city": "Richland"
-    },
-    "589": {
-      "moveOut": "2026-08-31",
-      "status": "Vacant-Unrented",
-      "prop": "rl16",
-      "unit": "D04",
       "city": "Richland"
     },
     "599": {
@@ -598,7 +584,7 @@
     },
     "797": {
       "moveOut": "2026-11-30",
-      "status": "Notice-Unrented",
+      "status": "Vacant-Unrented",
       "prop": "v202",
       "unit": "11",
       "city": "Spokane Valley"
@@ -640,7 +626,7 @@
     },
     "878": {
       "moveOut": "2026-11-30",
-      "status": "Notice-Unrented",
+      "status": "Vacant-Unrented",
       "prop": "kn47 K1",
       "unit": "D208",
       "city": "Kennewick"
@@ -675,7 +661,7 @@
     },
     "931": {
       "moveOut": "2026-11-30",
-      "status": "Notice-Unrented",
+      "status": "Vacant-Unrented",
       "prop": "kn47 K1",
       "unit": "H205",
       "city": "Kennewick"
@@ -713,13 +699,6 @@
       "status": "Vacant-Unrented",
       "prop": "kn47 K1",
       "unit": "M208",
-      "city": "Kennewick"
-    },
-    "995": {
-      "moveOut": "2026-07-31",
-      "status": "Vacant-Rented",
-      "prop": "kn47 K2",
-      "unit": "A104",
       "city": "Kennewick"
     },
     "996": {
@@ -895,13 +874,6 @@
       "status": "Notice-Unrented",
       "prop": "tc68",
       "unit": "C77",
-      "city": "Tacoma"
-    },
-    "1242": {
-      "moveOut": "2026-08-31",
-      "status": "Vacant-Rented",
-      "prop": "tc68",
-      "unit": "D093",
       "city": "Tacoma"
     },
     "1246": {
@@ -1109,62 +1081,6 @@
     }
   },
   "changes": [
-    {
-      "date": "2026-10-01",
-      "type": "moveout_removed",
-      "unit_id": "660",
-      "prop": "s129",
-      "unit": "9",
-      "city": "Spokane Valley",
-      "from": "2026-08-30",
-      "was_status": "Vacant-Rented"
-    },
-    {
-      "date": "2026-10-01",
-      "type": "moveout_new",
-      "unit_id": "260",
-      "prop": "m405",
-      "unit": "15",
-      "city": "Spokane",
-      "to": "2026-09-30"
-    },
-    {
-      "date": "2026-10-01",
-      "type": "moveout_new",
-      "unit_id": "441",
-      "prop": "w226",
-      "unit": "8",
-      "city": "Spokane",
-      "to": "2026-09-30"
-    },
-    {
-      "date": "2026-10-01",
-      "type": "moveout_new",
-      "unit_id": "350",
-      "prop": "k104- LeFevre",
-      "unit": "107-6",
-      "city": "Medical Lake",
-      "to": "2026-09-30"
-    },
-    {
-      "date": "2026-10-01",
-      "type": "moveout_new",
-      "unit_id": "454",
-      "prop": "w117",
-      "unit": "11",
-      "city": "Spokane",
-      "to": "2026-09-14"
-    },
-    {
-      "date": "2026-10-01",
-      "type": "moveout_changed",
-      "unit_id": "1078",
-      "prop": "kn47-k3",
-      "unit": "K203",
-      "city": "Kennewick",
-      "from": "2026-10-05",
-      "to": "2026-09-30"
-    },
     {
       "date": "2026-10-02",
       "type": "moveout_new",
@@ -2767,6 +2683,46 @@
       "unit": "B54",
       "city": "Tacoma",
       "from": null,
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "moveout_removed",
+      "unit_id": "177",
+      "prop": "b101",
+      "unit": "14",
+      "city": "Spokane",
+      "from": "2026-07-28",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "moveout_removed",
+      "unit_id": "589",
+      "prop": "rl16",
+      "unit": "D04",
+      "city": "Richland",
+      "from": "2026-08-31",
+      "was_status": "Vacant-Unrented"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "moveout_removed",
+      "unit_id": "995",
+      "prop": "kn47 K2",
+      "unit": "A104",
+      "city": "Kennewick",
+      "from": "2026-07-31",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "moveout_removed",
+      "unit_id": "1242",
+      "prop": "tc68",
+      "unit": "D093",
+      "city": "Tacoma",
+      "from": "2026-08-31",
       "was_status": "Vacant-Rented"
     }
   ]
