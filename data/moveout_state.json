@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T13:27:10.368Z",
+  "fetched_at": "2026-12-04T08:20:31.732Z",
   "units": {
     "6": {
       "moveOut": "2026-08-19",
@@ -45,7 +45,7 @@
     },
     "179": {
       "moveOut": "2026-07-08",
-      "status": "Vacant-Unrented",
+      "status": "Vacant-Rented",
       "prop": "b101",
       "unit": "16",
       "city": "Spokane"
@@ -262,7 +262,7 @@
     },
     "403": {
       "moveOut": "2026-09-30",
-      "status": "Vacant-Unrented",
+      "status": "Vacant-Rented",
       "prop": "ps17",
       "unit": "A1",
       "city": "Pasco"
@@ -314,13 +314,6 @@
       "status": "Notice-Unrented",
       "prop": "w226",
       "unit": "2",
-      "city": "Spokane"
-    },
-    "440": {
-      "moveOut": "2026-08-12",
-      "status": "Vacant-Rented",
-      "prop": "w226",
-      "unit": "7",
       "city": "Spokane"
     },
     "441": {
@@ -426,6 +419,13 @@
       "status": "Vacant-Unrented",
       "prop": "rl16",
       "unit": "C01",
+      "city": "Richland"
+    },
+    "581": {
+      "moveOut": "2026-09-30",
+      "status": "Vacant-Unrented",
+      "prop": "rl16",
+      "unit": "C20",
       "city": "Richland"
     },
     "584": {
@@ -855,13 +855,6 @@
       "unit": "B33",
       "city": "Tacoma"
     },
-    "1186": {
-      "moveOut": "2026-09-30",
-      "status": "Vacant-Rented",
-      "prop": "tc68",
-      "unit": "B37",
-      "city": "Tacoma"
-    },
     "1190": {
       "moveOut": "2026-10-07",
       "status": "Vacant-Unrented",
@@ -881,13 +874,6 @@
       "status": "Vacant-Unrented",
       "prop": "tc68",
       "unit": "B54",
-      "city": "Tacoma"
-    },
-    "1206": {
-      "moveOut": "2026-08-05",
-      "status": "Vacant-Rented",
-      "prop": "tc68",
-      "unit": "B57",
       "city": "Tacoma"
     },
     "1207": {
@@ -930,13 +916,6 @@
       "status": "Notice-Unrented",
       "prop": "c702",
       "unit": "A202",
-      "city": "Spokane"
-    },
-    "1279": {
-      "moveOut": null,
-      "status": "Vacant-Rented",
-      "prop": "c702",
-      "unit": "A203",
       "city": "Spokane"
     },
     "1303": {
@@ -1116,25 +1095,6 @@
     }
   },
   "changes": [
-    {
-      "date": "2026-10-04",
-      "type": "moveout_removed",
-      "unit_id": "401",
-      "prop": "ps25",
-      "unit": "F43",
-      "city": "Pasco",
-      "from": "2026-06-30",
-      "was_status": "Vacant-Rented"
-    },
-    {
-      "date": "2026-10-04",
-      "type": "moveout_new",
-      "unit_id": "1164",
-      "prop": "tc68",
-      "unit": "A15",
-      "city": "Tacoma",
-      "to": "2026-10-04"
-    },
     {
       "date": "2026-10-05",
       "type": "moveout_new",
@@ -2795,6 +2755,55 @@
       "city": "Spokane",
       "from": "2026-11-18",
       "was_status": "Vacant-Unrented"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "moveout_new",
+      "unit_id": "581",
+      "prop": "rl16",
+      "unit": "C20",
+      "city": "Richland",
+      "to": "2026-09-30"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "moveout_removed",
+      "unit_id": "440",
+      "prop": "w226",
+      "unit": "7",
+      "city": "Spokane",
+      "from": "2026-08-12",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "moveout_removed",
+      "unit_id": "1186",
+      "prop": "tc68",
+      "unit": "B37",
+      "city": "Tacoma",
+      "from": "2026-09-30",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "moveout_removed",
+      "unit_id": "1206",
+      "prop": "tc68",
+      "unit": "B57",
+      "city": "Tacoma",
+      "from": "2026-08-05",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "moveout_removed",
+      "unit_id": "1279",
+      "prop": "c702",
+      "unit": "A203",
+      "city": "Spokane",
+      "from": null,
+      "was_status": "Vacant-Rented"
     }
   ]
 }
