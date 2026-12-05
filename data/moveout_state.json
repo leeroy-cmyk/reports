@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T07:48:03.413Z",
+  "fetched_at": "2026-12-05T16:52:21.865Z",
   "units": {
     "6": {
       "moveOut": "2026-08-19",
@@ -927,7 +927,7 @@
     },
     "1226": {
       "moveOut": "2026-12-04",
-      "status": "Notice-Unrented",
+      "status": "Vacant-Unrented",
       "prop": "tc68",
       "unit": "C77",
       "city": "Tacoma"
@@ -945,13 +945,6 @@
       "prop": "tc68",
       "unit": "D100",
       "city": "Tacoma"
-    },
-    "1273": {
-      "moveOut": "2026-07-31",
-      "status": "Vacant-Rented",
-      "prop": "c702",
-      "unit": "A103",
-      "city": "Spokane"
     },
     "1278": {
       "moveOut": "2026-12-30",
@@ -2861,6 +2854,16 @@
       "unit": "G101",
       "city": "Kennewick",
       "to": "2026-12-31"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "moveout_removed",
+      "unit_id": "1273",
+      "prop": "c702",
+      "unit": "A103",
+      "city": "Spokane",
+      "from": "2026-07-31",
+      "was_status": "Vacant-Rented"
     }
   ]
 }
