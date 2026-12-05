@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-04T17:17:56.702Z",
+  "fetched_at": "2026-12-05T00:02:26.522Z",
   "summary": {
     "as_of": "2026-12-04",
     "units": 244,
@@ -9,7 +9,7 @@
     "notice": 9,
     "at_risk": 29,
     "unscheduled": 29,
-    "accruing": 15392.73,
+    "accruing": 15740.9,
     "avg_days_open": 56,
     "revenue_at_risk": 1432.9
   },
@@ -353,8 +353,8 @@
       "cost": {
         "code": "v202-4",
         "labor": 876.25,
-        "materials": 793.64,
-        "total": 1669.89,
+        "materials": 817.18,
+        "total": 1693.43,
         "estimate": 0,
         "laborEntries": [
           {
@@ -492,6 +492,13 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-04",
+            "amt": 23.54,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-03",
             "amt": 31.42,
@@ -1179,11 +1186,18 @@
       "cost": {
         "code": "c702-C207",
         "labor": 0,
-        "materials": 1138.63,
-        "total": 1138.63,
+        "materials": 1212.76,
+        "total": 1212.76,
         "estimate": 5183.74,
         "laborEntries": [],
         "materialEntries": [
+          {
+            "d": "2026-12-04",
+            "amt": 74.13,
+            "cat": "Turn",
+            "ln": "smith",
+            "src": "ramp"
+          },
           {
             "d": "2026-11-17",
             "amt": 34.32,
@@ -1310,8 +1324,8 @@
       "vacant": true,
       "days_vacant": 25,
       "move_out": "2026-11-09",
-      "available_on": "2026-12-11",
-      "ready_on": "2026-12-11",
+      "available_on": "2026-12-28",
+      "ready_on": "2026-12-28",
       "target_date": "2026-11-29",
       "next_move_in": null,
       "rent": "1280.00",
@@ -2177,8 +2191,8 @@
       "cost": {
         "code": "p705-17",
         "labor": 2142.56,
-        "materials": 2141.03,
-        "total": 4283.59,
+        "materials": 2391.53,
+        "total": 4534.09,
         "estimate": 2946.13,
         "laborEntries": [
           {
@@ -2603,6 +2617,13 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-04",
+            "amt": 250.5,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
           {
             "d": "2026-10-29",
             "amt": 234.28,
@@ -22172,11 +22193,32 @@
       },
       "cost": {
         "code": "m405-15",
-        "labor": 479.01,
+        "labor": 601.51,
         "materials": 439.28,
-        "total": 918.29,
+        "total": 1040.79,
         "estimate": 1394.69,
         "laborEntries": [
+          {
+            "d": "2026-12-04",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.2,
+            "cost": 30,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-04",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.42,
+            "cost": 35.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-04",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.28,
+            "cost": 57,
+            "cat": "Turn"
+          },
           {
             "d": "2026-11-06",
             "emp": "Micheal N. Magoon",
@@ -34076,11 +34118,32 @@
       "next_appt": null,
       "cost": {
         "code": "s129-8",
-        "labor": 110.21,
+        "labor": 256.21,
         "materials": 0,
-        "total": 110.21,
+        "total": 256.21,
         "estimate": 2942.78,
         "laborEntries": [
+          {
+            "d": "2026-12-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 2,
+            "cost": 51.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 2,
+            "cost": 51.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.67,
+            "cost": 43,
+            "cat": "Turn"
+          },
           {
             "d": "2026-12-03",
             "emp": "Ronald D. Cramer",
@@ -36287,7 +36350,7 @@
       "city": "Tacoma",
       "addr": "6830 Tacoma Mall Blvd Apt A03 Tacoma, WA 98409",
       "unit_id": 1152,
-      "unit_status": "Vacant-Rented",
+      "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 145,
@@ -36295,7 +36358,7 @@
       "available_on": "2026-10-24",
       "ready_on": "2026-10-24",
       "target_date": "2026-08-01",
-      "next_move_in": "2026-12-10",
+      "next_move_in": null,
       "rent": "1775.00",
       "bed_bath": "2/1.00",
       "sqft": 980,
@@ -37315,7 +37378,7 @@
       "city": "Tacoma",
       "addr": "6830 Tacoma Mall Blvd Apt A20 Tacoma, WA 98409",
       "unit_id": 1169,
-      "unit_status": "Vacant-Unrented",
+      "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 126,
@@ -37323,7 +37386,7 @@
       "available_on": "2026-11-30",
       "ready_on": "2026-11-30",
       "target_date": "2026-08-20",
-      "next_move_in": null,
+      "next_move_in": "2026-12-10",
       "rent": "1775.00",
       "bed_bath": "2/1.00",
       "sqft": 980,
@@ -37919,7 +37982,7 @@
       "city": "Tacoma",
       "addr": "6830 Tacoma Mall Blvd Apt B41 Tacoma, WA 98409",
       "unit_id": 1190,
-      "unit_status": "Vacant-Unrented",
+      "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 58,
@@ -37927,7 +37990,7 @@
       "available_on": "2026-12-04",
       "ready_on": "2026-12-04",
       "target_date": "2026-10-27",
-      "next_move_in": null,
+      "next_move_in": "2026-12-12",
       "rent": "1595.00",
       "bed_bath": "2/1.00",
       "sqft": 980,
@@ -41514,8 +41577,8 @@
       "vacant": true,
       "days_vacant": 4,
       "move_out": "2026-11-30",
-      "available_on": "2026-12-20",
-      "ready_on": "2026-12-20",
+      "available_on": "2026-12-31",
+      "ready_on": "2026-12-31",
       "target_date": "2026-12-20",
       "next_move_in": null,
       "rent": "1475.00",
@@ -41812,8 +41875,23 @@
       "key": "w117|10",
       "prop": "w117",
       "unit": "10",
-      "property_name": "w117",
       "at_risk": [],
+      "property_name": "w117",
+      "city": "Spokane",
+      "addr": "1117 W 5th Ave - 10 Spokane, WA 9204",
+      "unit_id": 453,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 157,
+      "move_out": "2026-06-30",
+      "available_on": "2027-01-01",
+      "ready_on": "2027-01-01",
+      "target_date": "2026-07-20",
+      "next_move_in": null,
+      "rent": "895.00",
+      "bed_bath": "0/1.00",
+      "sqft": 420,
       "region": "Spokane",
       "pm": {
         "projId": 222908,
@@ -42154,8 +42232,8 @@
       "af_turn_end": "2026-09-24",
       "stage": "Final Walk",
       "stage_ord": 6,
-      "days_elapsed": null,
-      "days_to_turn": null,
+      "days_elapsed": 86,
+      "days_to_turn": 86,
       "status": "complete"
     },
     {
@@ -42168,12 +42246,12 @@
       "addr": "1117 W 5th Ave - 11 Spokane, WA 98204",
       "unit_id": 454,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "Yes",
+      "rent_ready": "No",
       "vacant": true,
       "days_vacant": 81,
       "move_out": "2026-09-14",
-      "available_on": "2026-11-08",
-      "ready_on": "2026-11-08",
+      "available_on": "2027-01-01",
+      "ready_on": "2027-01-01",
       "target_date": "2026-10-04",
       "next_move_in": null,
       "rent": "895.00",
@@ -42460,8 +42538,8 @@
       },
       "turn_end": "2025-08-26",
       "af_turn_end": "2026-11-08",
-      "stage": "Ready",
-      "stage_ord": 7,
+      "stage": "Walkthrough",
+      "stage_ord": 1,
       "days_elapsed": 0,
       "days_to_turn": -384,
       "status": "complete"
@@ -42470,8 +42548,23 @@
       "key": "w117|3",
       "prop": "w117",
       "unit": "3",
-      "property_name": "w117",
       "at_risk": [],
+      "property_name": "w117",
+      "city": "Spokane",
+      "addr": "1117 W 5th Ave - 3 Spokane, WA 9204",
+      "unit_id": 450,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 109,
+      "move_out": "2026-08-17",
+      "available_on": "2027-01-01",
+      "ready_on": "2027-01-01",
+      "target_date": "2026-09-06",
+      "next_move_in": null,
+      "rent": "925.00",
+      "bed_bath": "1/1.00",
+      "sqft": 552,
       "region": "Spokane",
       "pm": {
         "projId": 242073,
@@ -42598,16 +42691,31 @@
       "af_turn_end": "2026-10-27",
       "stage": "Maintenance",
       "stage_ord": 3,
-      "days_elapsed": null,
-      "days_to_turn": null,
+      "days_elapsed": 0,
+      "days_to_turn": -4,
       "status": "complete"
     },
     {
       "key": "w117|7",
       "prop": "w117",
       "unit": "7",
-      "property_name": "w117",
       "at_risk": [],
+      "property_name": "w117",
+      "city": "Spokane",
+      "addr": "1117 W 5th Ave - 7 Spokane, WA 9204",
+      "unit_id": 448,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 77,
+      "move_out": "2026-09-18",
+      "available_on": "2027-01-01",
+      "ready_on": "2027-01-01",
+      "target_date": "2026-10-08",
+      "next_move_in": null,
+      "rent": "925.00",
+      "bed_bath": "0/1.00",
+      "sqft": 437,
       "region": "Spokane",
       "pm": {
         "projId": 246179,
@@ -42736,8 +42844,8 @@
       "af_turn_end": "2026-10-27",
       "stage": "Maintenance",
       "stage_ord": 3,
-      "days_elapsed": null,
-      "days_to_turn": null,
+      "days_elapsed": 0,
+      "days_to_turn": -233,
       "status": "complete"
     },
     {
