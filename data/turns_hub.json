@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-05T00:02:26.522Z",
+  "fetched_at": "2026-12-05T07:48:38.128Z",
   "summary": {
     "as_of": "2026-12-04",
-    "units": 244,
+    "units": 247,
     "active": 31,
     "ready": 50,
-    "notice": 9,
+    "notice": 10,
     "at_risk": 29,
     "unscheduled": 29,
     "accruing": 15740.9,
@@ -7505,6 +7505,131 @@
       "days_elapsed": 102,
       "days_to_turn": null,
       "status": "ready"
+    },
+    {
+      "key": "c313|35",
+      "prop": "c313",
+      "unit": "35",
+      "at_risk": [],
+      "property_name": "c313",
+      "city": "Spokane",
+      "addr": "3131 So Cook St 35 Spokane, WA 99223",
+      "unit_id": 743,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2027-01-31",
+      "available_on": "2025-11-12",
+      "ready_on": "2025-11-12",
+      "target_date": "2027-02-20",
+      "next_move_in": null,
+      "rent": "1220.00",
+      "bed_bath": "1/1.00",
+      "sqft": 700,
+      "region": "Spokane",
+      "pm": {
+        "projId": 194797,
+        "name": "Turn - 3131 So Cook St UNIT 35",
+        "status": "COMPLETE",
+        "done": 7,
+        "total": 7,
+        "first_appt": "2025-11-07",
+        "final_walk": "2025-11-12",
+        "final_walk_done": "2025-11-12",
+        "completed_date": "2025-11-27",
+        "due": "2025-11-21",
+        "next_task": null,
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "c313-35",
+        "labor": 211.49,
+        "materials": 383.43,
+        "total": 594.92,
+        "estimate": 0,
+        "laborEntries": [
+          {
+            "d": "2025-11-13",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.12,
+            "cost": 28,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-11-12",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.83,
+            "cost": 20.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-11-07",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.43,
+            "cost": 36.82,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-11-07",
+            "emp": "Ronald D. Cramer",
+            "hrs": 3.82,
+            "cost": 98.37,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-11-06",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.35,
+            "cost": 9.01,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-11-06",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.72,
+            "cost": 18.54,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2025-12-10",
+            "amt": 77,
+            "cat": "Turn",
+            "ln": "montiel",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-11-13",
+            "amt": 8.16,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-11-11",
+            "amt": 179,
+            "cat": "Turn",
+            "ln": "meng",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-11-06",
+            "amt": 119.27,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2025-11-12",
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": -445,
+      "status": "complete"
     },
     {
       "key": "c313|37",
@@ -15901,6 +16026,501 @@
       "status": "complete"
     },
     {
+      "key": "k308|312b",
+      "prop": "k308",
+      "unit": "312-B",
+      "at_risk": [],
+      "property_name": "k308",
+      "city": "Medical Lake",
+      "addr": "312 N. Washington Street B Medical Lake, WA 99022",
+      "unit_id": 752,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2026-12-31",
+      "available_on": "2026-04-23",
+      "ready_on": "2026-04-23",
+      "target_date": "2027-01-20",
+      "next_move_in": null,
+      "rent": "2095.00",
+      "bed_bath": "4/2.00",
+      "sqft": 1750,
+      "region": "Spokane",
+      "pm": {
+        "projId": 217098,
+        "name": "Turn - 312 N. Washington Street B UNIT 312-B",
+        "status": "COMPLETE",
+        "done": 6,
+        "total": 6,
+        "first_appt": "2026-04-15",
+        "final_walk": null,
+        "final_walk_done": "2026-05-13",
+        "completed_date": "2026-06-09",
+        "due": "2026-04-22",
+        "next_task": null,
+        "tasks": [
+          {
+            "task": "C - Paint",
+            "cat": "paint",
+            "done": true,
+            "date": "2026-04-16",
+            "who": "Ron Cramer",
+            "completed": "2026-04-22",
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": true,
+            "date": "2026-04-15",
+            "who": "Micheal Magoon",
+            "completed": "2026-04-15",
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": true,
+            "date": "2026-04-23",
+            "who": "AllKlean",
+            "completed": "2026-04-23",
+            "vendor": true
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": true,
+            "date": null,
+            "who": null,
+            "completed": "2026-05-13",
+            "vendor": false
+          },
+          {
+            "task": "Invoice",
+            "cat": "other",
+            "done": true,
+            "date": null,
+            "who": null,
+            "completed": "2026-06-09",
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": true,
+            "date": null,
+            "who": null,
+            "completed": "2026-05-13",
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "k308-312-B",
+        "labor": 968.88,
+        "materials": 1114.9,
+        "total": 2083.78,
+        "estimate": 0,
+        "laborEntries": [
+          {
+            "d": "2026-04-24",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.52,
+            "cost": 39.14,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-22",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.9,
+            "cost": 22.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-21",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.3,
+            "cost": 7.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-21",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.77,
+            "cost": 19.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-21",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.68,
+            "cost": 17,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-21",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.13,
+            "cost": 28.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.43,
+            "cost": 10.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.43,
+            "cost": 10.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.15,
+            "cost": 28.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.03,
+            "cost": 25.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.82,
+            "cost": 20.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.73,
+            "cost": 18.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.55,
+            "cost": 13.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1,
+            "cost": 25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.85,
+            "cost": 21.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.12,
+            "cost": 28.84,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.33,
+            "cost": 8.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.98,
+            "cost": 24.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.5,
+            "cost": 12.88,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.98,
+            "cost": 24.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.92,
+            "cost": 23,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.13,
+            "cost": 28.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.18,
+            "cost": 4.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.37,
+            "cost": 9.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.22,
+            "cost": 5.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.43,
+            "cost": 10.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.6,
+            "cost": 41.2,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.22,
+            "cost": 5.67,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.53,
+            "cost": 13.65,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.63,
+            "cost": 16.22,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.78,
+            "cost": 19.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.23,
+            "cost": 30.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.33,
+            "cost": 8.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.18,
+            "cost": 4.64,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.32,
+            "cost": 8.24,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.07,
+            "cost": 27.55,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.52,
+            "cost": 38,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.22,
+            "cost": 5.67,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.12,
+            "cost": 28,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.45,
+            "cost": 11.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-15",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.28,
+            "cost": 7,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.98,
+            "cost": 25.24,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.72,
+            "cost": 18,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.37,
+            "cost": 34.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.25,
+            "cost": 6.44,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.78,
+            "cost": 19.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.93,
+            "cost": 23.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.35,
+            "cost": 33.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1,
+            "cost": 25.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-04-14",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.78,
+            "cost": 19.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-06-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.35,
+            "cost": 8.75,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2026-05-04",
+            "amt": 535,
+            "cat": "Turn",
+            "ln": "meng",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-04-22",
+            "amt": 15.24,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-04-15",
+            "amt": 150.54,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-04-14",
+            "amt": 414.12,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2026-05-13",
+      "stage": "Final Walk",
+      "stage_ord": 6,
+      "days_elapsed": 0,
+      "days_to_turn": -232,
+      "status": "complete"
+    },
+    {
       "key": "kn47|a104",
       "prop": "kn47",
       "unit": "A104",
@@ -18488,6 +19108,44 @@
       "days_elapsed": 65,
       "days_to_turn": null,
       "status": "ready"
+    },
+    {
+      "key": "kn47|g101",
+      "prop": "kn47",
+      "unit": "G101",
+      "at_risk": [],
+      "property_name": "kn47 K1",
+      "city": "Kennewick",
+      "addr": "4711 W Metaline Avenue G101 Kennewick, WA 99336",
+      "unit_id": 911,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2026-12-31",
+      "available_on": "2027-01-20",
+      "ready_on": "2027-01-20",
+      "target_date": "2027-01-20",
+      "next_move_in": null,
+      "rent": "1358.00",
+      "bed_bath": "2/1.00",
+      "sqft": 775,
+      "region": "Tri-Cities",
+      "next_appt": null,
+      "cost": {
+        "code": "kn47-G101",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": null,
+      "status": "notice"
     },
     {
       "key": "kn47|g103",
