@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T20:57:28.083Z",
+  "fetched_at": "2026-12-07T02:24:42.228Z",
   "units": {
     "6": {
       "moveOut": "2026-08-19",
@@ -968,10 +968,17 @@
       "city": "Spokane"
     },
     "1322": {
-      "moveOut": "2026-11-20",
+      "moveOut": "2026-12-01",
       "status": "Vacant-Unrented",
       "prop": "c702",
       "unit": "C305",
+      "city": "Spokane"
+    },
+    "1323": {
+      "moveOut": null,
+      "status": "Vacant-Unrented",
+      "prop": "c702",
+      "unit": "C306",
       "city": "Spokane"
     },
     "1335": {
@@ -1091,13 +1098,6 @@
       "status": "Vacant-Rented",
       "prop": "c702",
       "unit": "J303",
-      "city": "Spokane"
-    },
-    "1438": {
-      "moveOut": "2026-09-22",
-      "status": "Vacant-Unrented",
-      "prop": "c702",
-      "unit": "K106",
       "city": "Spokane"
     },
     "1441": {
@@ -2775,6 +2775,35 @@
       "unit": "C207",
       "city": "Spokane",
       "from": "2026-09-27",
+      "was_status": "Vacant-Unrented"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "moveout_changed",
+      "unit_id": "1322",
+      "prop": "c702",
+      "unit": "C305",
+      "city": "Spokane",
+      "from": "2026-11-20",
+      "to": "2026-12-01"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "moveout_new",
+      "unit_id": "1323",
+      "prop": "c702",
+      "unit": "C306",
+      "city": "Spokane",
+      "to": null
+    },
+    {
+      "date": "2026-12-06",
+      "type": "moveout_removed",
+      "unit_id": "1438",
+      "prop": "c702",
+      "unit": "K106",
+      "city": "Spokane",
+      "from": "2026-09-22",
       "was_status": "Vacant-Unrented"
     }
   ]
