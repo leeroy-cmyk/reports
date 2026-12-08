@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-08T12:23:46.232Z",
+  "fetched_at": "2026-12-08T23:43:12.803Z",
   "summary": {
     "as_of": "2026-12-08",
-    "units": 245,
-    "active": 28,
-    "ready": 49,
+    "units": 247,
+    "active": 26,
+    "ready": 51,
     "notice": 8,
-    "at_risk": 26,
-    "unscheduled": 26,
-    "accruing": 12444.2,
+    "at_risk": 24,
+    "unscheduled": 24,
+    "accruing": 13317.01,
     "avg_days_open": 57,
-    "revenue_at_risk": 1315.6
+    "revenue_at_risk": 1232.4
   },
   "rows": [
     {
@@ -86,7 +86,7 @@
         "labor": 0,
         "materials": 227.09,
         "total": 227.09,
-        "estimate": 0,
+        "estimate": 3592.72,
         "laborEntries": [],
         "materialEntries": [
           {
@@ -121,8 +121,8 @@
       "vacant": true,
       "days_vacant": 56,
       "move_out": "2026-10-13",
-      "available_on": "2026-12-18",
-      "ready_on": "2026-12-18",
+      "available_on": "2026-12-12",
+      "ready_on": "2026-12-12",
       "target_date": "2026-11-02",
       "next_move_in": null,
       "rent": "1595.00",
@@ -133,11 +133,18 @@
       "cost": {
         "code": "c702-F106",
         "labor": 0,
-        "materials": 831.61,
-        "total": 831.61,
+        "materials": 961.26,
+        "total": 961.26,
         "estimate": 0,
         "laborEntries": [],
         "materialEntries": [
+          {
+            "d": "2026-12-08",
+            "amt": 129.65,
+            "cat": "Turn",
+            "ln": "smith",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-02",
             "amt": 8.16,
@@ -299,8 +306,8 @@
       "vacant": true,
       "days_vacant": 164,
       "move_out": "2026-06-27",
-      "available_on": "2026-12-18",
-      "ready_on": "2026-12-18",
+      "available_on": "2026-12-16",
+      "ready_on": "2026-12-16",
       "target_date": "2026-07-17",
       "next_move_in": null,
       "rent": "1128.00",
@@ -441,11 +448,19 @@
       "cost": {
         "code": "c302-4",
         "labor": 0,
-        "materials": 0,
-        "total": 0,
+        "materials": 466.31,
+        "total": 466.31,
         "estimate": 0,
         "laborEntries": [],
-        "materialEntries": []
+        "materialEntries": [
+          {
+            "d": "2026-12-08",
+            "amt": 466.31,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          }
+        ]
       },
       "stage": null,
       "stage_ord": 0,
@@ -888,11 +903,18 @@
       "cost": {
         "code": "c702-C305",
         "labor": 0,
-        "materials": 403.32,
-        "total": 403.32,
+        "materials": 926.49,
+        "total": 926.49,
         "estimate": 0,
         "laborEntries": [],
         "materialEntries": [
+          {
+            "d": "2026-12-08",
+            "amt": 523.17,
+            "cat": "Turn",
+            "ln": "easley",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-02",
             "amt": 403.32,
@@ -964,8 +986,8 @@
       "vacant": true,
       "days_vacant": 79,
       "move_out": "2026-09-20",
-      "available_on": "2026-12-29",
-      "ready_on": "2026-12-29",
+      "available_on": "2026-12-14",
+      "ready_on": "2026-12-14",
       "target_date": "2026-10-10",
       "next_move_in": null,
       "rent": "1595.00",
@@ -1101,145 +1123,6 @@
       "status": "active"
     },
     {
-      "key": "h731|731b",
-      "prop": "h731",
-      "unit": "731 B",
-      "at_risk": [
-        "Over 45 days vacant"
-      ],
-      "property_name": "h731",
-      "city": "Spokane",
-      "addr": "731 S Hatch St - B Spokane, WA 99202",
-      "unit_id": 505,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
-      "vacant": true,
-      "days_vacant": 83,
-      "move_out": "2026-09-16",
-      "available_on": "2026-12-11",
-      "ready_on": "2026-12-11",
-      "target_date": "2026-10-06",
-      "next_move_in": null,
-      "rent": "1364.00",
-      "bed_bath": "2/1.00",
-      "sqft": 760,
-      "region": "Spokane",
-      "pm": {
-        "projId": 235861,
-        "name": "Standard Unit Turn",
-        "status": "ACTIVE",
-        "done": 1,
-        "total": 9,
-        "first_appt": "2026-11-09",
-        "final_walk": "2026-11-16",
-        "final_walk_done": null,
-        "completed_date": "2026-08-06",
-        "due": "2026-10-01",
-        "next_task": {
-          "date": "2026-10-19",
-          "task": "cleaning"
-        },
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": true,
-            "date": "2026-11-17",
-            "who": "Ron Cramer",
-            "completed": "2026-08-06",
-            "vendor": false
-          },
-          {
-            "task": "Appfolio Estimate",
-            "cat": "estimate",
-            "done": false,
-            "date": null,
-            "who": "Dulce Salinas",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "C - Paint",
-            "cat": "paint",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": false,
-            "date": "2026-11-09",
-            "who": "Joshua Normandin",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": false,
-            "date": "2026-09-29",
-            "who": "SPO Cleaning",
-            "completed": null,
-            "vendor": true
-          },
-          {
-            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Schedule Vendors",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": false,
-            "date": "2026-11-16",
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": null,
-      "cost": {
-        "code": "h731-731 B",
-        "labor": 0,
-        "materials": 0,
-        "total": 0,
-        "estimate": 2329.91,
-        "laborEntries": [],
-        "materialEntries": []
-      },
-      "stage": "Maintenance",
-      "stage_ord": 3,
-      "days_elapsed": 83,
-      "days_to_turn": null,
-      "status": "active"
-    },
-    {
       "key": "kn47|d106",
       "prop": "kn47",
       "unit": "D106",
@@ -1255,8 +1138,8 @@
       "vacant": true,
       "days_vacant": 69,
       "move_out": "2026-09-30",
-      "available_on": "2026-12-10",
-      "ready_on": "2026-12-10",
+      "available_on": "2026-12-18",
+      "ready_on": "2026-12-18",
       "target_date": "2026-10-20",
       "next_move_in": null,
       "rent": "1132.00",
@@ -1411,54 +1294,6 @@
       "stage": "Walkthrough",
       "stage_ord": 1,
       "days_elapsed": 69,
-      "days_to_turn": null,
-      "status": "active"
-    },
-    {
-      "key": "kn47|h205",
-      "prop": "kn47",
-      "unit": "H205",
-      "at_risk": [
-        "Nothing scheduled"
-      ],
-      "property_name": "kn47 K1",
-      "city": "Kennewick",
-      "addr": "4711 W Metaline Avenue H205 Kennewick, WA 99336",
-      "unit_id": 931,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
-      "vacant": true,
-      "days_vacant": 8,
-      "move_out": "2026-11-30",
-      "available_on": "2026-12-11",
-      "ready_on": "2026-12-11",
-      "target_date": "2026-12-20",
-      "next_move_in": null,
-      "rent": "1132.00",
-      "bed_bath": "1/1.00",
-      "sqft": 575,
-      "region": "Tri-Cities",
-      "next_appt": null,
-      "cost": {
-        "code": "kn47-k1-H205",
-        "labor": 0,
-        "materials": 246.32,
-        "total": 246.32,
-        "estimate": 0,
-        "laborEntries": [],
-        "materialEntries": [
-          {
-            "d": "2026-12-03",
-            "amt": 246.32,
-            "cat": "Turn",
-            "ln": "halfacre",
-            "src": "ramp"
-          }
-        ]
-      },
-      "stage": null,
-      "stage_ord": 0,
-      "days_elapsed": 8,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1662,8 +1497,8 @@
       "vacant": true,
       "days_vacant": 190,
       "move_out": "2026-06-01",
-      "available_on": "2026-12-14",
-      "ready_on": "2026-12-14",
+      "available_on": "2026-12-16",
+      "ready_on": "2026-12-16",
       "target_date": "2026-06-21",
       "next_move_in": null,
       "rent": "1295.00",
@@ -2524,8 +2359,8 @@
       "vacant": true,
       "days_vacant": 69,
       "move_out": "2026-09-30",
-      "available_on": "2026-12-18",
-      "ready_on": "2026-12-18",
+      "available_on": "2026-12-29",
+      "ready_on": "2026-12-29",
       "target_date": "2026-10-20",
       "next_move_in": null,
       "rent": "1627.00",
@@ -9556,23 +9391,8 @@
       "key": "c702|c306",
       "prop": "c702",
       "unit": "C306",
-      "at_risk": [],
       "property_name": "c702",
-      "city": "Spokane",
-      "addr": "7002 N Colton St C306 Spokane, WA 99208",
-      "unit_id": 1323,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
-      "vacant": true,
-      "days_vacant": 0,
-      "move_out": null,
-      "available_on": "2026-09-10",
-      "ready_on": "2026-09-10",
-      "target_date": null,
-      "next_move_in": null,
-      "rent": "1395.00",
-      "bed_bath": "2/2.00",
-      "sqft": 1140,
+      "at_risk": [],
       "region": "Spokane",
       "pm": {
         "projId": 239139,
@@ -11712,6 +11532,143 @@
       "days_elapsed": 0,
       "days_to_turn": -400,
       "status": "complete"
+    },
+    {
+      "key": "h731|731b",
+      "prop": "h731",
+      "unit": "731 B",
+      "at_risk": [],
+      "property_name": "h731",
+      "city": "Spokane",
+      "addr": "731 S Hatch St - B Spokane, WA 99202",
+      "unit_id": 505,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 83,
+      "move_out": "2026-09-16",
+      "available_on": "2026-12-08",
+      "ready_on": "2026-12-08",
+      "target_date": "2026-10-06",
+      "next_move_in": null,
+      "rent": "1364.00",
+      "bed_bath": "2/1.00",
+      "sqft": 760,
+      "region": "Spokane",
+      "pm": {
+        "projId": 235861,
+        "name": "Standard Unit Turn",
+        "status": "ACTIVE",
+        "done": 1,
+        "total": 9,
+        "first_appt": "2026-11-09",
+        "final_walk": "2026-11-16",
+        "final_walk_done": null,
+        "completed_date": "2026-08-06",
+        "due": "2026-10-01",
+        "next_task": {
+          "date": "2026-10-19",
+          "task": "cleaning"
+        },
+        "tasks": [
+          {
+            "task": "A - Initial walkthrough",
+            "cat": "walkthrough",
+            "done": true,
+            "date": "2026-11-17",
+            "who": "Ron Cramer",
+            "completed": "2026-08-06",
+            "vendor": false
+          },
+          {
+            "task": "Appfolio Estimate",
+            "cat": "estimate",
+            "done": false,
+            "date": null,
+            "who": "Dulce Salinas",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "C - Paint",
+            "cat": "paint",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": false,
+            "date": "2026-11-09",
+            "who": "Joshua Normandin",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": false,
+            "date": "2026-09-29",
+            "who": "SPO Cleaning",
+            "completed": null,
+            "vendor": true
+          },
+          {
+            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Schedule Vendors",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": false,
+            "date": "2026-11-16",
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "h731-731 B",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 2329.91,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 83,
+      "days_to_turn": null,
+      "status": "ready"
     },
     {
       "key": "h731|731d",
@@ -13902,8 +13859,8 @@
       "vacant": true,
       "days_vacant": 99,
       "move_out": "2026-08-31",
-      "available_on": "2026-12-15",
-      "ready_on": "2026-12-15",
+      "available_on": "2027-01-01",
+      "ready_on": "2027-01-01",
       "target_date": "2026-09-20",
       "next_move_in": null,
       "rent": "1267.00",
@@ -15096,8 +15053,8 @@
       "vacant": true,
       "days_vacant": 69,
       "move_out": "2026-09-30",
-      "available_on": "2026-12-15",
-      "ready_on": "2026-12-15",
+      "available_on": "2026-12-18",
+      "ready_on": "2026-12-18",
       "target_date": "2026-10-20",
       "next_move_in": "2027-01-15",
       "rent": "1334.00",
@@ -15236,8 +15193,8 @@
       "vacant": true,
       "days_vacant": 130,
       "move_out": "2026-07-31",
-      "available_on": "2026-12-15",
-      "ready_on": "2026-12-15",
+      "available_on": "2026-12-18",
+      "ready_on": "2026-12-18",
       "target_date": "2026-08-20",
       "next_move_in": null,
       "rent": "1334.00",
@@ -15761,8 +15718,8 @@
       "vacant": false,
       "days_vacant": null,
       "move_out": "2026-12-31",
-      "available_on": "2026-04-23",
-      "ready_on": "2026-04-23",
+      "available_on": "2027-01-28",
+      "ready_on": "2027-01-28",
       "target_date": "2027-01-20",
       "next_move_in": null,
       "rent": "2095.00",
@@ -18104,12 +18061,12 @@
       "addr": "4711 W Metaline Avenue D208 Kennewick, WA 99336",
       "unit_id": 878,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 8,
       "move_out": "2026-11-30",
-      "available_on": "2026-12-16",
-      "ready_on": "2026-12-16",
+      "available_on": "2026-12-08",
+      "ready_on": "2026-12-08",
       "target_date": "2026-12-20",
       "next_move_in": null,
       "rent": "931.00",
@@ -18283,8 +18240,8 @@
         ]
       },
       "turn_end": "2025-08-20",
-      "stage": null,
-      "stage_ord": 0,
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -467,
       "status": "complete"
@@ -19680,6 +19637,52 @@
       "days_elapsed": 36,
       "days_to_turn": 36,
       "status": "complete"
+    },
+    {
+      "key": "kn47|h205",
+      "prop": "kn47",
+      "unit": "H205",
+      "at_risk": [],
+      "property_name": "kn47 K1",
+      "city": "Kennewick",
+      "addr": "4711 W Metaline Avenue H205 Kennewick, WA 99336",
+      "unit_id": 931,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 8,
+      "move_out": "2026-11-30",
+      "available_on": "2026-12-08",
+      "ready_on": "2026-12-08",
+      "target_date": "2026-12-20",
+      "next_move_in": null,
+      "rent": "1132.00",
+      "bed_bath": "1/1.00",
+      "sqft": 575,
+      "region": "Tri-Cities",
+      "next_appt": null,
+      "cost": {
+        "code": "kn47-k1-H205",
+        "labor": 0,
+        "materials": 246.32,
+        "total": 246.32,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": [
+          {
+            "d": "2026-12-03",
+            "amt": 246.32,
+            "cat": "Turn",
+            "ln": "halfacre",
+            "src": "ramp"
+          }
+        ]
+      },
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 8,
+      "days_to_turn": null,
+      "status": "ready"
     },
     {
       "key": "kn47|j101",
@@ -21954,8 +21957,8 @@
       "cost": {
         "code": "m221-4",
         "labor": 121.71,
-        "materials": 458.17,
-        "total": 579.88,
+        "materials": 762.76,
+        "total": 884.47,
         "estimate": 1206.59,
         "laborEntries": [
           {
@@ -21988,6 +21991,20 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-08",
+            "amt": 93.65,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-08",
+            "amt": 210.94,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
           {
             "d": "2025-09-02",
             "amt": 327.25,
@@ -26334,6 +26351,236 @@
       "status": "complete"
     },
     {
+      "key": "p705|13",
+      "prop": "p705",
+      "unit": "13",
+      "at_risk": [],
+      "property_name": "p705",
+      "city": "Spokane Valley",
+      "addr": "2705 N Pines Rd - 13 Spokane Valley, WA 99206",
+      "unit_id": 229,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2027-01-31",
+      "available_on": "2025-10-10",
+      "ready_on": "2025-10-10",
+      "target_date": "2027-02-20",
+      "next_move_in": null,
+      "rent": "1295.00",
+      "bed_bath": "2/1.00",
+      "sqft": 840,
+      "region": "Spokane",
+      "pm": {
+        "projId": 189664,
+        "name": "Turn - 2705 N Pines Rd - 13 UNIT 13",
+        "status": "COMPLETE",
+        "done": 10,
+        "total": 10,
+        "first_appt": "2025-10-07",
+        "final_walk": "2025-10-14",
+        "final_walk_done": "2025-11-24",
+        "completed_date": "2025-12-03",
+        "due": "2025-10-30",
+        "next_task": null,
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "p705-13",
+        "labor": 1062,
+        "materials": 2987.8,
+        "total": 4049.8,
+        "estimate": 0,
+        "laborEntries": [
+          {
+            "d": "2025-11-24",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.28,
+            "cost": 7,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-11-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 5.93,
+            "cost": 148.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-23",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.55,
+            "cost": 13.75,
+            "cat": "CapEx"
+          },
+          {
+            "d": "2025-10-21",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.63,
+            "cost": 15.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.67,
+            "cost": 41.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.12,
+            "cost": 28,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-17",
+            "emp": "Micheal N. Magoon",
+            "hrs": 4.1,
+            "cost": 102.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-10",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.9,
+            "cost": 22.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-10",
+            "emp": "Micheal N. Magoon",
+            "hrs": 4.57,
+            "cost": 114.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-08",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.7,
+            "cost": 67.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-08",
+            "emp": "Micheal N. Magoon",
+            "hrs": 5.25,
+            "cost": 131.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-07",
+            "emp": "Micheal N. Magoon",
+            "hrs": 6.43,
+            "cost": 160.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-07",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.57,
+            "cost": 39.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-06",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.93,
+            "cost": 48.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-06",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.5,
+            "cost": 12.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-06",
+            "emp": "Micheal N. Magoon",
+            "hrs": 4.27,
+            "cost": 106.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-06",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.08,
+            "cost": 2,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2026-06-25",
+            "amt": 2541.94,
+            "cat": "CapEx",
+            "ln": "Inland Pacific Flooring",
+            "src": "qbo"
+          },
+          {
+            "d": "2025-11-20",
+            "amt": 18.45,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-11-20",
+            "amt": 22.37,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-11-18",
+            "amt": 157.84,
+            "cat": "Turn",
+            "ln": "higley",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-23",
+            "amt": 3.8,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-10",
+            "amt": 29.19,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-08",
+            "amt": 202.94,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-06",
+            "amt": 11.27,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2025-11-24",
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": -433,
+      "status": "complete"
+    },
+    {
       "key": "p705|19",
       "prop": "p705",
       "unit": "19",
@@ -27399,12 +27646,12 @@
       "addr": "1740 N 5th - A7 Pasco, WA 99301",
       "unit_id": 409,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 134,
       "move_out": "2026-07-27",
-      "available_on": "2026-12-09",
-      "ready_on": "2026-12-09",
+      "available_on": "2026-12-08",
+      "ready_on": "2026-12-08",
       "target_date": "2026-08-16",
       "next_move_in": null,
       "rent": "956.00",
@@ -27675,8 +27922,8 @@
         ]
       },
       "turn_end": "2025-12-23",
-      "stage": "Maintenance",
-      "stage_ord": 3,
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -216,
       "status": "complete"
@@ -27921,6 +28168,74 @@
       "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -387,
+      "status": "complete"
+    },
+    {
+      "key": "ps17|b3",
+      "prop": "ps17",
+      "unit": "B3",
+      "at_risk": [],
+      "property_name": "ps17",
+      "city": "Pasco",
+      "addr": "1740 N 5th - B3 Pasco, WA 99301",
+      "unit_id": 417,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2026-12-12",
+      "available_on": "2027-01-01",
+      "ready_on": "2027-01-01",
+      "target_date": "2027-01-01",
+      "next_move_in": null,
+      "rent": "956.00",
+      "bed_bath": "1/1.00",
+      "sqft": 406,
+      "region": "Tri-Cities",
+      "pm": {
+        "projId": 165343,
+        "name": "Turn - 1740 N 5th - B3 UNIT B3",
+        "status": "COMPLETE",
+        "done": 7,
+        "total": 7,
+        "first_appt": null,
+        "final_walk": null,
+        "final_walk_done": "2025-05-12",
+        "completed_date": "2025-05-12",
+        "due": "2025-05-23",
+        "next_task": null,
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "ps17-B3",
+        "labor": 0,
+        "materials": 504,
+        "total": 504,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": [
+          {
+            "d": "2025-05-27",
+            "amt": 154,
+            "cat": "Turn",
+            "ln": "meng",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-05-07",
+            "amt": 350,
+            "cat": "Turn",
+            "ln": "saldana",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2025-05-12",
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": -579,
       "status": "complete"
     },
     {
@@ -28669,7 +28984,7 @@
       "city": "Pasco",
       "addr": "2524 W Sylvester St. - D29 Pasco, WA 99301",
       "unit_id": 387,
-      "unit_status": "Vacant-Unrented",
+      "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 25,
@@ -28677,7 +28992,7 @@
       "available_on": "2026-10-08",
       "ready_on": "2026-10-08",
       "target_date": "2026-12-03",
-      "next_move_in": null,
+      "next_move_in": "2026-12-12",
       "rent": "1162.00",
       "bed_bath": "1/1.00",
       "sqft": 655,
@@ -31123,8 +31438,8 @@
       "vacant": true,
       "days_vacant": 8,
       "move_out": "2026-11-30",
-      "available_on": "2026-12-23",
-      "ready_on": "2026-12-23",
+      "available_on": "2026-12-18",
+      "ready_on": "2026-12-18",
       "target_date": "2026-12-20",
       "next_move_in": null,
       "rent": "1627.00",
@@ -31149,8 +31464,8 @@
       "cost": {
         "code": "rl16-C01",
         "labor": 723.31,
-        "materials": 1895.15,
-        "total": 2618.46,
+        "materials": 2327.54,
+        "total": 3050.85,
         "estimate": 0,
         "laborEntries": [
           {
@@ -31183,6 +31498,20 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-08",
+            "amt": 204,
+            "cat": "Turn",
+            "ln": "halfacre",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-08",
+            "amt": 228.39,
+            "cat": "Turn",
+            "ln": "halfacre",
+            "src": "ramp"
+          },
           {
             "d": "2026-08-01",
             "amt": 160,
@@ -32331,11 +32660,18 @@
       "cost": {
         "code": "rl16-D16",
         "labor": 0,
-        "materials": 27.15,
-        "total": 27.15,
+        "materials": 152.34,
+        "total": 152.34,
         "estimate": 2323.57,
         "laborEntries": [],
         "materialEntries": [
+          {
+            "d": "2026-12-08",
+            "amt": 125.19,
+            "cat": "Turn",
+            "ln": "halfacre",
+            "src": "ramp"
+          },
           {
             "d": "2025-05-08",
             "amt": 27.15,
@@ -32510,8 +32846,23 @@
       "key": "rl16|d22",
       "prop": "rl16",
       "unit": "D22",
-      "property_name": "rl16",
       "at_risk": [],
+      "property_name": "rl16",
+      "city": "Richland",
+      "addr": "1621 George Washington Way D22 Richland, WA 99354",
+      "unit_id": 607,
+      "unit_status": "Vacant-Rented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 130,
+      "move_out": "2026-07-31",
+      "available_on": "2026-09-21",
+      "ready_on": "2026-09-21",
+      "target_date": "2026-08-20",
+      "next_move_in": "2026-12-09",
+      "rent": "1443.00",
+      "bed_bath": "2/1.50",
+      "sqft": 975,
       "region": "Tri-Cities",
       "pm": {
         "projId": 243489,
@@ -32641,10 +32992,10 @@
       },
       "turn_end": "2026-09-30",
       "af_turn_end": "2026-10-01",
-      "stage": "Final Walk",
-      "stage_ord": 6,
-      "days_elapsed": null,
-      "days_to_turn": null,
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 61,
+      "days_to_turn": 61,
       "status": "complete"
     },
     {
@@ -34409,12 +34760,12 @@
       "addr": "12903 E Sprague Ave #8 Spokane Valley, WA 99216",
       "unit_id": 659,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 64,
       "move_out": "2026-10-05",
-      "available_on": "2026-12-11",
-      "ready_on": "2026-12-11",
+      "available_on": "2026-12-08",
+      "ready_on": "2026-12-08",
       "target_date": "2026-10-25",
       "next_move_in": null,
       "rent": "1365.00",
@@ -34597,8 +34948,8 @@
         ]
       },
       "turn_end": "2026-10-05",
-      "stage": "Carpet",
-      "stage_ord": 5,
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": 0,
       "status": "complete"
@@ -36129,8 +36480,8 @@
       "vacant": true,
       "days_vacant": 38,
       "move_out": "2026-10-31",
-      "available_on": "2026-12-09",
-      "ready_on": "2026-12-09",
+      "available_on": "2026-12-14",
+      "ready_on": "2026-12-14",
       "target_date": "2026-11-20",
       "next_move_in": null,
       "rent": "1295.00",
@@ -36215,7 +36566,7 @@
         "labor": 101.79,
         "materials": 0,
         "total": 101.79,
-        "estimate": 0,
+        "estimate": 4326.68,
         "laborEntries": [
           {
             "d": "2026-12-02",
@@ -42585,7 +42936,7 @@
         "labor": 876.25,
         "materials": 817.18,
         "total": 1693.43,
-        "estimate": 0,
+        "estimate": 1258.75,
         "laborEntries": [
           {
             "d": "2026-11-30",
@@ -42949,12 +43300,12 @@
       "addr": "1117 W 5th Ave - 10 Spokane, WA 9204",
       "unit_id": 453,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 161,
       "move_out": "2026-06-30",
-      "available_on": "2027-01-01",
-      "ready_on": "2027-01-01",
+      "available_on": "2026-12-08",
+      "ready_on": "2026-12-08",
       "target_date": "2026-07-20",
       "next_move_in": null,
       "rent": "895.00",
@@ -43298,8 +43649,8 @@
       },
       "turn_end": "2026-09-24",
       "af_turn_end": "2026-09-24",
-      "stage": "Final Walk",
-      "stage_ord": 6,
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 86,
       "days_to_turn": 86,
       "status": "complete"
@@ -43314,12 +43665,12 @@
       "addr": "1117 W 5th Ave - 11 Spokane, WA 98204",
       "unit_id": 454,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 85,
       "move_out": "2026-09-14",
-      "available_on": "2027-01-01",
-      "ready_on": "2027-01-01",
+      "available_on": "2026-12-08",
+      "ready_on": "2026-12-08",
       "target_date": "2026-10-04",
       "next_move_in": null,
       "rent": "895.00",
@@ -43606,8 +43957,8 @@
       },
       "turn_end": "2025-08-26",
       "af_turn_end": "2026-11-08",
-      "stage": "Walkthrough",
-      "stage_ord": 1,
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -384,
       "status": "complete"
@@ -43622,12 +43973,12 @@
       "addr": "1117 W 5th Ave - 3 Spokane, WA 9204",
       "unit_id": 450,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 113,
       "move_out": "2026-08-17",
-      "available_on": "2027-01-01",
-      "ready_on": "2027-01-01",
+      "available_on": "2026-12-08",
+      "ready_on": "2026-12-08",
       "target_date": "2026-09-06",
       "next_move_in": null,
       "rent": "925.00",
@@ -43757,8 +44108,8 @@
       },
       "turn_end": "2026-08-13",
       "af_turn_end": "2026-10-27",
-      "stage": "Maintenance",
-      "stage_ord": 3,
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -4,
       "status": "complete"

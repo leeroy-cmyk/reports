@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T12:23:06.772Z",
+  "fetched_at": "2026-12-08T23:42:38.811Z",
   "units": {
     "6": {
       "moveOut": "2026-08-19",
@@ -76,6 +76,13 @@
       "status": "Vacant-Unrented",
       "prop": "p705",
       "unit": "11",
+      "city": "Spokane Valley"
+    },
+    "229": {
+      "moveOut": "2027-01-31",
+      "status": "Notice-Unrented",
+      "prop": "p705",
+      "unit": "13",
       "city": "Spokane Valley"
     },
     "233": {
@@ -227,7 +234,7 @@
     },
     "387": {
       "moveOut": "2026-11-13",
-      "status": "Vacant-Unrented",
+      "status": "Vacant-Rented",
       "prop": "ps25",
       "unit": "D29",
       "city": "Pasco"
@@ -293,6 +300,13 @@
       "status": "Vacant-Unrented",
       "prop": "ps17",
       "unit": "B2",
+      "city": "Pasco"
+    },
+    "417": {
+      "moveOut": "2026-12-12",
+      "status": "Notice-Unrented",
+      "prop": "ps17",
+      "unit": "B3",
       "city": "Pasco"
     },
     "424": {
@@ -468,6 +482,13 @@
       "status": "Vacant-Unrented",
       "prop": "rl16",
       "unit": "D21",
+      "city": "Richland"
+    },
+    "607": {
+      "moveOut": "2026-07-31",
+      "status": "Vacant-Rented",
+      "prop": "rl16",
+      "unit": "D22",
       "city": "Richland"
     },
     "659": {
@@ -965,13 +986,6 @@
       "status": "Vacant-Unrented",
       "prop": "c702",
       "unit": "C305",
-      "city": "Spokane"
-    },
-    "1323": {
-      "moveOut": null,
-      "status": "Vacant-Unrented",
-      "prop": "c702",
-      "unit": "C306",
       "city": "Spokane"
     },
     "1335": {
@@ -2779,6 +2793,43 @@
       "city": "Spokane Valley",
       "from": "2026-10-31",
       "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "moveout_new",
+      "unit_id": "229",
+      "prop": "p705",
+      "unit": "13",
+      "city": "Spokane Valley",
+      "to": "2027-01-31"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "moveout_new",
+      "unit_id": "417",
+      "prop": "ps17",
+      "unit": "B3",
+      "city": "Pasco",
+      "to": "2026-12-12"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "moveout_new",
+      "unit_id": "607",
+      "prop": "rl16",
+      "unit": "D22",
+      "city": "Richland",
+      "to": "2026-07-31"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "moveout_removed",
+      "unit_id": "1323",
+      "prop": "c702",
+      "unit": "C306",
+      "city": "Spokane",
+      "from": null,
+      "was_status": "Vacant-Unrented"
     }
   ]
 }
