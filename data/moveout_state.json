@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T23:42:38.811Z",
+  "fetched_at": "2026-12-09T07:59:51.531Z",
   "units": {
     "6": {
       "moveOut": "2026-08-19",
@@ -913,7 +913,7 @@
     },
     "1203": {
       "moveOut": null,
-      "status": "Vacant-Rented",
+      "status": "Vacant-Unrented",
       "prop": "tc68",
       "unit": "B54",
       "city": "Tacoma"
@@ -951,6 +951,13 @@
       "status": "Notice-Unrented",
       "prop": "c702",
       "unit": "A202",
+      "city": "Spokane"
+    },
+    "1279": {
+      "moveOut": "2026-12-12",
+      "status": "Notice-Unrented",
+      "prop": "c702",
+      "unit": "A203",
       "city": "Spokane"
     },
     "1303": {
@@ -1032,7 +1039,7 @@
     },
     "1383": {
       "moveOut": "2026-10-20",
-      "status": "Vacant-Unrented",
+      "status": "Vacant-Rented",
       "prop": "c702",
       "unit": "G105",
       "city": "Spokane"
@@ -1116,16 +1123,6 @@
     }
   },
   "changes": [
-    {
-      "date": "2026-10-09",
-      "type": "moveout_removed",
-      "unit_id": "228",
-      "prop": "p705",
-      "unit": "12",
-      "city": "Spokane Valley",
-      "from": "2026-09-16",
-      "was_status": "Vacant-Rented"
-    },
     {
       "date": "2026-10-10",
       "type": "moveout_removed",
@@ -2830,6 +2827,15 @@
       "city": "Spokane",
       "from": null,
       "was_status": "Vacant-Unrented"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "moveout_new",
+      "unit_id": "1279",
+      "prop": "c702",
+      "unit": "A203",
+      "city": "Spokane",
+      "to": "2026-12-12"
     }
   ]
 }
