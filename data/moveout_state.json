@@ -1,6 +1,13 @@
 {
-  "fetched_at": "2026-12-09T07:59:51.531Z",
+  "fetched_at": "2026-12-09T23:20:33.395Z",
   "units": {
+    "2": {
+      "moveOut": "2026-07-31",
+      "status": "Vacant-Unrented",
+      "prop": "a916",
+      "unit": "1",
+      "city": "Spokane"
+    },
     "6": {
       "moveOut": "2026-08-19",
       "status": "Vacant-Unrented",
@@ -484,13 +491,6 @@
       "unit": "D21",
       "city": "Richland"
     },
-    "607": {
-      "moveOut": "2026-07-31",
-      "status": "Vacant-Rented",
-      "prop": "rl16",
-      "unit": "D22",
-      "city": "Richland"
-    },
     "659": {
       "moveOut": "2026-10-05",
       "status": "Vacant-Unrented",
@@ -864,7 +864,7 @@
     },
     "1152": {
       "moveOut": "2026-07-12",
-      "status": "Vacant-Unrented",
+      "status": "Vacant-Rented",
       "prop": "tc68",
       "unit": "A03",
       "city": "Tacoma"
@@ -1002,13 +1002,6 @@
       "unit": "D203",
       "city": "Spokane"
     },
-    "1347": {
-      "moveOut": "2026-11-06",
-      "status": "Vacant-Unrented",
-      "prop": "c702",
-      "unit": "E101",
-      "city": "Spokane"
-    },
     "1349": {
       "moveOut": "2026-10-15",
       "status": "Vacant-Unrented",
@@ -1023,25 +1016,11 @@
       "unit": "E203",
       "city": "Spokane"
     },
-    "1368": {
-      "moveOut": "2026-10-13",
-      "status": "Vacant-Unrented",
-      "prop": "c702",
-      "unit": "F106",
-      "city": "Spokane"
-    },
     "1380": {
       "moveOut": "2026-11-09",
       "status": "Vacant-Unrented",
       "prop": "c702",
       "unit": "G102",
-      "city": "Spokane"
-    },
-    "1383": {
-      "moveOut": "2026-10-20",
-      "status": "Vacant-Rented",
-      "prop": "c702",
-      "unit": "G105",
       "city": "Spokane"
     },
     "1391": {
@@ -1084,6 +1063,13 @@
       "status": "Vacant-Unrented",
       "prop": "c702",
       "unit": "J106",
+      "city": "Spokane"
+    },
+    "1423": {
+      "moveOut": "2026-12-12",
+      "status": "Notice-Unrented",
+      "prop": "c702",
+      "unit": "J201",
       "city": "Spokane"
     },
     "1427": {
@@ -2836,6 +2822,64 @@
       "unit": "A203",
       "city": "Spokane",
       "to": "2026-12-12"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "moveout_new",
+      "unit_id": "2",
+      "prop": "a916",
+      "unit": "1",
+      "city": "Spokane",
+      "to": "2026-07-31"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "moveout_new",
+      "unit_id": "1423",
+      "prop": "c702",
+      "unit": "J201",
+      "city": "Spokane",
+      "to": "2026-12-12"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "moveout_removed",
+      "unit_id": "607",
+      "prop": "rl16",
+      "unit": "D22",
+      "city": "Richland",
+      "from": "2026-07-31",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "moveout_removed",
+      "unit_id": "1347",
+      "prop": "c702",
+      "unit": "E101",
+      "city": "Spokane",
+      "from": "2026-11-06",
+      "was_status": "Vacant-Unrented"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "moveout_removed",
+      "unit_id": "1368",
+      "prop": "c702",
+      "unit": "F106",
+      "city": "Spokane",
+      "from": "2026-10-13",
+      "was_status": "Vacant-Unrented"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "moveout_removed",
+      "unit_id": "1383",
+      "prop": "c702",
+      "unit": "G105",
+      "city": "Spokane",
+      "from": "2026-10-20",
+      "was_status": "Vacant-Rented"
     }
   ]
 }
