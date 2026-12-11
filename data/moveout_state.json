@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T11:26:39.397Z",
+  "fetched_at": "2026-12-11T04:37:49.642Z",
   "units": {
     "2": {
       "moveOut": "2026-07-31",
@@ -56,6 +56,13 @@
       "prop": "b101",
       "unit": "16",
       "city": "Spokane"
+    },
+    "184": {
+      "moveOut": "2026-12-31",
+      "status": "Notice-Unrented",
+      "prop": "ms43",
+      "unit": "434",
+      "city": "Missoula"
     },
     "218": {
       "moveOut": "2026-10-31",
@@ -239,13 +246,6 @@
       "unit": "C18",
       "city": "Pasco"
     },
-    "387": {
-      "moveOut": "2026-11-13",
-      "status": "Vacant-Rented",
-      "prop": "ps25",
-      "unit": "D29",
-      "city": "Pasco"
-    },
     "390": {
       "moveOut": "2026-10-31",
       "status": "Vacant-Unrented",
@@ -265,13 +265,6 @@
       "status": "Vacant-Unrented",
       "prop": "ps25",
       "unit": "F41",
-      "city": "Pasco"
-    },
-    "403": {
-      "moveOut": "2026-09-30",
-      "status": "Vacant-Rented",
-      "prop": "ps17",
-      "unit": "A1",
       "city": "Pasco"
     },
     "409": {
@@ -535,7 +528,7 @@
     },
     "718": {
       "moveOut": "2026-07-31",
-      "status": "Vacant-Unrented",
+      "status": "Vacant-Rented",
       "prop": "c313",
       "unit": "10",
       "city": "Spokane"
@@ -860,6 +853,13 @@
       "status": "Vacant-Rented",
       "prop": "tc68",
       "unit": "A15",
+      "city": "Tacoma"
+    },
+    "1169": {
+      "moveOut": "2026-07-31",
+      "status": "Vacant-Rented",
+      "prop": "tc68",
+      "unit": "A20",
       "city": "Tacoma"
     },
     "1182": {
@@ -2887,6 +2887,44 @@
       "unit": "A20",
       "city": "Tacoma",
       "from": "2026-07-31",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "moveout_new",
+      "unit_id": "184",
+      "prop": "ms43",
+      "unit": "434",
+      "city": "Missoula",
+      "to": "2026-12-31"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "moveout_new",
+      "unit_id": "1169",
+      "prop": "tc68",
+      "unit": "A20",
+      "city": "Tacoma",
+      "to": "2026-07-31"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "moveout_removed",
+      "unit_id": "387",
+      "prop": "ps25",
+      "unit": "D29",
+      "city": "Pasco",
+      "from": "2026-11-13",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "moveout_removed",
+      "unit_id": "403",
+      "prop": "ps17",
+      "unit": "A1",
+      "city": "Pasco",
+      "from": "2026-09-30",
       "was_status": "Vacant-Rented"
     }
   ]
