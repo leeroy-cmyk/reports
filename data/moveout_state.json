@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T04:37:49.642Z",
+  "fetched_at": "2026-12-11T21:28:26.057Z",
   "units": {
     "2": {
       "moveOut": "2026-07-31",
@@ -244,6 +244,13 @@
       "status": "Vacant-Unrented",
       "prop": "ps25",
       "unit": "C18",
+      "city": "Pasco"
+    },
+    "387": {
+      "moveOut": "2026-11-13",
+      "status": "Vacant-Rented",
+      "prop": "ps25",
+      "unit": "D29",
       "city": "Pasco"
     },
     "390": {
@@ -855,13 +862,6 @@
       "unit": "A15",
       "city": "Tacoma"
     },
-    "1169": {
-      "moveOut": "2026-07-31",
-      "status": "Vacant-Rented",
-      "prop": "tc68",
-      "unit": "A20",
-      "city": "Tacoma"
-    },
     "1182": {
       "moveOut": "2026-12-15",
       "status": "Notice-Unrented",
@@ -926,8 +926,8 @@
       "city": "Spokane"
     },
     "1279": {
-      "moveOut": "2026-12-12",
-      "status": "Notice-Unrented",
+      "moveOut": "2026-12-08",
+      "status": "Vacant-Rented",
       "prop": "c702",
       "unit": "A203",
       "city": "Spokane"
@@ -990,7 +990,7 @@
     },
     "1380": {
       "moveOut": "2026-11-09",
-      "status": "Vacant-Unrented",
+      "status": "Vacant-Rented",
       "prop": "c702",
       "unit": "G102",
       "city": "Spokane"
@@ -1088,15 +1088,6 @@
     }
   },
   "changes": [
-    {
-      "date": "2026-10-11",
-      "type": "moveout_new",
-      "unit_id": "1198",
-      "prop": "tc68",
-      "unit": "B49",
-      "city": "Tacoma",
-      "to": "2026-10-31"
-    },
     {
       "date": "2026-10-12",
       "type": "moveout_new",
@@ -2925,6 +2916,35 @@
       "unit": "A1",
       "city": "Pasco",
       "from": "2026-09-30",
+      "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "moveout_new",
+      "unit_id": "387",
+      "prop": "ps25",
+      "unit": "D29",
+      "city": "Pasco",
+      "to": "2026-11-13"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "moveout_changed",
+      "unit_id": "1279",
+      "prop": "c702",
+      "unit": "A203",
+      "city": "Spokane",
+      "from": "2026-12-12",
+      "to": "2026-12-08"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "moveout_removed",
+      "unit_id": "1169",
+      "prop": "tc68",
+      "unit": "A20",
+      "city": "Tacoma",
+      "from": "2026-07-31",
       "was_status": "Vacant-Rented"
     }
   ]
