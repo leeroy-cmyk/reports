@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-12T11:26:12.082Z",
+  "fetched_at": "2026-12-13T03:10:40.253Z",
   "summary": {
     "as_of": "2026-12-12",
-    "units": 247,
+    "units": 249,
     "active": 25,
-    "ready": 44,
-    "notice": 10,
+    "ready": 43,
+    "notice": 11,
     "at_risk": 24,
     "unscheduled": 24,
-    "accruing": 12641.91,
+    "accruing": 12987.24,
     "avg_days_open": 60,
     "revenue_at_risk": 1172.4
   },
@@ -21630,6 +21630,44 @@
       "status": "other"
     },
     {
+      "key": "m221|21",
+      "prop": "m221",
+      "unit": "21",
+      "at_risk": [],
+      "property_name": "m221",
+      "city": "Spokane",
+      "addr": "1221 N Monroe St  - 21 Spokane, WA 99201",
+      "unit_id": 426,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2026-12-31",
+      "available_on": "2024-05-10",
+      "ready_on": "2024-05-10",
+      "target_date": "2027-01-20",
+      "next_move_in": null,
+      "rent": "1252.00",
+      "bed_bath": "2/1.00",
+      "sqft": 600,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "m221-21",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": null,
+      "status": "notice"
+    },
+    {
       "key": "m221|33",
       "prop": "m221",
       "unit": "33",
@@ -34888,11 +34926,18 @@
       "next_appt": null,
       "cost": {
         "code": "s129-8",
-        "labor": 555.69,
+        "labor": 596.64,
         "materials": 503.28,
-        "total": 1058.97,
+        "total": 1099.92,
         "estimate": 2942.78,
         "laborEntries": [
+          {
+            "d": "2026-12-12",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.22,
+            "cost": 31.42,
+            "cat": "Turn"
+          },
           {
             "d": "2026-12-10",
             "emp": "Ronald D. Cramer",
@@ -34903,8 +34948,8 @@
           {
             "d": "2026-12-07",
             "emp": "Ronald D. Cramer",
-            "hrs": 1.4,
-            "cost": 36.05,
+            "hrs": 1.77,
+            "cost": 45.58,
             "cat": "Turn"
           },
           {
@@ -36294,6 +36339,59 @@
       "status": "complete"
     },
     {
+      "key": "tc34|a104",
+      "prop": "tc34",
+      "unit": "A104",
+      "at_risk": [],
+      "property_name": "tc34",
+      "city": "Tacoma",
+      "addr": "3401 Pacific Ave A104 Tacoma, WA 98418",
+      "unit_id": 809,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2026-12-16",
+      "available_on": "2025-04-01",
+      "ready_on": "2025-04-01",
+      "target_date": "2027-01-05",
+      "next_move_in": null,
+      "rent": "1295.00",
+      "bed_bath": "1/1.00",
+      "sqft": 650,
+      "region": "Tacoma",
+      "pm": {
+        "projId": 159785,
+        "name": "Turn - 3401 Pacific Ave UNIT A104",
+        "status": "COMPLETE",
+        "done": 7,
+        "total": 7,
+        "first_appt": null,
+        "final_walk": null,
+        "final_walk_done": "2025-03-27",
+        "completed_date": "2025-03-27",
+        "due": "2025-04-01",
+        "next_task": null,
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "tc34-A104",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "turn_end": "2025-03-27",
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": -629,
+      "status": "complete"
+    },
+    {
       "key": "tc34|a206",
       "prop": "tc34",
       "unit": "A206",
@@ -36702,9 +36800,9 @@
       "next_appt": null,
       "cost": {
         "code": "tc34-B110",
-        "labor": 580.5,
+        "labor": 925.83,
         "materials": 0,
-        "total": 580.5,
+        "total": 925.83,
         "estimate": 4326.68,
         "laborEntries": [
           {
@@ -36719,6 +36817,20 @@
             "emp": "Armani Mitchell",
             "hrs": 9.5,
             "cost": 256.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-08",
+            "emp": "Armani Mitchell",
+            "hrs": 8.57,
+            "cost": 231.39,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-07",
+            "emp": "Armani Mitchell",
+            "hrs": 4.22,
+            "cost": 113.94,
             "cat": "Turn"
           },
           {
@@ -39756,23 +39868,8 @@
       "key": "tc68|b54",
       "prop": "tc68",
       "unit": "B54",
-      "at_risk": [],
       "property_name": "tc68",
-      "city": "Tacoma",
-      "addr": "6830 Tacoma Mall Blvd Apt B54 Tacoma, WA 98409",
-      "unit_id": 1203,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "Yes",
-      "vacant": true,
-      "days_vacant": 0,
-      "move_out": null,
-      "available_on": "2026-11-18",
-      "ready_on": "2026-11-18",
-      "target_date": null,
-      "next_move_in": null,
-      "rent": "1595.00",
-      "bed_bath": "2/1.00",
-      "sqft": 980,
+      "at_risk": [],
       "region": "Tacoma",
       "pm": {
         "projId": 217884,
@@ -40083,11 +40180,11 @@
           }
         ]
       },
-      "stage": "Ready",
-      "stage_ord": 7,
+      "stage": "Paint",
+      "stage_ord": 2,
       "days_elapsed": null,
       "days_to_turn": null,
-      "status": "ready"
+      "status": "other"
     },
     {
       "key": "tc68|b57",
@@ -42907,11 +43004,32 @@
       "next_appt": null,
       "cost": {
         "code": "v202-11",
-        "labor": 95,
-        "materials": 0,
-        "total": 95,
+        "labor": 179.21,
+        "materials": 344.73,
+        "total": 523.94,
         "estimate": 0,
         "laborEntries": [
+          {
+            "d": "2026-12-12",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.5,
+            "cost": 12.88,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-12",
+            "emp": "Ronald D. Cramer",
+            "hrs": 2,
+            "cost": 51.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-12",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.77,
+            "cost": 19.83,
+            "cat": "Turn"
+          },
           {
             "d": "2026-04-01",
             "emp": "Micheal N. Magoon",
@@ -42955,7 +43073,15 @@
             "cat": "Turn"
           }
         ],
-        "materialEntries": []
+        "materialEntries": [
+          {
+            "d": "2026-12-12",
+            "amt": 344.73,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          }
+        ]
       },
       "turn_end": "2026-04-08",
       "stage": null,
