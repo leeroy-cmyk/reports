@@ -1,19 +1,157 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-13T03:10:40.253Z",
+  "fetched_at": "2026-12-14T07:27:26.552Z",
   "summary": {
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "units": 249,
     "active": 25,
-    "ready": 43,
-    "notice": 11,
+    "ready": 46,
+    "notice": 10,
     "at_risk": 24,
-    "unscheduled": 24,
-    "accruing": 12987.24,
-    "avg_days_open": 60,
-    "revenue_at_risk": 1172.4
+    "unscheduled": 23,
+    "accruing": 11428.57,
+    "avg_days_open": 54,
+    "revenue_at_risk": 1147.3
   },
   "rows": [
+    {
+      "key": "rl21|11",
+      "prop": "rl21",
+      "unit": "11",
+      "at_risk": [
+        "Available date passed",
+        "Nothing scheduled",
+        "Over 45 days vacant"
+      ],
+      "property_name": "rl21",
+      "city": "Richland",
+      "addr": "2153 Stevens Drive #11 Richland, WA 99354",
+      "unit_id": 765,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 186,
+      "move_out": "2026-06-10",
+      "available_on": "2026-12-03",
+      "ready_on": "2026-12-03",
+      "target_date": "2026-06-30",
+      "next_move_in": null,
+      "rent": "850.00",
+      "bed_bath": "0/1.00",
+      "sqft": 260,
+      "region": "Tri-Cities",
+      "pm": {
+        "projId": 236394,
+        "name": "Standard Unit Turn",
+        "status": "ACTIVE",
+        "done": 0,
+        "total": 9,
+        "first_appt": null,
+        "final_walk": "2026-11-26",
+        "final_walk_done": null,
+        "completed_date": null,
+        "due": "2026-07-23",
+        "next_task": null,
+        "tasks": [
+          {
+            "task": "A - Initial walkthrough",
+            "cat": "walkthrough",
+            "done": false,
+            "date": "2026-09-24",
+            "who": "Margarito Saldana",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Appfolio Estimate",
+            "cat": "estimate",
+            "done": false,
+            "date": null,
+            "who": "Dulce Salinas",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "C - Paint",
+            "cat": "paint",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Schedule Vendors",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": "Margarito Saldana",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": false,
+            "date": "2026-11-26",
+            "who": "Margarito Saldana",
+            "completed": null,
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "rl21-11",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Walkthrough",
+      "stage_ord": 1,
+      "days_elapsed": 186,
+      "days_to_turn": null,
+      "status": "active"
+    },
     {
       "key": "c702|e103",
       "prop": "c702",
@@ -29,7 +167,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 58,
+      "days_vacant": 59,
       "move_out": "2026-10-15",
       "available_on": "2027-01-04",
       "ready_on": "2027-01-04",
@@ -51,7 +189,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 58,
+      "days_elapsed": 59,
       "days_to_turn": null,
       "status": "active"
     },
@@ -70,7 +208,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 58,
+      "days_vacant": 59,
       "move_out": "2026-10-15",
       "available_on": "2027-01-07",
       "ready_on": "2027-01-07",
@@ -100,7 +238,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 58,
+      "days_elapsed": 59,
       "days_to_turn": null,
       "status": "active"
     },
@@ -119,7 +257,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 59,
+      "days_vacant": 60,
       "move_out": "2026-10-14",
       "available_on": "2027-01-20",
       "ready_on": "2027-01-20",
@@ -141,7 +279,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 59,
+      "days_elapsed": 60,
       "days_to_turn": null,
       "status": "active"
     },
@@ -160,7 +298,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 59,
+      "days_vacant": 60,
       "move_out": "2026-10-14",
       "available_on": "2026-12-28",
       "ready_on": "2026-12-28",
@@ -191,7 +329,7 @@
       "af_turn_end": "2026-10-19",
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 59,
+      "days_elapsed": 60,
       "days_to_turn": null,
       "status": "active"
     },
@@ -210,7 +348,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 70,
+      "days_vacant": 71,
       "move_out": "2026-10-03",
       "available_on": "2027-01-11",
       "ready_on": "2027-01-11",
@@ -232,830 +370,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 70,
-      "days_to_turn": null,
-      "status": "active"
-    },
-    {
-      "key": "p705|17",
-      "prop": "p705",
-      "unit": "17",
-      "at_risk": [
-        "Available date passed",
-        "Over 45 days vacant"
-      ],
-      "property_name": "p705",
-      "city": "Spokane Valley",
-      "addr": "2705 N Pines Rd - 17 Spokane Valley, WA 99206",
-      "unit_id": 233,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
-      "vacant": true,
-      "days_vacant": 194,
-      "move_out": "2026-06-01",
-      "available_on": "2026-12-11",
-      "ready_on": "2026-12-11",
-      "target_date": "2026-06-21",
-      "next_move_in": null,
-      "rent": "1295.00",
-      "bed_bath": "2/1.00",
-      "sqft": 840,
-      "region": "Spokane",
-      "pm": {
-        "projId": 223542,
-        "name": "Standard Unit Turn",
-        "status": "ACTIVE",
-        "done": 5,
-        "total": 11,
-        "first_appt": "2026-08-26",
-        "final_walk": "2026-09-23",
-        "final_walk_done": null,
-        "completed_date": "2026-09-16",
-        "due": "2026-07-13",
-        "next_task": {
-          "date": "2026-10-31",
-          "task": "cleaning"
-        },
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": true,
-            "date": "2026-06-04",
-            "who": "Micheal Magoon",
-            "completed": "2026-06-11",
-            "vendor": false
-          },
-          {
-            "task": "Appfolio Estimate",
-            "cat": "estimate",
-            "done": true,
-            "date": null,
-            "who": "Dulce Salinas",
-            "completed": "2026-06-11",
-            "vendor": false
-          },
-          {
-            "task": "C - Paint",
-            "cat": "paint",
-            "done": true,
-            "date": "2026-08-26",
-            "who": "Ron Cramer",
-            "completed": "2026-09-11",
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": true,
-            "date": "2026-08-31",
-            "who": "Ron Cramer",
-            "completed": "2026-09-11",
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance (clone)",
-            "cat": "maintenance",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": false,
-            "date": "2026-09-19",
-            "who": "SPO Cleaning",
-            "completed": null,
-            "vendor": true
-          },
-          {
-            "task": "Install fridge",
-            "cat": "other",
-            "done": true,
-            "date": "2026-09-16",
-            "who": "Ron Cramer",
-            "completed": "2026-09-16",
-            "vendor": false
-          },
-          {
-            "task": "Punch List",
-            "cat": "other",
-            "done": false,
-            "date": "2026-10-01",
-            "who": "Ron Cramer",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Schedule Vendors",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": false,
-            "date": "2026-09-23",
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": null,
-      "cost": {
-        "code": "p705-17",
-        "labor": 2142.56,
-        "materials": 2459.39,
-        "total": 4601.95,
-        "estimate": 2946.13,
-        "laborEntries": [
-          {
-            "d": "2026-09-16",
-            "emp": "Micheal N. Magoon",
-            "hrs": 0.67,
-            "cost": 16.75,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-16",
-            "emp": "Micheal N. Magoon",
-            "hrs": 0.62,
-            "cost": 15.5,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-11",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.83,
-            "cost": 21.37,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-10",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.88,
-            "cost": 22.66,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-10",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.87,
-            "cost": 22.4,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-10",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.18,
-            "cost": 30.39,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-10",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.12,
-            "cost": 28.84,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-10",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.13,
-            "cost": 29.1,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.7,
-            "cost": 18.02,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.92,
-            "cost": 23.69,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.03,
-            "cost": 26.52,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.93,
-            "cost": 23.95,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.42,
-            "cost": 10.82,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.78,
-            "cost": 20.09,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.15,
-            "cost": 29.61,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.68,
-            "cost": 17.51,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.03,
-            "cost": 26.52,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.17,
-            "cost": 30.13,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.22,
-            "cost": 31.42,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.85,
-            "cost": 21.89,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.32,
-            "cost": 33.99,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-08",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.97,
-            "cost": 24.98,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1,
-            "cost": 25.75,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.87,
-            "cost": 22.4,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.93,
-            "cost": 23.95,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.73,
-            "cost": 18.8,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.02,
-            "cost": 0.52,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.77,
-            "cost": 19.83,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.77,
-            "cost": 19.83,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.13,
-            "cost": 29.1,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-03",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.88,
-            "cost": 22.66,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-03",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.95,
-            "cost": 24.46,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-03",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.75,
-            "cost": 19.31,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-03",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1,
-            "cost": 25.75,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-03",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.12,
-            "cost": 28.84,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-03",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.05,
-            "cost": 27.04,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-03",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.25,
-            "cost": 32.19,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-02",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.12,
-            "cost": 28.84,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-02",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.17,
-            "cost": 4.38,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-02",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.98,
-            "cost": 50.99,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-02",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.23,
-            "cost": 5.92,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-02",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.88,
-            "cost": 22.66,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-01",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.52,
-            "cost": 39.14,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-01",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.92,
-            "cost": 23.69,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-01",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.92,
-            "cost": 23.69,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-01",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.93,
-            "cost": 23.95,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-01",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.08,
-            "cost": 27.81,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-01",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.08,
-            "cost": 27.81,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-01",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.07,
-            "cost": 27.55,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-31",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.42,
-            "cost": 10.82,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-28",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.32,
-            "cost": 33.99,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-28",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.87,
-            "cost": 22.4,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-28",
-            "emp": "Ronald D. Cramer",
-            "hrs": 2,
-            "cost": 51.5,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-28",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.17,
-            "cost": 30.13,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-28",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.83,
-            "cost": 21.37,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-27",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.63,
-            "cost": 41.97,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-27",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1,
-            "cost": 25.75,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-27",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.47,
-            "cost": 12.1,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-27",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.45,
-            "cost": 37.34,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-27",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.4,
-            "cost": 36.05,
-            "cat": "Turn"
-          }
-        ],
-        "materialEntries": [
-          {
-            "d": "2026-12-07",
-            "amt": 19.31,
-            "cat": "Turn",
-            "ln": "normandin",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-12-07",
-            "amt": 94.88,
-            "cat": "Turn",
-            "ln": "normandin",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-12-06",
-            "amt": -46.33,
-            "cat": "Turn",
-            "ln": "normandin",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-12-04",
-            "amt": 250.5,
-            "cat": "Turn",
-            "ln": "normandin",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-10-29",
-            "amt": 234.28,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-21",
-            "amt": 46.33,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-16",
-            "amt": 598.41,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-04",
-            "amt": 246.25,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-04",
-            "amt": 235.94,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-28",
-            "amt": 173.08,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-27",
-            "amt": 527.22,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-25",
-            "amt": 79.52,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          }
-        ]
-      },
-      "stage": "Maintenance",
-      "stage_ord": 3,
-      "days_elapsed": 194,
-      "days_to_turn": null,
-      "status": "active"
-    },
-    {
-      "key": "a511|102",
-      "prop": "a511",
-      "unit": "102",
-      "at_risk": [
-        "Over 45 days vacant"
-      ],
-      "property_name": "a511",
-      "city": "Spokane",
-      "addr": "511 E Augusta Ave #102 Spokane, WA 99207",
-      "unit_id": 778,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
-      "vacant": true,
-      "days_vacant": 168,
-      "move_out": "2026-06-27",
-      "available_on": "2026-12-16",
-      "ready_on": "2026-12-16",
-      "target_date": "2026-07-17",
-      "next_move_in": null,
-      "rent": "1128.00",
-      "bed_bath": "1/1.00",
-      "sqft": 600,
-      "region": "Spokane",
-      "pm": {
-        "projId": 222914,
-        "name": "Standard Unit Turn",
-        "status": "ACTIVE",
-        "done": 3,
-        "total": 8,
-        "first_appt": "2026-11-05",
-        "final_walk": "2026-11-13",
-        "final_walk_done": null,
-        "completed_date": "2026-07-14",
-        "due": "2026-08-06",
-        "next_task": {
-          "date": "2026-11-05",
-          "task": "maintenance"
-        },
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": true,
-            "date": "2026-06-29",
-            "who": "Scott Higley",
-            "completed": "2026-06-29",
-            "vendor": false
-          },
-          {
-            "task": "Appfolio Estimate",
-            "cat": "estimate",
-            "done": true,
-            "date": null,
-            "who": "Dulce Salinas",
-            "completed": "2026-07-01",
-            "vendor": false
-          },
-          {
-            "task": "C - Paint",
-            "cat": "paint",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": false,
-            "date": "2026-11-05",
-            "who": "Ron Cramer",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": true,
-            "date": "2026-07-14",
-            "who": "AllKlean",
-            "completed": "2026-07-14",
-            "vendor": true
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": false,
-            "date": "2026-08-19",
-            "who": "SPO Cleaning",
-            "completed": null,
-            "vendor": true
-          },
-          {
-            "task": "Schedule Vendors",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": false,
-            "date": "2026-11-13",
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": null,
-      "cost": {
-        "code": "a511-102",
-        "labor": 150.5,
-        "materials": 0,
-        "total": 150.5,
-        "estimate": 2030.82,
-        "laborEntries": [
-          {
-            "d": "2026-12-10",
-            "emp": "Micheal N. Magoon",
-            "hrs": 0.62,
-            "cost": 15.5,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-12-10",
-            "emp": "Micheal N. Magoon",
-            "hrs": 1.03,
-            "cost": 25.75,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-12-10",
-            "emp": "Micheal N. Magoon",
-            "hrs": 2,
-            "cost": 50,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-12-10",
-            "emp": "Micheal N. Magoon",
-            "hrs": 2.37,
-            "cost": 59.25,
-            "cat": "Turn"
-          }
-        ],
-        "materialEntries": []
-      },
-      "stage": "Paint",
-      "stage_ord": 2,
-      "days_elapsed": 168,
+      "days_elapsed": 71,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1073,7 +388,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 37,
+      "days_vacant": 38,
       "move_out": "2026-11-05",
       "available_on": "2026-12-21",
       "ready_on": "2026-12-21",
@@ -1124,7 +439,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 37,
+      "days_elapsed": 38,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1142,7 +457,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 195,
+      "days_vacant": 196,
       "move_out": "2026-05-31",
       "available_on": "2026-12-20",
       "ready_on": "2026-12-20",
@@ -1458,7 +773,7 @@
       "af_turn_end": "2026-11-08",
       "stage": "Carpet",
       "stage_ord": 5,
-      "days_elapsed": 195,
+      "days_elapsed": 196,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1476,7 +791,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 29,
+      "days_vacant": 30,
       "move_out": "2026-11-13",
       "available_on": "2027-01-05",
       "ready_on": "2027-01-05",
@@ -1498,7 +813,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 29,
+      "days_elapsed": 30,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1516,7 +831,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 10,
+      "days_vacant": 11,
       "move_out": "2026-12-02",
       "available_on": "2026-12-22",
       "ready_on": "2026-12-22",
@@ -1538,7 +853,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 10,
+      "days_elapsed": 11,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1556,7 +871,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 11,
+      "days_vacant": 12,
       "move_out": "2026-12-01",
       "available_on": "2027-01-01",
       "ready_on": "2027-01-01",
@@ -1593,7 +908,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 11,
+      "days_elapsed": 12,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1611,7 +926,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 33,
+      "days_vacant": 34,
       "move_out": "2026-11-09",
       "available_on": "2026-12-23",
       "ready_on": "2026-12-23",
@@ -1633,119 +948,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 33,
-      "days_to_turn": null,
-      "status": "active"
-    },
-    {
-      "key": "c702|g208",
-      "prop": "c702",
-      "unit": "G208",
-      "at_risk": [
-        "Over 45 days vacant"
-      ],
-      "property_name": "c702",
-      "city": "Spokane",
-      "addr": "7012 N Colton St G208 Spokane, WA 99208",
-      "unit_id": 1394,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
-      "vacant": true,
-      "days_vacant": 83,
-      "move_out": "2026-09-20",
-      "available_on": "2026-12-14",
-      "ready_on": "2026-12-14",
-      "target_date": "2026-10-10",
-      "next_move_in": null,
-      "rent": "1595.00",
-      "bed_bath": "3/2.00",
-      "sqft": 1250,
-      "region": "Spokane",
-      "pm": {
-        "projId": 244688,
-        "name": "Standard Unit Turn",
-        "status": "ACTIVE",
-        "done": 3,
-        "total": 7,
-        "first_appt": "2026-10-12",
-        "final_walk": "2026-10-12",
-        "final_walk_done": null,
-        "completed_date": "2026-10-02",
-        "due": "2026-10-19",
-        "next_task": {
-          "date": "2026-10-09",
-          "task": "cleaning"
-        },
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": true,
-            "date": "2026-09-25",
-            "who": "Matt Romme",
-            "completed": "2026-09-29",
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": true,
-            "date": "2026-10-12",
-            "who": "Brady Smith",
-            "completed": "2026-10-02",
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": false,
-            "date": "2026-10-09",
-            "who": "U&K Properties LLC",
-            "completed": null,
-            "vendor": true
-          },
-          {
-            "task": "Schedule Vendors",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": false,
-            "date": "2026-10-12",
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": null,
-      "cost": {
-        "code": "c702-G208",
-        "labor": 0,
-        "materials": 0,
-        "total": 0,
-        "estimate": 7095.37,
-        "laborEntries": [],
-        "materialEntries": []
-      },
-      "stage": "Carpet",
-      "stage_ord": 5,
-      "days_elapsed": 83,
+      "days_elapsed": 34,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1763,7 +966,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 3,
+      "days_vacant": 4,
       "move_out": "2026-12-09",
       "available_on": "2026-12-29",
       "ready_on": "2026-12-29",
@@ -1793,7 +996,47 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 3,
+      "days_elapsed": 4,
+      "days_to_turn": null,
+      "status": "active"
+    },
+    {
+      "key": "c702|j201",
+      "prop": "c702",
+      "unit": "J201",
+      "at_risk": [
+        "Nothing scheduled"
+      ],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7010 N Colton St J201 Spokane, WA 99208",
+      "unit_id": 1423,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 1,
+      "move_out": "2026-12-12",
+      "available_on": "2027-01-01",
+      "ready_on": "2027-01-01",
+      "target_date": "2027-01-01",
+      "next_move_in": null,
+      "rent": "1565.00",
+      "bed_bath": "3/2.00",
+      "sqft": 1250,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "c702-J201",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": null,
+      "stage_ord": 0,
+      "days_elapsed": 1,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1811,7 +1054,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 14,
+      "days_vacant": 15,
       "move_out": "2026-11-28",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
@@ -1833,7 +1076,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 14,
+      "days_elapsed": 15,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1851,7 +1094,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
@@ -2008,7 +1251,7 @@
       },
       "stage": "Walkthrough",
       "stage_ord": 1,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2026,7 +1269,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 35,
+      "days_vacant": 36,
       "move_out": "2026-11-07",
       "available_on": "2026-12-23",
       "ready_on": "2026-12-23",
@@ -2048,7 +1291,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 35,
+      "days_elapsed": 36,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2066,7 +1309,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-12-29",
       "ready_on": "2026-12-29",
@@ -2187,7 +1430,7 @@
       },
       "stage": "Maintenance",
       "stage_ord": 3,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2205,7 +1448,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-12-15",
       "ready_on": "2026-12-15",
@@ -2227,7 +1470,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 42,
+      "days_elapsed": 43,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2245,7 +1488,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-12-24",
       "ready_on": "2026-12-24",
@@ -2386,7 +1629,7 @@
       },
       "stage": "Walkthrough",
       "stage_ord": 1,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2404,7 +1647,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-12-29",
       "ready_on": "2026-12-29",
@@ -2568,7 +1811,563 @@
       },
       "stage": "Walkthrough",
       "stage_ord": 1,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
+      "days_to_turn": null,
+      "status": "active"
+    },
+    {
+      "key": "rl21|9",
+      "prop": "rl21",
+      "unit": "9",
+      "at_risk": [
+        "Over 45 days vacant"
+      ],
+      "property_name": "rl21",
+      "city": "Richland",
+      "addr": "2153 Stevens Drive #9 Richland, WA 99354",
+      "unit_id": 763,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 88,
+      "move_out": "2026-09-16",
+      "available_on": "2026-12-27",
+      "ready_on": "2026-12-27",
+      "target_date": "2026-10-06",
+      "next_move_in": null,
+      "rent": "850.00",
+      "bed_bath": "0/1.00",
+      "sqft": 260,
+      "region": "Tri-Cities",
+      "pm": {
+        "projId": 243490,
+        "name": "Standard Unit Turn",
+        "status": "ACTIVE",
+        "done": 0,
+        "total": 9,
+        "first_appt": null,
+        "final_walk": "2026-12-24",
+        "final_walk_done": null,
+        "completed_date": null,
+        "due": "2026-07-23",
+        "next_task": null,
+        "tasks": [
+          {
+            "task": "A - Initial walkthrough",
+            "cat": "walkthrough",
+            "done": false,
+            "date": "2026-09-24",
+            "who": "Margarito Saldana",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Appfolio Estimate",
+            "cat": "estimate",
+            "done": false,
+            "date": null,
+            "who": "Dulce Salinas",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "C - Paint",
+            "cat": "paint",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Schedule Vendors",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": "Margarito Saldana",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": false,
+            "date": "2026-12-24",
+            "who": "Margarito Saldana",
+            "completed": null,
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": {
+        "date": "2026-12-24",
+        "cat": "final-walk",
+        "who": "Margarito Saldana",
+        "brief": "Final Walkthrough"
+      },
+      "cost": {
+        "code": "rl21-9",
+        "labor": 1478.44,
+        "materials": 1715.34,
+        "total": 3193.78,
+        "estimate": 0,
+        "laborEntries": [
+          {
+            "d": "2026-08-12",
+            "emp": "Ryan G. Robson",
+            "hrs": 1.73,
+            "cost": 39.79,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "James Dunlap",
+            "hrs": 1.42,
+            "cost": 32.66,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "Ryan G. Robson",
+            "hrs": 1.53,
+            "cost": 35.19,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "James Dunlap",
+            "hrs": 1.6,
+            "cost": 36.8,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "Ryan G. Robson",
+            "hrs": 0.35,
+            "cost": 8.05,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "Ryan G. Robson",
+            "hrs": 0.52,
+            "cost": 11.96,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "Ryan G. Robson",
+            "hrs": 1.47,
+            "cost": 33.81,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "James Dunlap",
+            "hrs": 1.72,
+            "cost": 39.56,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "Ryan G. Robson",
+            "hrs": 0.63,
+            "cost": 14.49,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "James Dunlap",
+            "hrs": 1.95,
+            "cost": 44.85,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-12",
+            "emp": "Ryan G. Robson",
+            "hrs": 0.7,
+            "cost": 16.1,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "James Dunlap",
+            "hrs": 1.25,
+            "cost": 28.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "Ryan G. Robson",
+            "hrs": 1.7,
+            "cost": 39.1,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "Ryan G. Robson",
+            "hrs": 1.6,
+            "cost": 36.8,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "Ryan G. Robson",
+            "hrs": 1.15,
+            "cost": 26.45,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "Ryan G. Robson",
+            "hrs": 1.03,
+            "cost": 23.69,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "James Dunlap",
+            "hrs": 1.08,
+            "cost": 24.84,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "James Dunlap",
+            "hrs": 1.38,
+            "cost": 31.74,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "James Dunlap",
+            "hrs": 1.38,
+            "cost": 31.74,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "Ryan G. Robson",
+            "hrs": 1,
+            "cost": 23,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "Ryan G. Robson",
+            "hrs": 1.77,
+            "cost": 40.71,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "James Dunlap",
+            "hrs": 1.45,
+            "cost": 33.35,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "James Dunlap",
+            "hrs": 0.75,
+            "cost": 17.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-11",
+            "emp": "James Dunlap",
+            "hrs": 0.92,
+            "cost": 21.16,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-10",
+            "emp": "James Dunlap",
+            "hrs": 1.1,
+            "cost": 25.3,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-10",
+            "emp": "James Dunlap",
+            "hrs": 1.93,
+            "cost": 44.39,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-10",
+            "emp": "James Dunlap",
+            "hrs": 1.08,
+            "cost": 24.84,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-10",
+            "emp": "James Dunlap",
+            "hrs": 1.73,
+            "cost": 39.79,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-10",
+            "emp": "James Dunlap",
+            "hrs": 0.7,
+            "cost": 16.1,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-10",
+            "emp": "James Dunlap",
+            "hrs": 0.9,
+            "cost": 20.7,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-07",
+            "emp": "James Dunlap",
+            "hrs": 1.47,
+            "cost": 33.81,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-07",
+            "emp": "James Dunlap",
+            "hrs": 1.57,
+            "cost": 36.11,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-07",
+            "emp": "James Dunlap",
+            "hrs": 0.6,
+            "cost": 13.8,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-07",
+            "emp": "James Dunlap",
+            "hrs": 0.65,
+            "cost": 14.95,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-07",
+            "emp": "James Dunlap",
+            "hrs": 0.28,
+            "cost": 6.44,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-07",
+            "emp": "James Dunlap",
+            "hrs": 1.32,
+            "cost": 30.36,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-07",
+            "emp": "James Dunlap",
+            "hrs": 1.62,
+            "cost": 37.26,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-06",
+            "emp": "James Dunlap",
+            "hrs": 1.93,
+            "cost": 44.39,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-06",
+            "emp": "James Dunlap",
+            "hrs": 1.55,
+            "cost": 35.65,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-06",
+            "emp": "James Dunlap",
+            "hrs": 1.65,
+            "cost": 37.95,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-06",
+            "emp": "James Dunlap",
+            "hrs": 0.88,
+            "cost": 20.24,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-06",
+            "emp": "James Dunlap",
+            "hrs": 0.98,
+            "cost": 22.54,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-05",
+            "emp": "James Dunlap",
+            "hrs": 1.82,
+            "cost": 41.86,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-05",
+            "emp": "James Dunlap",
+            "hrs": 1.93,
+            "cost": 44.39,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-05",
+            "emp": "James Dunlap",
+            "hrs": 1.88,
+            "cost": 43.24,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-05",
+            "emp": "James Dunlap",
+            "hrs": 0.97,
+            "cost": 22.31,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-05",
+            "emp": "James Dunlap",
+            "hrs": 1.23,
+            "cost": 28.29,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-04",
+            "emp": "James Dunlap",
+            "hrs": 1.03,
+            "cost": 23.69,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-04",
+            "emp": "James Dunlap",
+            "hrs": 1.7,
+            "cost": 39.1,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-04",
+            "emp": "James Dunlap",
+            "hrs": 0.73,
+            "cost": 16.79,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-04",
+            "emp": "James Dunlap",
+            "hrs": 0.97,
+            "cost": 22.31,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2026-08-12",
+            "amt": 569.24,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-07",
+            "amt": 4.34,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-07",
+            "amt": 12.6,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-07",
+            "amt": 153.2,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-06",
+            "amt": 7.61,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-06",
+            "amt": 173.46,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-06",
+            "amt": 675.33,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-04",
+            "amt": 119.56,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          }
+        ]
+      },
+      "stage": "Walkthrough",
+      "stage_ord": 1,
+      "days_elapsed": 88,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2586,7 +2385,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 8,
+      "days_vacant": 9,
       "move_out": "2026-12-04",
       "available_on": "2027-01-01",
       "ready_on": "2027-01-01",
@@ -2616,7 +2415,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 8,
+      "days_elapsed": 9,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2634,7 +2433,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 5,
+      "days_vacant": 6,
       "move_out": "2026-12-07",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
@@ -2656,7 +2455,7 @@
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 5,
+      "days_elapsed": 6,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2672,7 +2471,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 97,
+      "days_vacant": 98,
       "move_out": "2026-09-06",
       "available_on": "2026-10-29",
       "ready_on": "2026-10-29",
@@ -3074,7 +2873,165 @@
       "af_turn_end": "2026-10-19",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 97,
+      "days_elapsed": 98,
+      "days_to_turn": null,
+      "status": "ready"
+    },
+    {
+      "key": "a511|102",
+      "prop": "a511",
+      "unit": "102",
+      "at_risk": [],
+      "property_name": "a511",
+      "city": "Spokane",
+      "addr": "511 E Augusta Ave #102 Spokane, WA 99207",
+      "unit_id": 778,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 169,
+      "move_out": "2026-06-27",
+      "available_on": "2026-12-16",
+      "ready_on": "2026-12-16",
+      "target_date": "2026-07-17",
+      "next_move_in": null,
+      "rent": "1128.00",
+      "bed_bath": "1/1.00",
+      "sqft": 600,
+      "region": "Spokane",
+      "pm": {
+        "projId": 222914,
+        "name": "Standard Unit Turn",
+        "status": "ACTIVE",
+        "done": 3,
+        "total": 8,
+        "first_appt": "2026-11-05",
+        "final_walk": "2026-11-13",
+        "final_walk_done": null,
+        "completed_date": "2026-07-14",
+        "due": "2026-08-06",
+        "next_task": {
+          "date": "2026-11-05",
+          "task": "maintenance"
+        },
+        "tasks": [
+          {
+            "task": "A - Initial walkthrough",
+            "cat": "walkthrough",
+            "done": true,
+            "date": "2026-06-29",
+            "who": "Scott Higley",
+            "completed": "2026-06-29",
+            "vendor": false
+          },
+          {
+            "task": "Appfolio Estimate",
+            "cat": "estimate",
+            "done": true,
+            "date": null,
+            "who": "Dulce Salinas",
+            "completed": "2026-07-01",
+            "vendor": false
+          },
+          {
+            "task": "C - Paint",
+            "cat": "paint",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": false,
+            "date": "2026-11-05",
+            "who": "Ron Cramer",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": true,
+            "date": "2026-07-14",
+            "who": "AllKlean",
+            "completed": "2026-07-14",
+            "vendor": true
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": false,
+            "date": "2026-08-19",
+            "who": "SPO Cleaning",
+            "completed": null,
+            "vendor": true
+          },
+          {
+            "task": "Schedule Vendors",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": false,
+            "date": "2026-11-13",
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "a511-102",
+        "labor": 150.5,
+        "materials": 0,
+        "total": 150.5,
+        "estimate": 2030.82,
+        "laborEntries": [
+          {
+            "d": "2026-12-10",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.62,
+            "cost": 15.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-10",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.03,
+            "cost": 25.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-10",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2,
+            "cost": 50,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-10",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.37,
+            "cost": 59.25,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": []
+      },
+      "af_turn_end": "2026-12-13",
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 169,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -3090,7 +3047,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 134,
+      "days_vacant": 135,
       "move_out": "2026-07-31",
       "available_on": "2026-12-05",
       "ready_on": "2026-12-05",
@@ -3737,7 +3694,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-11-17",
       "ready_on": "2026-11-17",
@@ -3984,7 +3941,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 115,
+      "days_vacant": 116,
       "move_out": "2026-08-19",
       "available_on": "2026-11-18",
       "ready_on": "2026-11-18",
@@ -4202,7 +4159,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 88,
+      "days_vacant": 89,
       "move_out": "2026-09-15",
       "available_on": "2026-12-03",
       "ready_on": "2026-12-03",
@@ -5891,7 +5848,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 113,
+      "days_vacant": 114,
       "move_out": "2026-08-21",
       "available_on": "2026-10-09",
       "ready_on": "2026-10-09",
@@ -6240,7 +6197,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-10-23",
       "ready_on": "2026-10-23",
@@ -6385,7 +6342,7 @@
       "af_turn_end": "2026-10-20",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -6401,7 +6358,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 165,
+      "days_vacant": 166,
       "move_out": "2026-06-30",
       "available_on": "2026-10-07",
       "ready_on": "2026-10-07",
@@ -6857,7 +6814,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 110,
+      "days_vacant": 111,
       "move_out": "2026-08-24",
       "available_on": "2026-10-16",
       "ready_on": "2026-10-16",
@@ -7037,7 +6994,7 @@
       "af_turn_end": "2026-10-20",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 110,
+      "days_elapsed": 111,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -9511,7 +9468,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 65,
+      "days_vacant": 66,
       "move_out": "2026-10-08",
       "available_on": "2026-11-18",
       "ready_on": "2026-11-18",
@@ -9542,7 +9499,7 @@
       "af_turn_end": "2026-11-17",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 65,
+      "days_elapsed": 66,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -10024,7 +9981,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 120,
+      "days_vacant": 121,
       "move_out": "2026-08-14",
       "available_on": "2026-11-27",
       "ready_on": "2026-11-27",
@@ -10145,7 +10102,118 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 120,
+      "days_elapsed": 121,
+      "days_to_turn": null,
+      "status": "ready"
+    },
+    {
+      "key": "c702|g208",
+      "prop": "c702",
+      "unit": "G208",
+      "at_risk": [],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7012 N Colton St G208 Spokane, WA 99208",
+      "unit_id": 1394,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 84,
+      "move_out": "2026-09-20",
+      "available_on": "2026-12-14",
+      "ready_on": "2026-12-14",
+      "target_date": "2026-10-10",
+      "next_move_in": null,
+      "rent": "1595.00",
+      "bed_bath": "3/2.00",
+      "sqft": 1250,
+      "region": "Spokane",
+      "pm": {
+        "projId": 244688,
+        "name": "Standard Unit Turn",
+        "status": "ACTIVE",
+        "done": 3,
+        "total": 7,
+        "first_appt": "2026-10-12",
+        "final_walk": "2026-10-12",
+        "final_walk_done": null,
+        "completed_date": "2026-10-02",
+        "due": "2026-10-19",
+        "next_task": {
+          "date": "2026-10-09",
+          "task": "cleaning"
+        },
+        "tasks": [
+          {
+            "task": "A - Initial walkthrough",
+            "cat": "walkthrough",
+            "done": true,
+            "date": "2026-09-25",
+            "who": "Matt Romme",
+            "completed": "2026-09-29",
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": true,
+            "date": "2026-10-12",
+            "who": "Brady Smith",
+            "completed": "2026-10-02",
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": false,
+            "date": "2026-10-09",
+            "who": "U&K Properties LLC",
+            "completed": null,
+            "vendor": true
+          },
+          {
+            "task": "Schedule Vendors",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": false,
+            "date": "2026-10-12",
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "c702-G208",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 7095.37,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "af_turn_end": "2026-12-13",
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 84,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -10161,7 +10229,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 114,
+      "days_vacant": 115,
       "move_out": "2026-08-20",
       "available_on": "2026-11-10",
       "ready_on": "2026-11-10",
@@ -10305,7 +10373,7 @@
       "af_turn_end": "2026-11-10",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 114,
+      "days_elapsed": 115,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -10321,7 +10389,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 59,
+      "days_vacant": 60,
       "move_out": "2026-10-14",
       "available_on": "2026-11-27",
       "ready_on": "2026-11-27",
@@ -10379,47 +10447,9 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 59,
+      "days_elapsed": 60,
       "days_to_turn": null,
       "status": "ready"
-    },
-    {
-      "key": "c702|j201",
-      "prop": "c702",
-      "unit": "J201",
-      "at_risk": [],
-      "property_name": "c702",
-      "city": "Spokane",
-      "addr": "7010 N Colton St J201 Spokane, WA 99208",
-      "unit_id": 1423,
-      "unit_status": "Notice-Unrented",
-      "rent_ready": null,
-      "vacant": false,
-      "days_vacant": null,
-      "move_out": "2026-12-12",
-      "available_on": "2027-01-01",
-      "ready_on": "2027-01-01",
-      "target_date": "2027-01-01",
-      "next_move_in": null,
-      "rent": "1565.00",
-      "bed_bath": "3/2.00",
-      "sqft": 1250,
-      "region": "Spokane",
-      "next_appt": null,
-      "cost": {
-        "code": "c702-J201",
-        "labor": 0,
-        "materials": 0,
-        "total": 0,
-        "estimate": 0,
-        "laborEntries": [],
-        "materialEntries": []
-      },
-      "stage": "Move-out",
-      "stage_ord": 0,
-      "days_elapsed": 0,
-      "days_to_turn": null,
-      "status": "notice"
     },
     {
       "key": "c702|j301",
@@ -10584,7 +10614,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 56,
+      "days_vacant": 57,
       "move_out": "2026-10-17",
       "available_on": "2026-11-18",
       "ready_on": "2026-11-18",
@@ -10615,7 +10645,7 @@
       "af_turn_end": "2026-11-22",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 56,
+      "days_elapsed": 57,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -10949,7 +10979,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-12-03",
       "ready_on": "2026-12-03",
@@ -11028,252 +11058,9 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 42,
+      "days_elapsed": 43,
       "days_to_turn": null,
       "status": "ready"
-    },
-    {
-      "key": "e328|4",
-      "prop": "e328",
-      "unit": "4",
-      "property_name": "e328",
-      "at_risk": [],
-      "region": "Spokane",
-      "pm": {
-        "projId": 222929,
-        "name": "Standard Unit Turn",
-        "status": "COMPLETE",
-        "done": 7,
-        "total": 7,
-        "first_appt": "2026-08-10",
-        "final_walk": "2026-09-08",
-        "final_walk_done": "2026-09-08",
-        "completed_date": "2026-09-14",
-        "due": "2026-08-15",
-        "next_task": null,
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": true,
-            "date": "2026-07-16",
-            "who": "Ron Cramer",
-            "completed": "2026-07-23",
-            "vendor": false
-          },
-          {
-            "task": "C - Paint",
-            "cat": "paint",
-            "done": true,
-            "date": "2026-08-10",
-            "who": "Ron Cramer",
-            "completed": "2026-08-11",
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": true,
-            "date": "2026-08-12",
-            "who": "Ron Cramer",
-            "completed": "2026-08-12",
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": true,
-            "date": null,
-            "who": "AllKlean",
-            "completed": "2026-09-14",
-            "vendor": true
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": true,
-            "date": "2026-08-17",
-            "who": "SPO Cleaning",
-            "completed": "2026-08-17",
-            "vendor": true
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": true,
-            "date": "2026-09-08",
-            "who": "Matt Romme",
-            "completed": "2026-09-08",
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": null,
-      "cost": {
-        "code": "e328-4",
-        "labor": 485.59,
-        "materials": 353.98,
-        "total": 839.57,
-        "estimate": 0,
-        "laborEntries": [
-          {
-            "d": "2026-08-19",
-            "emp": "Micheal N. Magoon",
-            "hrs": 0.53,
-            "cost": 13.25,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-19",
-            "emp": "Micheal N. Magoon",
-            "hrs": 0.47,
-            "cost": 11.75,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-10",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.92,
-            "cost": 49.44,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.7,
-            "cost": 18.02,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.3,
-            "cost": 33.48,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.3,
-            "cost": 33.48,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.9,
-            "cost": 23.18,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.55,
-            "cost": 39.91,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.08,
-            "cost": 27.81,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.28,
-            "cost": 32.96,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.1,
-            "cost": 28.33,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.92,
-            "cost": 23.69,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.72,
-            "cost": 18.54,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.62,
-            "cost": 15.97,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.97,
-            "cost": 24.98,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.82,
-            "cost": 21.12,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "Ronald D. Cramer",
-            "hrs": 0.97,
-            "cost": 24.98,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-07-23",
-            "emp": "Ronald D. Cramer",
-            "hrs": 1.27,
-            "cost": 32.7,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-07-14",
-            "emp": "Micheal N. Magoon",
-            "hrs": 0.23,
-            "cost": 5.75,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-07-14",
-            "emp": "Micheal N. Magoon",
-            "hrs": 0.25,
-            "cost": 6.25,
-            "cat": "Turn"
-          }
-        ],
-        "materialEntries": [
-          {
-            "d": "2026-08-05",
-            "amt": 353.98,
-            "cat": "Turn",
-            "ln": "cramer",
-            "src": "ramp"
-          }
-        ]
-      },
-      "turn_end": "2026-09-08",
-      "af_turn_end": "2026-09-14",
-      "stage": "Final Walk",
-      "stage_ord": 6,
-      "days_elapsed": null,
-      "days_to_turn": null,
-      "status": "complete"
     },
     {
       "key": "e328|5",
@@ -11285,9 +11072,9 @@
       "addr": "3128 E 28th Ave #5 Spokane, WA 99223",
       "unit_id": 676,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-12-14",
       "ready_on": "2026-12-14",
@@ -11535,8 +11322,9 @@
         ]
       },
       "turn_end": "2025-08-26",
-      "stage": "Walkthrough",
-      "stage_ord": 1,
+      "af_turn_end": "2026-12-13",
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -400,
       "status": "complete"
@@ -11553,7 +11341,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 87,
+      "days_vacant": 88,
       "move_out": "2026-09-16",
       "available_on": "2026-12-08",
       "ready_on": "2026-12-08",
@@ -11674,7 +11462,7 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 87,
+      "days_elapsed": 88,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -11690,7 +11478,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-12-23",
       "ready_on": "2026-12-23",
@@ -11926,7 +11714,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 12,
+      "days_vacant": 13,
       "move_out": "2026-11-30",
       "available_on": "2026-12-20",
       "ready_on": "2026-12-20",
@@ -12606,7 +12394,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 103,
+      "days_vacant": 104,
       "move_out": "2026-08-31",
       "available_on": "2026-11-04",
       "ready_on": "2026-11-04",
@@ -12965,7 +12753,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 84,
+      "days_vacant": 85,
       "move_out": "2026-09-19",
       "available_on": "2026-10-31",
       "ready_on": "2026-10-31",
@@ -13087,7 +12875,7 @@
       "af_turn_end": "2026-10-29",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 84,
+      "days_elapsed": 85,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -13103,7 +12891,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 103,
+      "days_vacant": 104,
       "move_out": "2026-08-31",
       "available_on": "2026-11-18",
       "ready_on": "2026-11-18",
@@ -13247,7 +13035,7 @@
       "af_turn_end": "2026-11-17",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 103,
+      "days_elapsed": 104,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -13263,7 +13051,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-18",
       "ready_on": "2026-11-18",
@@ -13386,7 +13174,7 @@
       "af_turn_end": "2026-11-17",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -13402,7 +13190,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 195,
+      "days_vacant": 196,
       "move_out": "2026-05-31",
       "available_on": "2026-11-10",
       "ready_on": "2026-11-10",
@@ -13718,7 +13506,7 @@
       "af_turn_end": "2026-11-10",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 195,
+      "days_elapsed": 196,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -13734,7 +13522,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 68,
+      "days_vacant": 69,
       "move_out": "2026-10-05",
       "available_on": "2026-11-04",
       "ready_on": "2026-11-04",
@@ -13849,7 +13637,7 @@
       "af_turn_end": "2026-11-04",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 68,
+      "days_elapsed": 69,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -13865,7 +13653,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 103,
+      "days_vacant": 104,
       "move_out": "2026-08-31",
       "available_on": "2027-01-01",
       "ready_on": "2027-01-01",
@@ -14435,7 +14223,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 134,
+      "days_vacant": 135,
       "move_out": "2026-07-31",
       "available_on": "2026-10-24",
       "ready_on": "2026-10-24",
@@ -14681,7 +14469,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 135,
+      "days_vacant": 136,
       "move_out": "2026-07-30",
       "available_on": "2026-10-24",
       "ready_on": "2026-10-24",
@@ -15043,7 +14831,7 @@
       "af_turn_end": "2026-10-25",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 135,
+      "days_elapsed": 136,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -15059,7 +14847,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
@@ -15199,7 +14987,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 134,
+      "days_vacant": 135,
       "move_out": "2026-07-31",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
@@ -15393,7 +15181,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 134,
+      "days_vacant": 135,
       "move_out": "2026-07-31",
       "available_on": "2026-11-22",
       "ready_on": "2026-11-22",
@@ -15536,7 +15324,7 @@
       "af_turn_end": "2026-11-22",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 134,
+      "days_elapsed": 135,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -15552,7 +15340,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 72,
+      "days_vacant": 73,
       "move_out": "2026-10-01",
       "available_on": "2026-12-01",
       "ready_on": "2026-12-01",
@@ -16760,7 +16548,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 22,
+      "days_vacant": 23,
       "move_out": "2026-11-20",
       "available_on": "2026-12-03",
       "ready_on": "2026-12-03",
@@ -17088,7 +16876,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 54,
+      "days_vacant": 55,
       "move_out": "2026-10-19",
       "available_on": "2026-12-02",
       "ready_on": "2026-12-02",
@@ -17132,7 +16920,7 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 54,
+      "days_elapsed": 55,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -17335,7 +17123,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 103,
+      "days_vacant": 104,
       "move_out": "2026-08-31",
       "available_on": "2026-10-13",
       "ready_on": "2026-10-13",
@@ -17551,7 +17339,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 72,
+      "days_vacant": 73,
       "move_out": "2026-10-01",
       "available_on": "2026-12-03",
       "ready_on": "2026-12-03",
@@ -17732,7 +17520,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 132,
+      "days_vacant": 133,
       "move_out": "2026-08-02",
       "available_on": "2026-11-09",
       "ready_on": "2026-11-09",
@@ -17912,7 +17700,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-08",
       "ready_on": "2026-11-08",
@@ -18050,7 +17838,7 @@
       "af_turn_end": "2026-11-08",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -18066,7 +17854,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 12,
+      "days_vacant": 13,
       "move_out": "2026-11-30",
       "available_on": "2026-12-08",
       "ready_on": "2026-12-08",
@@ -18504,9 +18292,9 @@
       "addr": "632 N Arthur Street E106 Kennewick, WA 99336",
       "unit_id": 1061,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-12-11",
       "ready_on": "2026-12-11",
@@ -18615,8 +18403,8 @@
       },
       "turn_end": "2025-05-14",
       "af_turn_end": "2026-11-22",
-      "stage": "Walkthrough",
-      "stage_ord": 1,
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -535,
       "status": "complete"
@@ -18633,7 +18421,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 46,
+      "days_vacant": 47,
       "move_out": "2026-10-27",
       "available_on": "2026-12-02",
       "ready_on": "2026-12-02",
@@ -18751,7 +18539,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-23",
       "ready_on": "2026-11-23",
@@ -18789,7 +18577,7 @@
       "af_turn_end": "2026-11-24",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -18843,7 +18631,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 25,
+      "days_vacant": 26,
       "move_out": "2026-11-17",
       "available_on": "2027-01-09",
       "ready_on": "2027-01-09",
@@ -19298,7 +19086,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 100,
+      "days_vacant": 101,
       "move_out": "2026-09-03",
       "available_on": "2026-12-03",
       "ready_on": "2026-12-03",
@@ -19455,7 +19243,7 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 100,
+      "days_elapsed": 101,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -19471,7 +19259,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 109,
+      "days_vacant": 110,
       "move_out": "2026-08-25",
       "available_on": "2026-10-07",
       "ready_on": "2026-10-07",
@@ -19653,7 +19441,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 12,
+      "days_vacant": 13,
       "move_out": "2026-11-30",
       "available_on": "2026-12-08",
       "ready_on": "2026-12-08",
@@ -19683,7 +19471,7 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 12,
+      "days_elapsed": 13,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -19886,7 +19674,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 88,
+      "days_vacant": 89,
       "move_out": "2026-09-15",
       "available_on": "2026-11-08",
       "ready_on": "2026-11-08",
@@ -20040,7 +19828,7 @@
       "af_turn_end": "2026-11-08",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 88,
+      "days_elapsed": 89,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -20056,7 +19844,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 107,
+      "days_vacant": 108,
       "move_out": "2026-08-27",
       "available_on": "2026-11-30",
       "ready_on": "2026-11-30",
@@ -20371,7 +20159,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-10-23",
       "ready_on": "2026-10-23",
@@ -20537,7 +20325,7 @@
       "af_turn_end": "2026-10-20",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -21063,7 +20851,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 109,
+      "days_vacant": 110,
       "move_out": "2026-08-25",
       "available_on": "2026-11-18",
       "ready_on": "2026-11-18",
@@ -21235,7 +21023,7 @@
       "af_turn_end": "2026-11-22",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 109,
+      "days_elapsed": 110,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -21251,7 +21039,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-11-14",
       "ready_on": "2026-11-14",
@@ -21905,9 +21693,9 @@
       "addr": "1221 N Monroe St  - 4 Spokane, WA 99201",
       "unit_id": 424,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
@@ -22121,8 +21909,9 @@
         ]
       },
       "turn_end": "2025-08-26",
-      "stage": "Walkthrough",
-      "stage_ord": 1,
+      "af_turn_end": "2026-12-13",
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -431,
       "status": "complete"
@@ -22366,7 +22155,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-12-04",
       "ready_on": "2026-12-04",
@@ -22596,7 +22385,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-12-04",
       "ready_on": "2026-12-04",
@@ -23312,7 +23101,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 97,
+      "days_vacant": 98,
       "move_out": "2026-09-06",
       "available_on": "2026-11-30",
       "ready_on": "2026-11-30",
@@ -23525,7 +23314,7 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 97,
+      "days_elapsed": 98,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -24004,7 +23793,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 150,
+      "days_vacant": 151,
       "move_out": "2026-07-15",
       "available_on": "2026-11-08",
       "ready_on": "2026-11-08",
@@ -24117,7 +23906,7 @@
       "af_turn_end": "2026-11-08",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 150,
+      "days_elapsed": 151,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -24133,7 +23922,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 137,
+      "days_vacant": 138,
       "move_out": "2026-07-28",
       "available_on": "2026-10-20",
       "ready_on": "2026-10-20",
@@ -24237,7 +24026,7 @@
       "af_turn_end": "2026-10-20",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 137,
+      "days_elapsed": 138,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -24253,7 +24042,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-08",
       "ready_on": "2026-11-08",
@@ -24352,7 +24141,7 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -24368,7 +24157,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 148,
+      "days_vacant": 149,
       "move_out": "2026-07-17",
       "available_on": "2026-11-10",
       "ready_on": "2026-11-10",
@@ -24726,7 +24515,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 134,
+      "days_vacant": 135,
       "move_out": "2026-07-31",
       "available_on": "2026-11-08",
       "ready_on": "2026-11-08",
@@ -24838,7 +24627,7 @@
       },
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 134,
+      "days_elapsed": 135,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -24854,7 +24643,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 103,
+      "days_vacant": 104,
       "move_out": "2026-08-31",
       "available_on": "2026-10-12",
       "ready_on": "2026-10-12",
@@ -24976,7 +24765,7 @@
       "af_turn_end": "2026-10-14",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 103,
+      "days_elapsed": 104,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -24992,7 +24781,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-11-24",
       "ready_on": "2026-11-24",
@@ -25045,7 +24834,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 59,
+      "days_vacant": 60,
       "move_out": "2026-10-14",
       "available_on": "2026-12-04",
       "ready_on": "2026-12-04",
@@ -25098,7 +24887,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 103,
+      "days_vacant": 104,
       "move_out": "2026-08-31",
       "available_on": "2026-10-09",
       "ready_on": "2026-10-09",
@@ -26713,6 +26502,668 @@
       "status": "complete"
     },
     {
+      "key": "p705|17",
+      "prop": "p705",
+      "unit": "17",
+      "at_risk": [],
+      "property_name": "p705",
+      "city": "Spokane Valley",
+      "addr": "2705 N Pines Rd - 17 Spokane Valley, WA 99206",
+      "unit_id": 233,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 195,
+      "move_out": "2026-06-01",
+      "available_on": "2026-12-11",
+      "ready_on": "2026-12-11",
+      "target_date": "2026-06-21",
+      "next_move_in": null,
+      "rent": "1295.00",
+      "bed_bath": "2/1.00",
+      "sqft": 840,
+      "region": "Spokane",
+      "pm": {
+        "projId": 223542,
+        "name": "Standard Unit Turn",
+        "status": "ACTIVE",
+        "done": 5,
+        "total": 11,
+        "first_appt": "2026-08-26",
+        "final_walk": "2026-09-23",
+        "final_walk_done": null,
+        "completed_date": "2026-09-16",
+        "due": "2026-07-13",
+        "next_task": {
+          "date": "2026-10-31",
+          "task": "cleaning"
+        },
+        "tasks": [
+          {
+            "task": "A - Initial walkthrough",
+            "cat": "walkthrough",
+            "done": true,
+            "date": "2026-06-04",
+            "who": "Micheal Magoon",
+            "completed": "2026-06-11",
+            "vendor": false
+          },
+          {
+            "task": "Appfolio Estimate",
+            "cat": "estimate",
+            "done": true,
+            "date": null,
+            "who": "Dulce Salinas",
+            "completed": "2026-06-11",
+            "vendor": false
+          },
+          {
+            "task": "C - Paint",
+            "cat": "paint",
+            "done": true,
+            "date": "2026-08-26",
+            "who": "Ron Cramer",
+            "completed": "2026-09-11",
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": true,
+            "date": "2026-08-31",
+            "who": "Ron Cramer",
+            "completed": "2026-09-11",
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance (clone)",
+            "cat": "maintenance",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": false,
+            "date": "2026-09-19",
+            "who": "SPO Cleaning",
+            "completed": null,
+            "vendor": true
+          },
+          {
+            "task": "Install fridge",
+            "cat": "other",
+            "done": true,
+            "date": "2026-09-16",
+            "who": "Ron Cramer",
+            "completed": "2026-09-16",
+            "vendor": false
+          },
+          {
+            "task": "Punch List",
+            "cat": "other",
+            "done": false,
+            "date": "2026-10-01",
+            "who": "Ron Cramer",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Schedule Vendors",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": false,
+            "date": "2026-09-23",
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "p705-17",
+        "labor": 2142.56,
+        "materials": 2459.39,
+        "total": 4601.95,
+        "estimate": 2946.13,
+        "laborEntries": [
+          {
+            "d": "2026-09-16",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.67,
+            "cost": 16.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-16",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.62,
+            "cost": 15.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-11",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.83,
+            "cost": 21.37,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-10",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.88,
+            "cost": 22.66,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-10",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.87,
+            "cost": 22.4,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-10",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.18,
+            "cost": 30.39,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-10",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.12,
+            "cost": 28.84,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-10",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.13,
+            "cost": 29.1,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-09",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.7,
+            "cost": 18.02,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-09",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.92,
+            "cost": 23.69,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-09",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.03,
+            "cost": 26.52,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-09",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.93,
+            "cost": 23.95,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-09",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.42,
+            "cost": 10.82,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.78,
+            "cost": 20.09,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.15,
+            "cost": 29.61,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.68,
+            "cost": 17.51,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.03,
+            "cost": 26.52,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.17,
+            "cost": 30.13,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.22,
+            "cost": 31.42,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.85,
+            "cost": 21.89,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.32,
+            "cost": 33.99,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-08",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.97,
+            "cost": 24.98,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1,
+            "cost": 25.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.87,
+            "cost": 22.4,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.93,
+            "cost": 23.95,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.73,
+            "cost": 18.8,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.02,
+            "cost": 0.52,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.77,
+            "cost": 19.83,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.77,
+            "cost": 19.83,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-04",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.13,
+            "cost": 29.1,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-03",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.88,
+            "cost": 22.66,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-03",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.95,
+            "cost": 24.46,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-03",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.75,
+            "cost": 19.31,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-03",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1,
+            "cost": 25.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-03",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.12,
+            "cost": 28.84,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-03",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.05,
+            "cost": 27.04,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-03",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.25,
+            "cost": 32.19,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-02",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.12,
+            "cost": 28.84,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-02",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.17,
+            "cost": 4.38,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-02",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.98,
+            "cost": 50.99,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-02",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.23,
+            "cost": 5.92,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-02",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.88,
+            "cost": 22.66,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-01",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.52,
+            "cost": 39.14,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-01",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.92,
+            "cost": 23.69,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-01",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.92,
+            "cost": 23.69,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-01",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.93,
+            "cost": 23.95,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-01",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.08,
+            "cost": 27.81,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-01",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.08,
+            "cost": 27.81,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-09-01",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.07,
+            "cost": 27.55,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-31",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.42,
+            "cost": 10.82,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-28",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.32,
+            "cost": 33.99,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-28",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.87,
+            "cost": 22.4,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-28",
+            "emp": "Ronald D. Cramer",
+            "hrs": 2,
+            "cost": 51.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-28",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.17,
+            "cost": 30.13,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-28",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.83,
+            "cost": 21.37,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-27",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.63,
+            "cost": 41.97,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-27",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1,
+            "cost": 25.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-27",
+            "emp": "Ronald D. Cramer",
+            "hrs": 0.47,
+            "cost": 12.1,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-27",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.45,
+            "cost": 37.34,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-08-27",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.4,
+            "cost": 36.05,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2026-12-07",
+            "amt": 19.31,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-07",
+            "amt": 94.88,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-06",
+            "amt": -46.33,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-04",
+            "amt": 250.5,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-10-29",
+            "amt": 234.28,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-09-21",
+            "amt": 46.33,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-09-16",
+            "amt": 598.41,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-09-04",
+            "amt": 246.25,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-09-04",
+            "amt": 235.94,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-28",
+            "amt": 173.08,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-27",
+            "amt": 527.22,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-08-25",
+            "amt": 79.52,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          }
+        ]
+      },
+      "af_turn_end": "2026-12-13",
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 195,
+      "days_to_turn": null,
+      "status": "ready"
+    },
+    {
       "key": "p705|19",
       "prop": "p705",
       "unit": "19",
@@ -26724,7 +27175,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 134,
+      "days_vacant": 135,
       "move_out": "2026-07-31",
       "available_on": "2026-10-15",
       "ready_on": "2026-10-15",
@@ -27393,7 +27844,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 72,
+      "days_vacant": 73,
       "move_out": "2026-10-01",
       "available_on": "2026-11-19",
       "ready_on": "2026-11-19",
@@ -27595,7 +28046,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 103,
+      "days_vacant": 104,
       "move_out": "2026-08-31",
       "available_on": "2026-12-01",
       "ready_on": "2026-12-01",
@@ -27760,7 +28211,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 138,
+      "days_vacant": 139,
       "move_out": "2026-07-27",
       "available_on": "2026-12-08",
       "ready_on": "2026-12-08",
@@ -28052,7 +28503,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 66,
+      "days_vacant": 67,
       "move_out": "2026-10-07",
       "available_on": "2026-12-17",
       "ready_on": "2026-12-17",
@@ -28120,7 +28571,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-24",
       "ready_on": "2026-11-24",
@@ -28291,10 +28742,10 @@
       "city": "Pasco",
       "addr": "1740 N 5th - B3 Pasco, WA 99301",
       "unit_id": 417,
-      "unit_status": "Notice-Unrented",
-      "rent_ready": null,
-      "vacant": false,
-      "days_vacant": null,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 1,
       "move_out": "2026-12-12",
       "available_on": "2027-01-01",
       "ready_on": "2027-01-01",
@@ -28344,7 +28795,7 @@
         ]
       },
       "turn_end": "2025-05-12",
-      "stage": "Move-out",
+      "stage": null,
       "stage_ord": 0,
       "days_elapsed": 0,
       "days_to_turn": -579,
@@ -28819,7 +29270,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 103,
+      "days_vacant": 104,
       "move_out": "2026-08-31",
       "available_on": "2026-11-16",
       "ready_on": "2026-11-16",
@@ -28970,7 +29421,7 @@
       "af_turn_end": "2026-11-17",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 103,
+      "days_elapsed": 104,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -29227,7 +29678,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-12-23",
       "ready_on": "2026-12-23",
@@ -29586,7 +30037,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-06",
       "ready_on": "2026-11-06",
@@ -29742,7 +30193,7 @@
       "af_turn_end": "2026-11-10",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -29758,7 +30209,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 128,
+      "days_vacant": 129,
       "move_out": "2026-08-06",
       "available_on": "2026-12-25",
       "ready_on": "2026-12-25",
@@ -29982,7 +30433,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 256,
+      "days_vacant": 257,
       "move_out": "2026-03-31",
       "available_on": "2026-04-29",
       "ready_on": "2026-04-29",
@@ -30178,7 +30629,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-10-15",
       "ready_on": "2026-10-15",
@@ -30322,7 +30773,7 @@
       "af_turn_end": "2026-10-19",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -30338,7 +30789,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-08",
       "ready_on": "2026-11-08",
@@ -30524,7 +30975,7 @@
       "af_turn_end": "2026-11-08",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -31528,7 +31979,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 12,
+      "days_vacant": 13,
       "move_out": "2026-11-30",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
@@ -31730,7 +32181,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-10-28",
       "ready_on": "2026-10-28",
@@ -31913,7 +32364,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 72,
+      "days_vacant": 73,
       "move_out": "2026-10-01",
       "available_on": "2026-11-02",
       "ready_on": "2026-11-02",
@@ -32064,7 +32515,7 @@
       "af_turn_end": "2026-11-02",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 72,
+      "days_elapsed": 73,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -32551,7 +33002,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 134,
+      "days_vacant": 135,
       "move_out": "2026-07-31",
       "available_on": "2026-09-24",
       "ready_on": "2026-09-24",
@@ -32731,7 +33182,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 35,
+      "days_vacant": 36,
       "move_out": "2026-11-07",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
@@ -32799,7 +33250,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-11-23",
       "ready_on": "2026-11-23",
@@ -33083,123 +33534,278 @@
       "status": "complete"
     },
     {
-      "key": "rl21|11",
+      "key": "rl21|16",
       "prop": "rl21",
-      "unit": "11",
-      "property_name": "rl21",
+      "unit": "16",
       "at_risk": [],
+      "property_name": "rl21",
+      "city": "Richland",
+      "addr": "2153 Stevens Drive #16 Richland, WA 99354",
+      "unit_id": 770,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 196,
+      "move_out": "2026-05-31",
+      "available_on": "2026-07-24",
+      "ready_on": "2026-07-24",
+      "target_date": "2026-06-20",
+      "next_move_in": null,
+      "rent": "850.00",
+      "bed_bath": "0/1.00",
+      "sqft": 260,
       "region": "Tri-Cities",
       "pm": {
-        "projId": 236394,
+        "projId": 222127,
         "name": "Standard Unit Turn",
-        "status": "ACTIVE",
-        "done": 0,
-        "total": 9,
-        "first_appt": null,
-        "final_walk": "2026-11-26",
-        "final_walk_done": null,
-        "completed_date": null,
+        "status": "COMPLETE",
+        "done": 8,
+        "total": 8,
+        "first_appt": "2026-07-16",
+        "final_walk": "2026-08-03",
+        "final_walk_done": "2026-07-30",
+        "completed_date": "2026-07-30",
         "due": "2026-07-23",
         "next_task": null,
         "tasks": [
           {
             "task": "A - Initial walkthrough",
             "cat": "walkthrough",
-            "done": false,
-            "date": "2026-09-24",
+            "done": true,
+            "date": "2026-07-15",
             "who": "Margarito Saldana",
-            "completed": null,
+            "completed": "2026-07-20",
             "vendor": false
           },
           {
             "task": "Appfolio Estimate",
             "cat": "estimate",
-            "done": false,
+            "done": true,
             "date": null,
             "who": "Dulce Salinas",
-            "completed": null,
+            "completed": "2026-07-27",
             "vendor": false
           },
           {
             "task": "C - Paint",
             "cat": "paint",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
+            "done": true,
+            "date": "2026-07-16",
+            "who": "James Dunlap",
+            "completed": "2026-07-20",
             "vendor": false
           },
           {
             "task": "D - Maintenance",
             "cat": "maintenance",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
+            "done": true,
+            "date": "2026-07-16",
+            "who": "James Dunlap",
+            "completed": "2026-07-20",
             "vendor": false
           },
           {
             "task": "F - Cleaning",
             "cat": "cleaning",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
+            "done": true,
+            "date": "2026-07-17",
+            "who": "Duo Cleaning Company LLC",
+            "completed": "2026-07-17",
+            "vendor": true
           },
           {
-            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
+            "task": "CapEx-Demo",
             "cat": "other",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Schedule Vendors",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": "Margarito Saldana",
-            "completed": null,
+            "done": true,
+            "date": "2026-07-15",
+            "who": "James Dunlap",
+            "completed": "2026-07-20",
             "vendor": false
           },
           {
             "task": "Final Walkthrough",
             "cat": "final-walk",
-            "done": false,
-            "date": "2026-11-26",
+            "done": true,
+            "date": "2026-08-03",
             "who": "Margarito Saldana",
-            "completed": null,
+            "completed": "2026-07-30",
             "vendor": false
           }
         ]
       },
       "next_appt": null,
       "cost": {
-        "code": "rl21-11",
-        "labor": 0,
-        "materials": 0,
-        "total": 0,
+        "code": "rl21-16",
+        "labor": 705.41,
+        "materials": 1864.35,
+        "total": 2569.76,
         "estimate": 0,
-        "laborEntries": [],
-        "materialEntries": []
+        "laborEntries": [
+          {
+            "d": "2026-07-22",
+            "emp": "James Dunlap",
+            "hrs": 1.78,
+            "cost": 40.94,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-07-20",
+            "emp": "James Dunlap",
+            "hrs": 1.85,
+            "cost": 42.55,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-07-20",
+            "emp": "James Dunlap",
+            "hrs": 1.22,
+            "cost": 28.06,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-07-17",
+            "emp": "James Dunlap",
+            "hrs": 1.78,
+            "cost": 40.94,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-07-17",
+            "emp": "James Dunlap",
+            "hrs": 0.77,
+            "cost": 17.71,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-07-17",
+            "emp": "James Dunlap",
+            "hrs": 2,
+            "cost": 46,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-07-16",
+            "emp": "James Dunlap",
+            "hrs": 1.45,
+            "cost": 33.35,
+            "cat": "CapEx"
+          },
+          {
+            "d": "2026-07-16",
+            "emp": "James Dunlap",
+            "hrs": 1.25,
+            "cost": 28.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-07-16",
+            "emp": "James Dunlap",
+            "hrs": 1.87,
+            "cost": 43.01,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-01-30",
+            "emp": "Ryan G. Robson",
+            "hrs": 0.92,
+            "cost": 21.16,
+            "cat": "CapEx"
+          },
+          {
+            "d": "2026-01-30",
+            "emp": "Ryan G. Robson",
+            "hrs": 0.97,
+            "cost": 22.31,
+            "cat": "CapEx"
+          },
+          {
+            "d": "2026-01-30",
+            "emp": "Ryan G. Robson",
+            "hrs": 2.32,
+            "cost": 53.36,
+            "cat": "CapEx"
+          },
+          {
+            "d": "2026-01-26",
+            "emp": "Ryan G. Robson",
+            "hrs": 2.57,
+            "cost": 59.11,
+            "cat": "CapEx"
+          },
+          {
+            "d": "2026-01-26",
+            "emp": "James Dunlap",
+            "hrs": 2.73,
+            "cost": 62.79,
+            "cat": "CapEx"
+          },
+          {
+            "d": "2026-01-23",
+            "emp": "Ryan G. Robson",
+            "hrs": 4.17,
+            "cost": 95.91,
+            "cat": "CapEx"
+          },
+          {
+            "d": "2026-01-23",
+            "emp": "James Dunlap",
+            "hrs": 3.02,
+            "cost": 69.46,
+            "cat": "CapEx"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2026-07-22",
+            "amt": 96.13,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-07-22",
+            "amt": 400,
+            "cat": "CapEx",
+            "ln": "Duo Cleaning Compa",
+            "src": "qbo"
+          },
+          {
+            "d": "2026-07-20",
+            "amt": 7.17,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-07-16",
+            "amt": 478.42,
+            "cat": "Turn",
+            "ln": "dunlap",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-02-02",
+            "amt": 350,
+            "cat": "Turn",
+            "ln": "montiel",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-09-02",
+            "amt": 532.63,
+            "cat": "Turn",
+            "ln": "saldana",
+            "src": "ramp"
+          }
+        ]
       },
-      "stage": "Walkthrough",
-      "stage_ord": 1,
-      "days_elapsed": null,
-      "days_to_turn": null,
-      "status": "other"
+      "turn_end": "2026-07-30",
+      "af_turn_end": "2026-07-24",
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 60,
+      "days_to_turn": 60,
+      "status": "complete"
     },
     {
       "key": "rl21|2",
@@ -33601,545 +34207,6 @@
       "days_elapsed": 0,
       "days_to_turn": -361,
       "status": "complete"
-    },
-    {
-      "key": "rl21|9",
-      "prop": "rl21",
-      "unit": "9",
-      "property_name": "rl21",
-      "at_risk": [],
-      "region": "Tri-Cities",
-      "pm": {
-        "projId": 243490,
-        "name": "Standard Unit Turn",
-        "status": "ACTIVE",
-        "done": 0,
-        "total": 9,
-        "first_appt": null,
-        "final_walk": "2026-12-24",
-        "final_walk_done": null,
-        "completed_date": null,
-        "due": "2026-07-23",
-        "next_task": null,
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": false,
-            "date": "2026-09-24",
-            "who": "Margarito Saldana",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Appfolio Estimate",
-            "cat": "estimate",
-            "done": false,
-            "date": null,
-            "who": "Dulce Salinas",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "C - Paint",
-            "cat": "paint",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Schedule Vendors",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": "Margarito Saldana",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": false,
-            "date": "2026-12-24",
-            "who": "Margarito Saldana",
-            "completed": null,
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": {
-        "date": "2026-12-24",
-        "cat": "final-walk",
-        "who": "Margarito Saldana",
-        "brief": "Final Walkthrough"
-      },
-      "cost": {
-        "code": "rl21-9",
-        "labor": 1478.44,
-        "materials": 1715.34,
-        "total": 3193.78,
-        "estimate": 0,
-        "laborEntries": [
-          {
-            "d": "2026-08-12",
-            "emp": "Ryan G. Robson",
-            "hrs": 1.73,
-            "cost": 39.79,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "James Dunlap",
-            "hrs": 1.42,
-            "cost": 32.66,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "Ryan G. Robson",
-            "hrs": 1.53,
-            "cost": 35.19,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "James Dunlap",
-            "hrs": 1.6,
-            "cost": 36.8,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "Ryan G. Robson",
-            "hrs": 0.35,
-            "cost": 8.05,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "Ryan G. Robson",
-            "hrs": 0.52,
-            "cost": 11.96,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "Ryan G. Robson",
-            "hrs": 1.47,
-            "cost": 33.81,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "James Dunlap",
-            "hrs": 1.72,
-            "cost": 39.56,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "Ryan G. Robson",
-            "hrs": 0.63,
-            "cost": 14.49,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "James Dunlap",
-            "hrs": 1.95,
-            "cost": 44.85,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-12",
-            "emp": "Ryan G. Robson",
-            "hrs": 0.7,
-            "cost": 16.1,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "James Dunlap",
-            "hrs": 1.25,
-            "cost": 28.75,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "Ryan G. Robson",
-            "hrs": 1.7,
-            "cost": 39.1,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "Ryan G. Robson",
-            "hrs": 1.6,
-            "cost": 36.8,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "Ryan G. Robson",
-            "hrs": 1.15,
-            "cost": 26.45,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "Ryan G. Robson",
-            "hrs": 1.03,
-            "cost": 23.69,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "James Dunlap",
-            "hrs": 1.08,
-            "cost": 24.84,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "James Dunlap",
-            "hrs": 1.38,
-            "cost": 31.74,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "James Dunlap",
-            "hrs": 1.38,
-            "cost": 31.74,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "Ryan G. Robson",
-            "hrs": 1,
-            "cost": 23,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "Ryan G. Robson",
-            "hrs": 1.77,
-            "cost": 40.71,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "James Dunlap",
-            "hrs": 1.45,
-            "cost": 33.35,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "James Dunlap",
-            "hrs": 0.75,
-            "cost": 17.25,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-11",
-            "emp": "James Dunlap",
-            "hrs": 0.92,
-            "cost": 21.16,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-10",
-            "emp": "James Dunlap",
-            "hrs": 1.1,
-            "cost": 25.3,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-10",
-            "emp": "James Dunlap",
-            "hrs": 1.93,
-            "cost": 44.39,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-10",
-            "emp": "James Dunlap",
-            "hrs": 1.08,
-            "cost": 24.84,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-10",
-            "emp": "James Dunlap",
-            "hrs": 1.73,
-            "cost": 39.79,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-10",
-            "emp": "James Dunlap",
-            "hrs": 0.7,
-            "cost": 16.1,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-10",
-            "emp": "James Dunlap",
-            "hrs": 0.9,
-            "cost": 20.7,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "James Dunlap",
-            "hrs": 1.47,
-            "cost": 33.81,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "James Dunlap",
-            "hrs": 1.57,
-            "cost": 36.11,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "James Dunlap",
-            "hrs": 0.6,
-            "cost": 13.8,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "James Dunlap",
-            "hrs": 0.65,
-            "cost": 14.95,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "James Dunlap",
-            "hrs": 0.28,
-            "cost": 6.44,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "James Dunlap",
-            "hrs": 1.32,
-            "cost": 30.36,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-07",
-            "emp": "James Dunlap",
-            "hrs": 1.62,
-            "cost": 37.26,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "James Dunlap",
-            "hrs": 1.93,
-            "cost": 44.39,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "James Dunlap",
-            "hrs": 1.55,
-            "cost": 35.65,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "James Dunlap",
-            "hrs": 1.65,
-            "cost": 37.95,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "James Dunlap",
-            "hrs": 0.88,
-            "cost": 20.24,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-06",
-            "emp": "James Dunlap",
-            "hrs": 0.98,
-            "cost": 22.54,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "James Dunlap",
-            "hrs": 1.82,
-            "cost": 41.86,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "James Dunlap",
-            "hrs": 1.93,
-            "cost": 44.39,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "James Dunlap",
-            "hrs": 1.88,
-            "cost": 43.24,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "James Dunlap",
-            "hrs": 0.97,
-            "cost": 22.31,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-05",
-            "emp": "James Dunlap",
-            "hrs": 1.23,
-            "cost": 28.29,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-04",
-            "emp": "James Dunlap",
-            "hrs": 1.03,
-            "cost": 23.69,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-04",
-            "emp": "James Dunlap",
-            "hrs": 1.7,
-            "cost": 39.1,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-04",
-            "emp": "James Dunlap",
-            "hrs": 0.73,
-            "cost": 16.79,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-08-04",
-            "emp": "James Dunlap",
-            "hrs": 0.97,
-            "cost": 22.31,
-            "cat": "Turn"
-          }
-        ],
-        "materialEntries": [
-          {
-            "d": "2026-08-12",
-            "amt": 569.24,
-            "cat": "Turn",
-            "ln": "dunlap",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-07",
-            "amt": 4.34,
-            "cat": "Turn",
-            "ln": "dunlap",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-07",
-            "amt": 12.6,
-            "cat": "Turn",
-            "ln": "dunlap",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-07",
-            "amt": 153.2,
-            "cat": "Turn",
-            "ln": "dunlap",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-06",
-            "amt": 7.61,
-            "cat": "Turn",
-            "ln": "dunlap",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-06",
-            "amt": 173.46,
-            "cat": "Turn",
-            "ln": "dunlap",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-06",
-            "amt": 675.33,
-            "cat": "Turn",
-            "ln": "dunlap",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-08-04",
-            "amt": 119.56,
-            "cat": "Turn",
-            "ln": "dunlap",
-            "src": "ramp"
-          }
-        ]
-      },
-      "stage": "Walkthrough",
-      "stage_ord": 1,
-      "days_elapsed": null,
-      "days_to_turn": null,
-      "status": "other"
     },
     {
       "key": "s129|13",
@@ -34841,7 +34908,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 68,
+      "days_vacant": 69,
       "move_out": "2026-10-05",
       "available_on": "2026-12-08",
       "ready_on": "2026-12-08",
@@ -34926,16 +34993,16 @@
       "next_appt": null,
       "cost": {
         "code": "s129-8",
-        "labor": 596.64,
+        "labor": 586.59,
         "materials": 503.28,
-        "total": 1099.92,
+        "total": 1089.87,
         "estimate": 2942.78,
         "laborEntries": [
           {
             "d": "2026-12-12",
             "emp": "Ronald D. Cramer",
-            "hrs": 1.22,
-            "cost": 31.42,
+            "hrs": 0.83,
+            "cost": 21.37,
             "cat": "Turn"
           },
           {
@@ -35614,7 +35681,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-12-28",
       "ready_on": "2026-12-28",
@@ -36712,15 +36779,15 @@
       "city": "Tacoma",
       "addr": "3401 Pacific Ave B110 Tacoma, WA 98418",
       "unit_id": 821,
-      "unit_status": "Vacant-Unrented",
+      "unit_status": "Vacant-Rented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 42,
+      "days_vacant": 43,
       "move_out": "2026-10-31",
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
       "target_date": "2026-11-20",
-      "next_move_in": null,
+      "next_move_in": "2026-12-18",
       "rent": "1295.00",
       "bed_bath": "1/1.00",
       "sqft": 650,
@@ -36852,7 +36919,7 @@
       },
       "stage": "Walkthrough",
       "stage_ord": 1,
-      "days_elapsed": 42,
+      "days_elapsed": 43,
       "days_to_turn": null,
       "status": "active"
     },
@@ -37727,7 +37794,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 41,
+      "days_vacant": 42,
       "move_out": "2026-11-01",
       "available_on": "2026-11-24",
       "ready_on": "2026-11-24",
@@ -37955,7 +38022,7 @@
       "af_turn_end": "2026-11-26",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 41,
+      "days_elapsed": 42,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -37971,7 +38038,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 69,
+      "days_vacant": 70,
       "move_out": "2026-10-04",
       "available_on": "2026-11-18",
       "ready_on": "2026-11-18",
@@ -38215,7 +38282,7 @@
       "af_turn_end": "2026-11-18",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 69,
+      "days_elapsed": 70,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -39434,7 +39501,7 @@
       "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 63,
+      "days_vacant": 64,
       "move_out": "2026-10-10",
       "available_on": "2026-10-30",
       "ready_on": "2026-10-30",
@@ -39594,7 +39661,7 @@
       "af_turn_end": "2026-10-29",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 63,
+      "days_elapsed": 64,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -42217,7 +42284,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-01",
       "ready_on": "2026-11-01",
@@ -42467,7 +42534,7 @@
       "af_turn_end": "2026-11-02",
       "stage": "Ready",
       "stage_ord": 7,
-      "days_elapsed": 73,
+      "days_elapsed": 74,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -42674,7 +42741,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 7,
+      "days_vacant": 8,
       "move_out": "2026-12-05",
       "available_on": "2026-07-10",
       "ready_on": "2026-07-10",
@@ -42977,7 +43044,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 12,
+      "days_vacant": 13,
       "move_out": "2026-11-30",
       "available_on": "2026-12-31",
       "ready_on": "2026-12-31",
@@ -43004,16 +43071,16 @@
       "next_appt": null,
       "cost": {
         "code": "v202-11",
-        "labor": 179.21,
+        "labor": 206.76,
         "materials": 344.73,
-        "total": 523.94,
+        "total": 551.49,
         "estimate": 0,
         "laborEntries": [
           {
             "d": "2026-12-12",
             "emp": "Ronald D. Cramer",
-            "hrs": 0.5,
-            "cost": 12.88,
+            "hrs": 1.57,
+            "cost": 40.43,
             "cat": "Turn"
           },
           {
@@ -43314,7 +43381,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 165,
+      "days_vacant": 166,
       "move_out": "2026-06-30",
       "available_on": "2026-12-08",
       "ready_on": "2026-12-08",
@@ -43679,7 +43746,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 89,
+      "days_vacant": 90,
       "move_out": "2026-09-14",
       "available_on": "2026-12-08",
       "ready_on": "2026-12-08",
@@ -43987,7 +44054,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 117,
+      "days_vacant": 118,
       "move_out": "2026-08-17",
       "available_on": "2026-12-08",
       "ready_on": "2026-12-08",
@@ -44138,7 +44205,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 85,
+      "days_vacant": 86,
       "move_out": "2026-09-18",
       "available_on": "2027-01-01",
       "ready_on": "2027-01-01",
@@ -44710,7 +44777,7 @@
       "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
-      "days_vacant": 73,
+      "days_vacant": 74,
       "move_out": "2026-09-30",
       "available_on": "2026-11-08",
       "ready_on": "2026-11-08",
