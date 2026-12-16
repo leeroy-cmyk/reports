@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-16T11:46:16.344Z",
+  "fetched_at": "2026-12-16T20:52:31.256Z",
   "summary": {
     "as_of": "2026-12-16",
-    "units": 243,
+    "units": 245,
     "active": 25,
-    "ready": 44,
+    "ready": 45,
     "notice": 8,
     "at_risk": 24,
     "unscheduled": 22,
@@ -2230,8 +2230,8 @@
       "vacant": true,
       "days_vacant": 12,
       "move_out": "2026-12-04",
-      "available_on": "2027-01-01",
-      "ready_on": "2027-01-01",
+      "available_on": "2027-01-15",
+      "ready_on": "2027-01-15",
       "target_date": "2026-12-24",
       "next_move_in": null,
       "rent": "1595.00",
@@ -2278,8 +2278,8 @@
       "vacant": true,
       "days_vacant": 9,
       "move_out": "2026-12-07",
-      "available_on": "2026-12-18",
-      "ready_on": "2026-12-18",
+      "available_on": "2027-01-01",
+      "ready_on": "2027-01-01",
       "target_date": "2026-12-27",
       "next_move_in": null,
       "rent": "1795.00",
@@ -2836,8 +2836,8 @@
       "cost": {
         "code": "a511-102",
         "labor": 364.75,
-        "materials": 0,
-        "total": 364.75,
+        "materials": 311.47,
+        "total": 676.22,
         "estimate": 2030.82,
         "laborEntries": [
           {
@@ -2911,7 +2911,22 @@
             "cat": "Turn"
           }
         ],
-        "materialEntries": []
+        "materialEntries": [
+          {
+            "d": "2026-12-14",
+            "amt": 43.56,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-10",
+            "amt": 267.91,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          }
+        ]
       },
       "af_turn_end": "2026-12-13",
       "stage": "Ready",
@@ -10202,6 +10217,44 @@
       "status": "ready"
     },
     {
+      "key": "c702|h205",
+      "prop": "c702",
+      "unit": "H205",
+      "at_risk": [],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7008 N Colton St H205 Spokane, WA 99208",
+      "unit_id": 1411,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 1,
+      "move_out": "2026-12-15",
+      "available_on": "2027-01-04",
+      "ready_on": "2027-01-04",
+      "target_date": "2027-01-04",
+      "next_move_in": null,
+      "rent": "1280.00",
+      "bed_bath": "2/2.00",
+      "sqft": 1025,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "c702-H205",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 1,
+      "days_to_turn": null,
+      "status": "ready"
+    },
+    {
       "key": "c702|h301",
       "prop": "c702",
       "unit": "H301",
@@ -11171,8 +11224,8 @@
       "cost": {
         "code": "e328-5",
         "labor": 532.56,
-        "materials": 589.07,
-        "total": 1121.63,
+        "materials": 806.26,
+        "total": 1338.82,
         "estimate": 2269.8,
         "laborEntries": [
           {
@@ -11268,6 +11321,13 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-09",
+            "amt": 217.19,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-07",
             "amt": 144.92,
@@ -13741,8 +13801,8 @@
       "cost": {
         "code": "k104-507-4",
         "labor": 360.77,
-        "materials": 311.56,
-        "total": 672.33,
+        "materials": 741.2,
+        "total": 1101.97,
         "estimate": 2196.37,
         "laborEntries": [
           {
@@ -13803,6 +13863,20 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-16",
+            "amt": 14.6,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-15",
+            "amt": 415.04,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
           {
             "d": "2025-08-21",
             "amt": 134.75,
@@ -18584,6 +18658,75 @@
       "status": "complete"
     },
     {
+      "key": "kn47|f102",
+      "prop": "kn47",
+      "unit": "F102",
+      "at_risk": [],
+      "property_name": "kn47 K1",
+      "city": "Kennewick",
+      "addr": "4711 W Metaline Avenue F102 Kennewick, WA 99336",
+      "unit_id": 896,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2026-12-16",
+      "available_on": "2027-01-05",
+      "ready_on": "2027-01-05",
+      "target_date": "2027-01-05",
+      "next_move_in": null,
+      "rent": "931.00",
+      "bed_bath": "1/1.00",
+      "sqft": 600,
+      "region": "Tri-Cities",
+      "pm": {
+        "projId": 183171,
+        "name": "Turn - 4711 W Metaline Avenue UNIT F102",
+        "status": "COMPLETE",
+        "done": 7,
+        "total": 7,
+        "first_appt": null,
+        "final_walk": null,
+        "final_walk_done": "2025-09-30",
+        "completed_date": "2025-09-30",
+        "due": "2025-09-01",
+        "next_task": null,
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "kn47-k1-F102",
+        "labor": 8.91,
+        "materials": 21.74,
+        "total": 30.65,
+        "estimate": 0,
+        "laborEntries": [
+          {
+            "d": "2025-08-08",
+            "emp": "Isaac R. Chavez",
+            "hrs": 0.33,
+            "cost": 8.91,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2025-10-23",
+            "amt": 21.74,
+            "cat": "Turn",
+            "ln": "saldana",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2025-09-30",
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": -442,
+      "status": "complete"
+    },
+    {
       "key": "kn47|f208",
       "prop": "kn47",
       "unit": "F208",
@@ -22532,8 +22675,8 @@
       "cost": {
         "code": "m405-15",
         "labor": 713.76,
-        "materials": 439.28,
-        "total": 1153.04,
+        "materials": 445.25,
+        "total": 1159.01,
         "estimate": 1394.69,
         "laborEntries": [
           {
@@ -22692,6 +22835,13 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-10",
+            "amt": 5.97,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
           {
             "d": "2026-11-06",
             "amt": 372.88,
@@ -25029,8 +25179,8 @@
       "cost": {
         "code": "p705-11",
         "labor": 5185.92,
-        "materials": 6075.48,
-        "total": 11261.4,
+        "materials": 6103.82,
+        "total": 11289.74,
         "estimate": 3110.32,
         "laborEntries": [
           {
@@ -25455,6 +25605,13 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-16",
+            "amt": 28.34,
+            "cat": "Turn",
+            "ln": "romme",
+            "src": "ramp"
+          },
           {
             "d": "2026-10-06",
             "amt": 1301.44,
@@ -38049,8 +38206,8 @@
       "vacant": true,
       "days_vacant": 1,
       "move_out": "2026-12-15",
-      "available_on": "2027-01-04",
-      "ready_on": "2027-01-04",
+      "available_on": "2027-01-15",
+      "ready_on": "2027-01-15",
       "target_date": "2027-01-04",
       "next_move_in": null,
       "rent": "1595.00",
