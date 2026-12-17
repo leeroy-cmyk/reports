@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T07:48:20.513Z",
+  "fetched_at": "2026-12-17T14:55:38.921Z",
   "units": {
     "2": {
       "moveOut": "2026-07-31",
@@ -554,13 +554,6 @@
       "unit": "24",
       "city": "Spokane"
     },
-    "739": {
-      "moveOut": "2026-08-24",
-      "status": "Vacant-Rented",
-      "prop": "c313",
-      "unit": "31",
-      "city": "Spokane"
-    },
     "742": {
       "moveOut": "2027-05-01",
       "status": "Notice-Unrented",
@@ -640,7 +633,7 @@
     },
     "809": {
       "moveOut": "2026-12-16",
-      "status": "Notice-Unrented",
+      "status": "Vacant-Unrented",
       "prop": "tc34",
       "unit": "A104",
       "city": "Tacoma"
@@ -682,7 +675,7 @@
     },
     "896": {
       "moveOut": "2026-12-16",
-      "status": "Notice-Unrented",
+      "status": "Vacant-Unrented",
       "prop": "kn47 K1",
       "unit": "F102",
       "city": "Kennewick"
@@ -2950,6 +2943,16 @@
       "unit": "J203",
       "city": "Spokane",
       "to": "2026-12-14"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "moveout_removed",
+      "unit_id": "739",
+      "prop": "c313",
+      "unit": "31",
+      "city": "Spokane",
+      "from": "2026-08-24",
+      "was_status": "Vacant-Rented"
     }
   ]
 }
