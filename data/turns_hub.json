@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-16T20:52:31.256Z",
+  "fetched_at": "2026-12-17T01:44:01.100Z",
   "summary": {
     "as_of": "2026-12-16",
-    "units": 245,
-    "active": 25,
-    "ready": 45,
+    "units": 246,
+    "active": 27,
+    "ready": 44,
     "notice": 8,
-    "at_risk": 24,
-    "unscheduled": 22,
-    "accruing": 10697.52,
-    "avg_days_open": 49,
-    "revenue_at_risk": 1157.63
+    "at_risk": 26,
+    "unscheduled": 24,
+    "accruing": 11257.57,
+    "avg_days_open": 47,
+    "revenue_at_risk": 1237.8
   },
   "rows": [
     {
@@ -247,6 +247,56 @@
       "stage": null,
       "stage_ord": 0,
       "days_elapsed": 74,
+      "days_to_turn": null,
+      "status": "active"
+    },
+    {
+      "key": "c702|j303",
+      "prop": "c702",
+      "unit": "J303",
+      "at_risk": [
+        "Nothing scheduled",
+        "Over 45 days vacant"
+      ],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7010 N Colton St J303 Spokane, WA 99208",
+      "unit_id": 1430,
+      "unit_status": "Vacant-Rented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 60,
+      "move_out": "2026-10-17",
+      "available_on": null,
+      "ready_on": null,
+      "target_date": "2026-11-06",
+      "next_move_in": "2026-12-18",
+      "rent": "1360.00",
+      "bed_bath": "2/2.00",
+      "sqft": 1140,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "c702-J303",
+        "labor": 0,
+        "materials": 177.73,
+        "total": 177.73,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": [
+          {
+            "d": "2026-11-06",
+            "amt": 177.73,
+            "cat": "Turn",
+            "ln": "easley",
+            "src": "ramp"
+          }
+        ]
+      },
+      "af_turn_end": "2026-11-22",
+      "stage": null,
+      "stage_ord": 0,
+      "days_elapsed": 60,
       "days_to_turn": null,
       "status": "active"
     },
@@ -616,8 +666,8 @@
       "vacant": true,
       "days_vacant": 37,
       "move_out": "2026-11-09",
-      "available_on": "2026-12-23",
-      "ready_on": "2026-12-23",
+      "available_on": "2026-12-30",
+      "ready_on": "2026-12-30",
       "target_date": "2026-11-29",
       "next_move_in": "2027-01-15",
       "rent": "1280.00",
@@ -637,6 +687,46 @@
       "stage": null,
       "stage_ord": 0,
       "days_elapsed": 37,
+      "days_to_turn": null,
+      "status": "active"
+    },
+    {
+      "key": "c702|h205",
+      "prop": "c702",
+      "unit": "H205",
+      "at_risk": [
+        "Nothing scheduled"
+      ],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7008 N Colton St H205 Spokane, WA 99208",
+      "unit_id": 1411,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 1,
+      "move_out": "2026-12-15",
+      "available_on": null,
+      "ready_on": null,
+      "target_date": "2027-01-04",
+      "next_move_in": null,
+      "rent": "1280.00",
+      "bed_bath": "2/2.00",
+      "sqft": 1025,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "c702-H205",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": null,
+      "stage_ord": 0,
+      "days_elapsed": 1,
       "days_to_turn": null,
       "status": "active"
     },
@@ -729,42 +819,42 @@
       "status": "active"
     },
     {
-      "key": "c702|j206",
+      "key": "c702|j203",
       "prop": "c702",
-      "unit": "J206",
+      "unit": "J203",
       "at_risk": [
         "Nothing scheduled"
       ],
       "property_name": "c702",
       "city": "Spokane",
-      "addr": "7010 N Colton St J206 Spokane, WA 99208",
-      "unit_id": 1428,
+      "addr": "7010 N Colton St J203 Spokane, WA 99208",
+      "unit_id": 1425,
       "unit_status": "Vacant-Unrented",
       "rent_ready": "No",
       "vacant": true,
-      "days_vacant": 18,
-      "move_out": "2026-11-28",
-      "available_on": "2026-12-18",
-      "ready_on": "2026-12-18",
-      "target_date": "2026-12-18",
+      "days_vacant": 2,
+      "move_out": "2026-12-14",
+      "available_on": null,
+      "ready_on": null,
+      "target_date": "2027-01-03",
       "next_move_in": null,
-      "rent": "1595.00",
-      "bed_bath": "3/2.00",
-      "sqft": 1250,
+      "rent": "1360.00",
+      "bed_bath": "2/2.00",
+      "sqft": 1140,
       "region": "Spokane",
       "next_appt": null,
       "cost": {
-        "code": "c702-J206",
+        "code": "c702-J203",
         "labor": 0,
         "materials": 0,
         "total": 0,
-        "estimate": 7015.09,
+        "estimate": 0,
         "laborEntries": [],
         "materialEntries": []
       },
       "stage": null,
       "stage_ord": 0,
-      "days_elapsed": 18,
+      "days_elapsed": 2,
       "days_to_turn": null,
       "status": "active"
     },
@@ -959,8 +1049,8 @@
       "vacant": true,
       "days_vacant": 39,
       "move_out": "2026-11-07",
-      "available_on": "2026-12-23",
-      "ready_on": "2026-12-23",
+      "available_on": "2026-12-29",
+      "ready_on": "2026-12-29",
       "target_date": "2026-11-27",
       "next_move_in": null,
       "rent": "1225.00",
@@ -2118,37 +2208,191 @@
       "next_appt": null,
       "cost": {
         "code": "tc34-B110",
-        "labor": 925.83,
+        "labor": 1308.15,
         "materials": 0,
-        "total": 925.83,
+        "total": 1308.15,
         "estimate": 4326.68,
         "laborEntries": [
           {
+            "d": "2026-12-16",
+            "emp": "Armani Mitchell",
+            "hrs": 8.83,
+            "cost": 238.41,
+            "cat": "Turn"
+          },
+          {
             "d": "2026-12-10",
             "emp": "Armani Mitchell",
-            "hrs": 8.23,
-            "cost": 222.21,
+            "hrs": 1.72,
+            "cost": 46.44,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-10",
+            "emp": "Armani Mitchell",
+            "hrs": 1.22,
+            "cost": 32.94,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-10",
+            "emp": "Armani Mitchell",
+            "hrs": 1.75,
+            "cost": 47.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-10",
+            "emp": "Armani Mitchell",
+            "hrs": 1.35,
+            "cost": 36.45,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-10",
+            "emp": "Armani Mitchell",
+            "hrs": 0.97,
+            "cost": 26.19,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-10",
+            "emp": "Armani Mitchell",
+            "hrs": 1.23,
+            "cost": 33.21,
             "cat": "Turn"
           },
           {
             "d": "2026-12-09",
             "emp": "Armani Mitchell",
-            "hrs": 9.5,
-            "cost": 256.5,
+            "hrs": 1.55,
+            "cost": 41.85,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-09",
+            "emp": "Armani Mitchell",
+            "hrs": 1.85,
+            "cost": 49.95,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-09",
+            "emp": "Armani Mitchell",
+            "hrs": 0.92,
+            "cost": 24.84,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-09",
+            "emp": "Armani Mitchell",
+            "hrs": 1.78,
+            "cost": 48.06,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-09",
+            "emp": "Armani Mitchell",
+            "hrs": 1.8,
+            "cost": 48.6,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-09",
+            "emp": "Armani Mitchell",
+            "hrs": 1.6,
+            "cost": 43.2,
             "cat": "Turn"
           },
           {
             "d": "2026-12-08",
             "emp": "Armani Mitchell",
-            "hrs": 8.57,
-            "cost": 231.39,
+            "hrs": 1.6,
+            "cost": 43.2,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-08",
+            "emp": "Armani Mitchell",
+            "hrs": 0.8,
+            "cost": 21.6,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-08",
+            "emp": "Armani Mitchell",
+            "hrs": 1.63,
+            "cost": 44.01,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-08",
+            "emp": "Armani Mitchell",
+            "hrs": 1.45,
+            "cost": 39.15,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-08",
+            "emp": "Armani Mitchell",
+            "hrs": 1.42,
+            "cost": 38.34,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-08",
+            "emp": "Armani Mitchell",
+            "hrs": 1.67,
+            "cost": 45.09,
             "cat": "Turn"
           },
           {
             "d": "2026-12-07",
             "emp": "Armani Mitchell",
-            "hrs": 4.22,
-            "cost": 113.94,
+            "hrs": 1.63,
+            "cost": 44.01,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-07",
+            "emp": "Armani Mitchell",
+            "hrs": 1.27,
+            "cost": 34.29,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-07",
+            "emp": "Armani Mitchell",
+            "hrs": 1.57,
+            "cost": 42.39,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-07",
+            "emp": "Armani Mitchell",
+            "hrs": 1.17,
+            "cost": 31.59,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-07",
+            "emp": "Armani Mitchell",
+            "hrs": 1.25,
+            "cost": 33.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-07",
+            "emp": "Armani Mitchell",
+            "hrs": 1.67,
+            "cost": 45.09,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-07",
+            "emp": "Armani Mitchell",
+            "hrs": 0.98,
+            "cost": 26.46,
             "cat": "Turn"
           },
           {
@@ -2835,18 +3079,11 @@
       "next_appt": null,
       "cost": {
         "code": "a511-102",
-        "labor": 364.75,
+        "labor": 426,
         "materials": 311.47,
-        "total": 676.22,
+        "total": 737.47,
         "estimate": 2030.82,
         "laborEntries": [
-          {
-            "d": "2026-12-15",
-            "emp": "Micheal N. Magoon",
-            "hrs": 1.55,
-            "cost": 38.75,
-            "cat": "Turn"
-          },
           {
             "d": "2026-12-14",
             "emp": "Micheal N. Magoon",
@@ -2880,6 +3117,13 @@
             "emp": "Micheal N. Magoon",
             "hrs": 3.07,
             "cost": 76.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-13",
+            "emp": "Micheal N. Magoon",
+            "hrs": 4,
+            "cost": 100,
             "cat": "Turn"
           },
           {
@@ -5902,12 +6146,12 @@
       "addr": "3131 So Cook St 10 Spokane, WA 99223",
       "unit_id": 718,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "Yes",
+      "rent_ready": "No",
       "vacant": true,
       "days_vacant": 138,
       "move_out": "2026-07-31",
-      "available_on": "2026-10-09",
-      "ready_on": "2026-10-09",
+      "available_on": null,
+      "ready_on": null,
       "target_date": "2026-08-20",
       "next_move_in": null,
       "rent": "1645.00",
@@ -6089,8 +6333,8 @@
       },
       "turn_end": "2026-10-06",
       "af_turn_end": "2026-10-08",
-      "stage": "Ready",
-      "stage_ord": 7,
+      "stage": "Maintenance",
+      "stage_ord": 3,
       "days_elapsed": 67,
       "days_to_turn": 67,
       "status": "complete"
@@ -10217,44 +10461,6 @@
       "status": "ready"
     },
     {
-      "key": "c702|h205",
-      "prop": "c702",
-      "unit": "H205",
-      "at_risk": [],
-      "property_name": "c702",
-      "city": "Spokane",
-      "addr": "7008 N Colton St H205 Spokane, WA 99208",
-      "unit_id": 1411,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "Yes",
-      "vacant": true,
-      "days_vacant": 1,
-      "move_out": "2026-12-15",
-      "available_on": "2027-01-04",
-      "ready_on": "2027-01-04",
-      "target_date": "2027-01-04",
-      "next_move_in": null,
-      "rent": "1280.00",
-      "bed_bath": "2/2.00",
-      "sqft": 1025,
-      "region": "Spokane",
-      "next_appt": null,
-      "cost": {
-        "code": "c702-H205",
-        "labor": 0,
-        "materials": 0,
-        "total": 0,
-        "estimate": 0,
-        "laborEntries": [],
-        "materialEntries": []
-      },
-      "stage": "Ready",
-      "stage_ord": 7,
-      "days_elapsed": 1,
-      "days_to_turn": null,
-      "status": "ready"
-    },
-    {
       "key": "c702|h301",
       "prop": "c702",
       "unit": "H301",
@@ -10489,6 +10695,44 @@
       "status": "ready"
     },
     {
+      "key": "c702|j206",
+      "prop": "c702",
+      "unit": "J206",
+      "at_risk": [],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7010 N Colton St J206 Spokane, WA 99208",
+      "unit_id": 1428,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 18,
+      "move_out": "2026-11-28",
+      "available_on": "2026-12-16",
+      "ready_on": "2026-12-16",
+      "target_date": "2026-12-18",
+      "next_move_in": null,
+      "rent": "1595.00",
+      "bed_bath": "3/2.00",
+      "sqft": 1250,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "c702-J206",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 7015.09,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 18,
+      "days_to_turn": null,
+      "status": "ready"
+    },
+    {
       "key": "c702|j301",
       "prop": "c702",
       "unit": "J301",
@@ -10636,53 +10880,6 @@
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": null,
-      "days_to_turn": null,
-      "status": "ready"
-    },
-    {
-      "key": "c702|j303",
-      "prop": "c702",
-      "unit": "J303",
-      "at_risk": [],
-      "property_name": "c702",
-      "city": "Spokane",
-      "addr": "7010 N Colton St J303 Spokane, WA 99208",
-      "unit_id": 1430,
-      "unit_status": "Vacant-Rented",
-      "rent_ready": "Yes",
-      "vacant": true,
-      "days_vacant": 60,
-      "move_out": "2026-10-17",
-      "available_on": "2026-11-18",
-      "ready_on": "2026-11-18",
-      "target_date": "2026-11-06",
-      "next_move_in": "2026-12-18",
-      "rent": "1360.00",
-      "bed_bath": "2/2.00",
-      "sqft": 1140,
-      "region": "Spokane",
-      "next_appt": null,
-      "cost": {
-        "code": "c702-J303",
-        "labor": 0,
-        "materials": 177.73,
-        "total": 177.73,
-        "estimate": 0,
-        "laborEntries": [],
-        "materialEntries": [
-          {
-            "d": "2026-11-06",
-            "amt": 177.73,
-            "cat": "Turn",
-            "ln": "easley",
-            "src": "ramp"
-          }
-        ]
-      },
-      "af_turn_end": "2026-11-22",
-      "stage": "Ready",
-      "stage_ord": 7,
-      "days_elapsed": 60,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -11524,8 +11721,8 @@
       "vacant": true,
       "days_vacant": 77,
       "move_out": "2026-09-30",
-      "available_on": "2026-12-23",
-      "ready_on": "2026-12-23",
+      "available_on": "2027-01-04",
+      "ready_on": "2027-01-04",
       "target_date": "2026-10-20",
       "next_move_in": null,
       "rent": "1290.00",
@@ -13800,11 +13997,32 @@
       "next_appt": null,
       "cost": {
         "code": "k104-507-4",
-        "labor": 360.77,
+        "labor": 522.49,
         "materials": 741.2,
-        "total": 1101.97,
+        "total": 1263.69,
         "estimate": 2196.37,
         "laborEntries": [
+          {
+            "d": "2026-12-16",
+            "emp": "Ronald D. Cramer",
+            "hrs": 2,
+            "cost": 51.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-16",
+            "emp": "Ronald D. Cramer",
+            "hrs": 2.5,
+            "cost": 64.38,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-12-16",
+            "emp": "Ronald D. Cramer",
+            "hrs": 1.78,
+            "cost": 45.84,
+            "cat": "Turn"
+          },
           {
             "d": "2026-12-15",
             "emp": "Ronald D. Cramer",
@@ -14949,8 +15167,8 @@
       "vacant": true,
       "days_vacant": 77,
       "move_out": "2026-09-30",
-      "available_on": "2026-12-18",
-      "ready_on": "2026-12-18",
+      "available_on": "2027-01-06",
+      "ready_on": "2027-01-06",
       "target_date": "2026-10-20",
       "next_move_in": "2027-01-15",
       "rent": "1334.00",
@@ -25179,8 +25397,8 @@
       "cost": {
         "code": "p705-11",
         "labor": 5185.92,
-        "materials": 6103.82,
-        "total": 11289.74,
+        "materials": 6117.42,
+        "total": 11303.34,
         "estimate": 3110.32,
         "laborEntries": [
           {
@@ -25607,9 +25825,9 @@
         "materialEntries": [
           {
             "d": "2026-12-16",
-            "amt": 28.34,
+            "amt": 41.94,
             "cat": "Turn",
-            "ln": "romme",
+            "ln": "normandin",
             "src": "ramp"
           },
           {
@@ -27749,12 +27967,12 @@
       "addr": "1740 N 5th - A1 Pasco, WA 99301",
       "unit_id": 403,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "Yes",
+      "rent_ready": "No",
       "vacant": true,
       "days_vacant": 5,
       "move_out": "2026-12-11",
-      "available_on": "2026-11-19",
-      "ready_on": "2026-11-19",
+      "available_on": null,
+      "ready_on": null,
       "target_date": "2026-12-31",
       "next_move_in": null,
       "rent": "956.00",
@@ -28053,8 +28271,8 @@
         ]
       },
       "turn_end": "2026-04-26",
-      "stage": "Ready",
-      "stage_ord": 7,
+      "stage": "Walkthrough",
+      "stage_ord": 1,
       "days_elapsed": 0,
       "days_to_turn": -229,
       "status": "complete"
@@ -30552,8 +30770,8 @@
       "cost": {
         "code": "ps91-4",
         "labor": 432.4,
-        "materials": 705.7,
-        "total": 1138.1,
+        "materials": 1033.69,
+        "total": 1466.09,
         "estimate": 0,
         "laborEntries": [
           {
@@ -30593,6 +30811,13 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-16",
+            "amt": 327.99,
+            "cat": "Turn",
+            "ln": "halfacre",
+            "src": "ramp"
+          },
           {
             "d": "2026-11-03",
             "amt": 76.13,
@@ -42167,12 +42392,12 @@
       "addr": "12002 E Valleyway Avenue #1 Spokane Valley, WA 99206",
       "unit_id": 787,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "Yes",
+      "rent_ready": "No",
       "vacant": true,
       "days_vacant": 11,
       "move_out": "2026-12-05",
-      "available_on": "2026-07-10",
-      "ready_on": "2026-07-10",
+      "available_on": null,
+      "ready_on": null,
       "target_date": "2026-12-25",
       "next_move_in": null,
       "rent": "1475.00",
@@ -42454,8 +42679,8 @@
         ]
       },
       "turn_end": "2026-07-14",
-      "stage": "Ready",
-      "stage_ord": 7,
+      "stage": "Final Walk",
+      "stage_ord": 6,
       "days_elapsed": 0,
       "days_to_turn": -144,
       "status": "complete"
