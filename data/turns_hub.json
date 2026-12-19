@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-18T19:58:15.530Z",
+  "fetched_at": "2026-12-19T02:42:26.503Z",
   "summary": {
     "as_of": "2026-12-18",
-    "units": 244,
+    "units": 243,
     "active": 22,
     "ready": 45,
     "notice": 9,
@@ -72,8 +72,8 @@
       "vacant": true,
       "days_vacant": 64,
       "move_out": "2026-10-15",
-      "available_on": "2027-01-07",
-      "ready_on": "2027-01-07",
+      "available_on": "2027-01-08",
+      "ready_on": "2027-01-08",
       "target_date": "2026-11-04",
       "next_move_in": null,
       "rent": "1395.00",
@@ -848,8 +848,8 @@
       "vacant": true,
       "days_vacant": 41,
       "move_out": "2026-11-07",
-      "available_on": "2026-12-29",
-      "ready_on": "2026-12-29",
+      "available_on": "2027-01-04",
+      "ready_on": "2027-01-04",
       "target_date": "2026-11-27",
       "next_move_in": null,
       "rent": "1225.00",
@@ -888,8 +888,8 @@
       "vacant": true,
       "days_vacant": 79,
       "move_out": "2026-09-30",
-      "available_on": "2026-12-29",
-      "ready_on": "2026-12-29",
+      "available_on": "2027-01-04",
+      "ready_on": "2027-01-04",
       "target_date": "2026-10-20",
       "next_move_in": null,
       "rent": "1315.00",
@@ -2683,8 +2683,8 @@
       "vacant": true,
       "days_vacant": 140,
       "move_out": "2026-07-31",
-      "available_on": "2026-12-22",
-      "ready_on": "2026-12-22",
+      "available_on": "2026-12-30",
+      "ready_on": "2026-12-30",
       "target_date": "2026-08-20",
       "next_move_in": null,
       "rent": "1033.00",
@@ -9107,11 +9107,18 @@
       "cost": {
         "code": "c702-C207",
         "labor": 0,
-        "materials": 1212.76,
-        "total": 1212.76,
+        "materials": 1229.1,
+        "total": 1229.1,
         "estimate": 5183.74,
         "laborEntries": [],
         "materialEntries": [
+          {
+            "d": "2026-12-18",
+            "amt": 16.34,
+            "cat": "Turn",
+            "ln": "smith",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-04",
             "amt": 74.13,
@@ -9974,11 +9981,19 @@
       "cost": {
         "code": "c702-G208",
         "labor": 0,
-        "materials": 0,
-        "total": 0,
+        "materials": 51.88,
+        "total": 51.88,
         "estimate": 7095.37,
         "laborEntries": [],
-        "materialEntries": []
+        "materialEntries": [
+          {
+            "d": "2026-12-18",
+            "amt": 51.88,
+            "cat": "Turn",
+            "ln": "smith",
+            "src": "ramp"
+          }
+        ]
       },
       "af_turn_end": "2026-12-13",
       "stage": "Ready",
@@ -11286,8 +11301,8 @@
       "vacant": true,
       "days_vacant": 79,
       "move_out": "2026-09-30",
-      "available_on": "2027-01-04",
-      "ready_on": "2027-01-04",
+      "available_on": "2027-01-08",
+      "ready_on": "2027-01-08",
       "target_date": "2026-10-20",
       "next_move_in": null,
       "rent": "1290.00",
@@ -14769,8 +14784,8 @@
       "vacant": true,
       "days_vacant": 79,
       "move_out": "2026-09-30",
-      "available_on": "2027-01-06",
-      "ready_on": "2027-01-06",
+      "available_on": "2027-01-07",
+      "ready_on": "2027-01-07",
       "target_date": "2026-10-20",
       "next_move_in": "2027-01-15",
       "rent": "1334.00",
@@ -36791,7 +36806,7 @@
       "available_on": "2026-12-18",
       "ready_on": "2026-12-18",
       "target_date": "2026-11-20",
-      "next_move_in": "2026-12-21",
+      "next_move_in": "2027-01-10",
       "rent": "1295.00",
       "bed_bath": "1/1.00",
       "sqft": 650,
@@ -39354,272 +39369,6 @@
       "days_elapsed": null,
       "days_to_turn": null,
       "status": "other"
-    },
-    {
-      "key": "tc68|b44",
-      "prop": "tc68",
-      "unit": "B44",
-      "property_name": "tc68",
-      "at_risk": [],
-      "region": "Tacoma",
-      "pm": {
-        "projId": 227430,
-        "name": "Standard Unit Turn",
-        "status": "COMPLETE",
-        "done": 7,
-        "total": 7,
-        "first_appt": "2026-09-14",
-        "final_walk": "2026-09-18",
-        "final_walk_done": "2026-09-19",
-        "completed_date": "2026-09-19",
-        "due": "2026-08-10",
-        "next_task": null,
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": true,
-            "date": "2026-07-01",
-            "who": "Armani Mitchell",
-            "completed": "2026-07-07",
-            "vendor": false
-          },
-          {
-            "task": "Appfolio Estimate",
-            "cat": "estimate",
-            "done": true,
-            "date": null,
-            "who": "Dulce Salinas",
-            "completed": "2026-07-07",
-            "vendor": false
-          },
-          {
-            "task": "C - Paint",
-            "cat": "paint",
-            "done": true,
-            "date": "2026-09-14",
-            "who": "Chris Phillips",
-            "completed": "2026-09-16",
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": true,
-            "date": "2026-09-18",
-            "who": "Armani Mitchell",
-            "completed": "2026-09-19",
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Replacement",
-            "cat": "carpet",
-            "done": true,
-            "date": null,
-            "who": "Armani Mitchell",
-            "completed": "2026-09-19",
-            "vendor": false
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": true,
-            "date": null,
-            "who": "Armani Mitchell",
-            "completed": "2026-09-19",
-            "vendor": false
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": true,
-            "date": "2026-09-18",
-            "who": "Armani Mitchell",
-            "completed": "2026-09-19",
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": null,
-      "cost": {
-        "code": "tc68-B44",
-        "labor": 897.48,
-        "materials": 559.18,
-        "total": 1456.66,
-        "estimate": 0,
-        "laborEntries": [
-          {
-            "d": "2026-09-17",
-            "emp": "Armani Mitchell",
-            "hrs": 2.02,
-            "cost": 54.54,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-17",
-            "emp": "Armani Mitchell",
-            "hrs": 2.03,
-            "cost": 54.81,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-17",
-            "emp": "Armani Mitchell",
-            "hrs": 2.95,
-            "cost": 79.65,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-17",
-            "emp": "Armani Mitchell",
-            "hrs": 2,
-            "cost": 54,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-17",
-            "emp": "Armani Mitchell",
-            "hrs": 1.02,
-            "cost": 27.54,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-11",
-            "emp": "Armani Mitchell",
-            "hrs": 1.28,
-            "cost": 34.56,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-11",
-            "emp": "Armani Mitchell",
-            "hrs": 1.32,
-            "cost": 35.64,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-11",
-            "emp": "Armani Mitchell",
-            "hrs": 1.67,
-            "cost": 45.09,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-11",
-            "emp": "Armani Mitchell",
-            "hrs": 1.55,
-            "cost": 41.85,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-11",
-            "emp": "Armani Mitchell",
-            "hrs": 1.27,
-            "cost": 34.29,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-11",
-            "emp": "Armani Mitchell",
-            "hrs": 1.92,
-            "cost": 51.84,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Armani Mitchell",
-            "hrs": 1.52,
-            "cost": 41.04,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Armani Mitchell",
-            "hrs": 1.28,
-            "cost": 34.56,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Armani Mitchell",
-            "hrs": 1.52,
-            "cost": 41.04,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Armani Mitchell",
-            "hrs": 0.9,
-            "cost": 24.3,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Armani Mitchell",
-            "hrs": 1.58,
-            "cost": 42.66,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Armani Mitchell",
-            "hrs": 1.63,
-            "cost": 44.01,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-09",
-            "emp": "Armani Mitchell",
-            "hrs": 1.55,
-            "cost": 41.85,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Armani Mitchell",
-            "hrs": 1.23,
-            "cost": 33.21,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Armani Mitchell",
-            "hrs": 1.57,
-            "cost": 42.39,
-            "cat": "Turn"
-          },
-          {
-            "d": "2026-09-04",
-            "emp": "Armani Mitchell",
-            "hrs": 1.43,
-            "cost": 38.61,
-            "cat": "Turn"
-          }
-        ],
-        "materialEntries": [
-          {
-            "d": "2026-09-04",
-            "amt": -23.98,
-            "cat": "Turn",
-            "ln": "mitchell",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-03",
-            "amt": 583.16,
-            "cat": "Turn",
-            "ln": "mitchell",
-            "src": "ramp"
-          }
-        ]
-      },
-      "turn_end": "2026-09-19",
-      "af_turn_end": "2026-09-21",
-      "stage": "Final Walk",
-      "stage_ord": 6,
-      "days_elapsed": null,
-      "days_to_turn": null,
-      "status": "complete"
     },
     {
       "key": "tc68|b54",
@@ -42390,15 +42139,15 @@
       "city": "Spokane Valley",
       "addr": "12002 E Valleyway Avenue #1 Spokane Valley, WA 99206",
       "unit_id": 787,
-      "unit_status": "Vacant-Unrented",
+      "unit_status": "Vacant-Rented",
       "rent_ready": "No",
       "vacant": true,
       "days_vacant": 13,
       "move_out": "2026-12-05",
-      "available_on": "2026-12-31",
-      "ready_on": "2026-12-31",
+      "available_on": "2027-01-04",
+      "ready_on": "2027-01-04",
       "target_date": "2026-12-25",
-      "next_move_in": null,
+      "next_move_in": "2027-01-21",
       "rent": "1475.00",
       "bed_bath": "2/2.00",
       "sqft": 950,
@@ -43727,8 +43476,8 @@
       "vacant": true,
       "days_vacant": 91,
       "move_out": "2026-09-18",
-      "available_on": "2026-12-22",
-      "ready_on": "2026-12-22",
+      "available_on": "2026-12-29",
+      "ready_on": "2026-12-29",
       "target_date": "2026-10-08",
       "next_move_in": null,
       "rent": "925.00",
