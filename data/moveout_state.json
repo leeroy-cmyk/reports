@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T18:52:50.170Z",
+  "fetched_at": "2026-12-19T21:55:28.712Z",
   "units": {
     "2": {
       "moveOut": "2026-07-31",
@@ -267,13 +267,6 @@
       "unit": "F40",
       "city": "Pasco"
     },
-    "399": {
-      "moveOut": "2026-09-30",
-      "status": "Vacant-Unrented",
-      "prop": "ps25",
-      "unit": "F41",
-      "city": "Pasco"
-    },
     "403": {
       "moveOut": "2026-12-11",
       "status": "Vacant-Unrented",
@@ -314,6 +307,13 @@
       "status": "Vacant-Unrented",
       "prop": "ps17",
       "unit": "B2",
+      "city": "Pasco"
+    },
+    "417": {
+      "moveOut": "2026-12-21",
+      "status": "Notice-Unrented",
+      "prop": "ps17",
+      "unit": "B3",
       "city": "Pasco"
     },
     "424": {
@@ -2936,6 +2936,25 @@
       "city": "Spokane",
       "from": "2026-10-17",
       "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "moveout_new",
+      "unit_id": "417",
+      "prop": "ps17",
+      "unit": "B3",
+      "city": "Pasco",
+      "to": "2026-12-21"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "moveout_removed",
+      "unit_id": "399",
+      "prop": "ps25",
+      "unit": "F41",
+      "city": "Pasco",
+      "from": "2026-09-30",
+      "was_status": "Vacant-Unrented"
     }
   ]
 }
