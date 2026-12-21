@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T23:34:53.176Z",
+  "fetched_at": "2026-12-21T02:41:45.886Z",
   "units": {
     "2": {
       "moveOut": "2026-07-31",
@@ -421,13 +421,6 @@
       "unit": "737 C",
       "city": "Spokane"
     },
-    "527": {
-      "moveOut": "2026-09-30",
-      "status": "Vacant-Unrented",
-      "prop": "rl16",
-      "unit": "A14",
-      "city": "Richland"
-    },
     "535": {
       "moveOut": "2026-12-31",
       "status": "Notice-Unrented",
@@ -468,6 +461,13 @@
       "status": "Vacant-Unrented",
       "prop": "rl16",
       "unit": "C24",
+      "city": "Richland"
+    },
+    "599": {
+      "moveOut": "2026-12-20",
+      "status": "Notice-Unrented",
+      "prop": "rl16",
+      "unit": "D14",
       "city": "Richland"
     },
     "601": {
@@ -2910,6 +2910,25 @@
       "city": "Richland",
       "from": "2026-07-31",
       "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "moveout_new",
+      "unit_id": "599",
+      "prop": "rl16",
+      "unit": "D14",
+      "city": "Richland",
+      "to": "2026-12-20"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "moveout_removed",
+      "unit_id": "527",
+      "prop": "rl16",
+      "unit": "A14",
+      "city": "Richland",
+      "from": "2026-09-30",
+      "was_status": "Vacant-Unrented"
     }
   ]
 }
