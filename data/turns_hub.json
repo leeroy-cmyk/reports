@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-21T19:31:30.369Z",
+  "fetched_at": "2026-12-22T01:53:36.085Z",
   "summary": {
     "as_of": "2026-12-21",
     "units": 243,
-    "active": 20,
+    "active": 21,
     "ready": 43,
     "notice": 10,
-    "at_risk": 19,
-    "unscheduled": 18,
-    "accruing": 7281.46,
-    "avg_days_open": 51,
-    "revenue_at_risk": 919.97
+    "at_risk": 20,
+    "unscheduled": 19,
+    "accruing": 9161.75,
+    "avg_days_open": 49,
+    "revenue_at_risk": 969.13
   },
   "rows": [
     {
@@ -360,7 +360,7 @@
         "labor": 0,
         "materials": 0,
         "total": 0,
-        "estimate": 0,
+        "estimate": 962.99,
         "laborEntries": [],
         "materialEntries": []
       },
@@ -438,11 +438,18 @@
       "cost": {
         "code": "c702-H303",
         "labor": 0,
-        "materials": 84.71,
-        "total": 84.71,
+        "materials": 243.96,
+        "total": 243.96,
         "estimate": 0,
         "laborEntries": [],
         "materialEntries": [
+          {
+            "d": "2026-12-21",
+            "amt": 159.25,
+            "cat": "Turn",
+            "ln": "romme",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-04",
             "amt": 84.71,
@@ -1914,6 +1921,237 @@
       "stage": null,
       "stage_ord": 0,
       "days_elapsed": 14,
+      "days_to_turn": null,
+      "status": "active"
+    },
+    {
+      "key": "v202|4",
+      "prop": "v202",
+      "unit": "4",
+      "at_risk": [
+        "Nothing scheduled"
+      ],
+      "property_name": "v202",
+      "city": "Spokane Valley",
+      "addr": "12002 E Valleyway Avenue #4 Spokane Valley, WA 99206",
+      "unit_id": 790,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 1,
+      "move_out": "2026-12-20",
+      "available_on": null,
+      "ready_on": null,
+      "target_date": "2027-01-09",
+      "next_move_in": null,
+      "rent": "1475.00",
+      "bed_bath": "2/2.00",
+      "sqft": 950,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "v202-4",
+        "labor": 876.25,
+        "materials": 844.79,
+        "total": 1721.04,
+        "estimate": 1258.75,
+        "laborEntries": [
+          {
+            "d": "2026-11-30",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.38,
+            "cost": 59.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-27",
+            "emp": "Micheal N. Magoon",
+            "hrs": 3.53,
+            "cost": 88.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-25",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.92,
+            "cost": 48,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-25",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.1,
+            "cost": 52.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-25",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.98,
+            "cost": 74.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-24",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.5,
+            "cost": 37.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-24",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.8,
+            "cost": 45,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-24",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.38,
+            "cost": 59.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-24",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.02,
+            "cost": 50.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2.07,
+            "cost": 51.75,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.77,
+            "cost": 44.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.13,
+            "cost": 28.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.32,
+            "cost": 33,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-20",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.05,
+            "cost": 26.25,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-19",
+            "emp": "Micheal N. Magoon",
+            "hrs": 2,
+            "cost": 50,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-19",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.28,
+            "cost": 32,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-19",
+            "emp": "Micheal N. Magoon",
+            "hrs": 0.7,
+            "cost": 17.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-19",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.7,
+            "cost": 42.5,
+            "cat": "Turn"
+          },
+          {
+            "d": "2026-11-19",
+            "emp": "Micheal N. Magoon",
+            "hrs": 1.42,
+            "cost": 35.5,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2026-12-16",
+            "amt": 27.61,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-04",
+            "amt": 23.54,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-03",
+            "amt": 31.42,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-03",
+            "amt": 80.28,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-03",
+            "amt": 263.54,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-12-02",
+            "amt": 91.29,
+            "cat": "Turn",
+            "ln": "romme",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-11-20",
+            "amt": 287.39,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-11-19",
+            "amt": 39.72,
+            "cat": "Turn",
+            "ln": "magoon",
+            "src": "ramp"
+          }
+        ]
+      },
+      "stage": null,
+      "stage_ord": 0,
+      "days_elapsed": 1,
       "days_to_turn": null,
       "status": "active"
     },
@@ -13444,8 +13682,8 @@
       "cost": {
         "code": "k104-507-4",
         "labor": 828.14,
-        "materials": 741.2,
-        "total": 1569.34,
+        "materials": 758.61,
+        "total": 1586.75,
         "estimate": 2196.37,
         "laborEntries": [
           {
@@ -13569,6 +13807,13 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-21",
+            "amt": 17.41,
+            "cat": "Turn",
+            "ln": "cramer",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-16",
             "amt": 14.6,
@@ -14681,8 +14926,8 @@
       "cost": {
         "code": "k104-512-3",
         "labor": 269.5,
-        "materials": 1157.29,
-        "total": 1426.79,
+        "materials": 1163.83,
+        "total": 1433.33,
         "estimate": 0,
         "laborEntries": [
           {
@@ -14750,6 +14995,13 @@
           }
         ],
         "materialEntries": [
+          {
+            "d": "2026-12-21",
+            "amt": 6.54,
+            "cat": "Turn",
+            "ln": "normandin",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-14",
             "amt": 540.17,
@@ -29596,11 +29848,18 @@
       "cost": {
         "code": "ps25-D29",
         "labor": 0,
-        "materials": 119.97,
-        "total": 119.97,
+        "materials": 145.65,
+        "total": 145.65,
         "estimate": 0,
         "laborEntries": [],
         "materialEntries": [
+          {
+            "d": "2026-12-21",
+            "amt": 25.68,
+            "cat": "Turn",
+            "ln": "halfacre",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-21",
             "amt": 17.39,
@@ -31301,136 +31560,6 @@
       "stage_ord": 0,
       "days_elapsed": 0,
       "days_to_turn": -387,
-      "status": "complete"
-    },
-    {
-      "key": "rl16|b01",
-      "prop": "rl16",
-      "unit": "B01",
-      "property_name": "rl16",
-      "at_risk": [],
-      "region": "Tri-Cities",
-      "pm": {
-        "projId": 244691,
-        "name": "Standard Unit Turn",
-        "status": "COMPLETE",
-        "done": 6,
-        "total": 6,
-        "first_appt": null,
-        "final_walk": null,
-        "final_walk_done": "2026-09-22",
-        "completed_date": "2026-09-22",
-        "due": "2026-08-15",
-        "next_task": null,
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": true,
-            "date": null,
-            "who": "Margarito Saldana",
-            "completed": "2026-09-22",
-            "vendor": false
-          },
-          {
-            "task": "C - Paint",
-            "cat": "paint",
-            "done": true,
-            "date": null,
-            "who": "Margarito Saldana",
-            "completed": "2026-09-22",
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": true,
-            "date": null,
-            "who": "Margarito Saldana",
-            "completed": "2026-09-22",
-            "vendor": false
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": true,
-            "date": null,
-            "who": "Duo Cleaning Company LLC",
-            "completed": "2026-09-22",
-            "vendor": true
-          },
-          {
-            "task": "Carpet Replacement",
-            "cat": "carpet",
-            "done": true,
-            "date": null,
-            "who": "Virtel flooring services 8",
-            "completed": "2026-09-22",
-            "vendor": true
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": true,
-            "date": null,
-            "who": "Margarito Saldana",
-            "completed": "2026-09-22",
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": null,
-      "cost": {
-        "code": "rl16-B01",
-        "labor": 0,
-        "materials": 309.86,
-        "total": 309.86,
-        "estimate": 0,
-        "laborEntries": [],
-        "materialEntries": [
-          {
-            "d": "2026-09-18",
-            "amt": 38.53,
-            "cat": "Turn",
-            "ln": "halfacre",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-17",
-            "amt": 138.05,
-            "cat": "Turn",
-            "ln": "williams",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-17",
-            "amt": 69.36,
-            "cat": "Turn",
-            "ln": "halfacre",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-16",
-            "amt": 29.56,
-            "cat": "Turn",
-            "ln": "halfacre",
-            "src": "ramp"
-          },
-          {
-            "d": "2026-09-09",
-            "amt": 34.36,
-            "cat": "Turn",
-            "ln": "halfacre",
-            "src": "ramp"
-          }
-        ]
-      },
-      "turn_end": "2026-09-22",
-      "af_turn_end": "2026-09-23",
-      "stage": "Final Walk",
-      "stage_ord": 6,
-      "days_elapsed": null,
-      "days_to_turn": null,
       "status": "complete"
     },
     {
