@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-28T14:45:31.567Z",
+  "fetched_at": "2026-12-28T23:59:17.509Z",
   "summary": {
     "as_of": "2026-12-28",
-    "units": 241,
-    "active": 20,
+    "units": 247,
+    "active": 21,
     "ready": 42,
-    "notice": 9,
-    "at_risk": 19,
+    "notice": 11,
+    "at_risk": 20,
     "unscheduled": 20,
     "accruing": 7834.48,
-    "avg_days_open": 64,
-    "revenue_at_risk": 918.13
+    "avg_days_open": 61,
+    "revenue_at_risk": 960.47
   },
   "rows": [
     {
@@ -183,6 +183,124 @@
       "stage": null,
       "stage_ord": 0,
       "days_elapsed": 51,
+      "days_to_turn": null,
+      "status": "active"
+    },
+    {
+      "key": "o155|b5",
+      "prop": "o155",
+      "unit": "B5",
+      "at_risk": [
+        "Available date passed",
+        "Over 45 days vacant"
+      ],
+      "property_name": "o155-Oak",
+      "city": "Spokane",
+      "addr": "155 S Oak St B5 Spokane, WA 99201",
+      "unit_id": 1109,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 89,
+      "move_out": "2026-09-30",
+      "available_on": "2026-11-08",
+      "ready_on": "2026-11-08",
+      "target_date": "2026-10-20",
+      "next_move_in": null,
+      "rent": "1225.00",
+      "bed_bath": "2/1.00",
+      "sqft": 900,
+      "region": "Spokane",
+      "pm": {
+        "projId": 247583,
+        "name": "Standard Unit Turn",
+        "status": "ACTIVE",
+        "done": 0,
+        "total": 6,
+        "first_appt": "2027-01-05",
+        "final_walk": "2027-01-08",
+        "final_walk_done": null,
+        "completed_date": null,
+        "due": "2026-10-15",
+        "next_task": {
+          "date": "2026-10-08",
+          "task": "walkthrough"
+        },
+        "tasks": [
+          {
+            "task": "A - Initial walkthrough",
+            "cat": "walkthrough",
+            "done": false,
+            "date": "2026-10-08",
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": false,
+            "date": "2027-01-05",
+            "who": "Ron Cramer",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Schedule Vendors",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": false,
+            "date": "2027-01-08",
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": {
+        "date": "2026-12-30",
+        "cat": "maintenance",
+        "who": "Ron Cramer",
+        "brief": "D - Maintenance"
+      },
+      "cost": {
+        "code": "o155-B5",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Walkthrough",
+      "stage_ord": 1,
+      "days_elapsed": 89,
       "days_to_turn": null,
       "status": "active"
     },
@@ -953,8 +1071,8 @@
       "vacant": true,
       "days_vacant": 13,
       "move_out": "2026-12-15",
-      "available_on": "2027-01-06",
-      "ready_on": "2027-01-06",
+      "available_on": "2027-01-08",
+      "ready_on": "2027-01-08",
       "target_date": "2027-01-04",
       "next_move_in": null,
       "rent": "1280.00",
@@ -1133,6 +1251,46 @@
       "stage": null,
       "stage_ord": 0,
       "days_elapsed": 14,
+      "days_to_turn": null,
+      "status": "active"
+    },
+    {
+      "key": "c702|k104",
+      "prop": "c702",
+      "unit": "K104",
+      "at_risk": [
+        "Nothing scheduled"
+      ],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7014 N Colton St K104 Spokane, WA 99208",
+      "unit_id": 1436,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 5,
+      "move_out": "2026-12-23",
+      "available_on": null,
+      "ready_on": null,
+      "target_date": "2027-01-12",
+      "next_move_in": null,
+      "rent": "1360.00",
+      "bed_bath": "2/2.00",
+      "sqft": 1140,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "c702-K104",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": null,
+      "stage_ord": 0,
+      "days_elapsed": 5,
       "days_to_turn": null,
       "status": "active"
     },
@@ -1439,145 +1597,6 @@
       "stage": "Paint",
       "stage_ord": 2,
       "days_elapsed": 166,
-      "days_to_turn": null,
-      "status": "active"
-    },
-    {
-      "key": "p705|06",
-      "prop": "p705",
-      "unit": "06",
-      "at_risk": [
-        "Over 45 days vacant"
-      ],
-      "property_name": "p705",
-      "city": "Spokane Valley",
-      "addr": "2715 N Pines Rd - 06 Spokane Valley, WA 99206",
-      "unit_id": 222,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
-      "vacant": true,
-      "days_vacant": 89,
-      "move_out": "2026-09-30",
-      "available_on": "2026-12-31",
-      "ready_on": "2026-12-31",
-      "target_date": "2026-10-20",
-      "next_move_in": null,
-      "rent": "1315.00",
-      "bed_bath": "2/1.00",
-      "sqft": 840,
-      "region": "Spokane",
-      "pm": {
-        "projId": 242070,
-        "name": "Standard Unit Turn",
-        "status": "ACTIVE",
-        "done": 1,
-        "total": 9,
-        "first_appt": "2026-12-01",
-        "final_walk": "2026-12-09",
-        "final_walk_done": null,
-        "completed_date": "2026-09-22",
-        "due": "2026-10-15",
-        "next_task": {
-          "date": "2026-12-01",
-          "task": "maintenance"
-        },
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": true,
-            "date": "2026-09-22",
-            "who": "Matt Romme",
-            "completed": "2026-09-22",
-            "vendor": false
-          },
-          {
-            "task": "Appfolio Estimate",
-            "cat": "estimate",
-            "done": false,
-            "date": null,
-            "who": "Dulce Salinas",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "C - Paint",
-            "cat": "paint",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": false,
-            "date": "2026-12-01",
-            "who": "Micheal Magoon",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Schedule Vendors",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": false,
-            "date": "2026-12-09",
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": null,
-      "cost": {
-        "code": "p705-06",
-        "labor": 0,
-        "materials": 0,
-        "total": 0,
-        "estimate": 2024.08,
-        "laborEntries": [],
-        "materialEntries": []
-      },
-      "stage": "Maintenance",
-      "stage_ord": 3,
-      "days_elapsed": 89,
       "days_to_turn": null,
       "status": "active"
     },
@@ -2683,12 +2702,12 @@
       "addr": "916 W Augusta Avenue - 1 Spokane, WA 99205",
       "unit_id": 2,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 150,
       "move_out": "2026-07-31",
-      "available_on": "2026-12-30",
-      "ready_on": "2026-12-30",
+      "available_on": "2026-12-27",
+      "ready_on": "2026-12-27",
       "target_date": "2026-08-20",
       "next_move_in": null,
       "rent": "1033.00",
@@ -3309,8 +3328,9 @@
         ]
       },
       "turn_end": "2025-07-31",
-      "stage": "Maintenance",
-      "stage_ord": 3,
+      "af_turn_end": "2026-12-28",
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -365,
       "status": "complete"
@@ -3991,6 +4011,7 @@
         ]
       },
       "turn_end": "2026-01-28",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -5314,6 +5335,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 53,
@@ -8124,6 +8146,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-12",
       "stage": "Maintenance",
       "stage_ord": 3,
       "days_elapsed": null,
@@ -8905,6 +8928,136 @@
       "status": "other"
     },
     {
+      "key": "c702|c203",
+      "prop": "c702",
+      "unit": "C203",
+      "at_risk": [],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7002 N Colton St C203 Spokane, WA 99208",
+      "unit_id": 1313,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2026-12-28",
+      "available_on": "2026-09-13",
+      "ready_on": "2026-09-13",
+      "target_date": "2027-01-17",
+      "next_move_in": null,
+      "rent": "1360.00",
+      "bed_bath": "2/2.00",
+      "sqft": 1140,
+      "region": "Spokane",
+      "pm": {
+        "projId": 239141,
+        "name": "Standard Unit Turn",
+        "status": "COMPLETE",
+        "done": 8,
+        "total": 8,
+        "first_appt": "2026-09-01",
+        "final_walk": "2026-09-09",
+        "final_walk_done": "2026-09-09",
+        "completed_date": "2026-09-15",
+        "due": "2026-08-25",
+        "next_task": null,
+        "tasks": [
+          {
+            "task": "Appfolio Estimate",
+            "cat": "estimate",
+            "done": true,
+            "date": null,
+            "who": "Dulce Salinas",
+            "completed": "2026-09-15",
+            "vendor": false
+          },
+          {
+            "task": "C - Paint",
+            "cat": "paint",
+            "done": true,
+            "date": "2026-09-01",
+            "who": "Brady Smith",
+            "completed": "2026-09-09",
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": true,
+            "date": "2026-09-03",
+            "who": "Brady Smith",
+            "completed": "2026-09-04",
+            "vendor": false
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": true,
+            "date": "2026-09-08",
+            "who": "U&K Properties LLC",
+            "completed": "2026-09-08",
+            "vendor": true
+          },
+          {
+            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
+            "cat": "other",
+            "done": true,
+            "date": null,
+            "who": null,
+            "completed": "2026-09-15",
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": true,
+            "date": "2026-09-09",
+            "who": "Matt Romme",
+            "completed": "2026-09-09",
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "c702-C203",
+        "labor": 0,
+        "materials": 509.59,
+        "total": 509.59,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": [
+          {
+            "d": "2026-09-04",
+            "amt": 155.5,
+            "cat": "Turn",
+            "ln": "smith",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-09-03",
+            "amt": 59.68,
+            "cat": "Turn",
+            "ln": "smith",
+            "src": "ramp"
+          },
+          {
+            "d": "2026-09-02",
+            "amt": 294.41,
+            "cat": "Turn",
+            "ln": "smith",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2026-09-09",
+      "stage": "Final Walk",
+      "stage_ord": 6,
+      "days_elapsed": 0,
+      "days_to_turn": -110,
+      "status": "complete"
+    },
+    {
       "key": "c702|c205",
       "prop": "c702",
       "unit": "C205",
@@ -9511,6 +9664,44 @@
       "status": "other"
     },
     {
+      "key": "c702|e306",
+      "prop": "c702",
+      "unit": "E306",
+      "at_risk": [],
+      "property_name": "c702",
+      "city": "Spokane",
+      "addr": "7004 N Colton St E306 Spokane, WA 99208",
+      "unit_id": 1362,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2027-01-07",
+      "available_on": "2027-01-27",
+      "ready_on": "2027-01-27",
+      "target_date": "2027-01-27",
+      "next_move_in": null,
+      "rent": "1565.00",
+      "bed_bath": "3/2.00",
+      "sqft": 1250,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "c702-E306",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": null,
+      "status": "notice"
+    },
+    {
       "key": "c702|f204",
       "prop": "c702",
       "unit": "F204",
@@ -9921,6 +10112,7 @@
         "laborEntries": [],
         "materialEntries": []
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 136,
@@ -10274,6 +10466,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 75,
@@ -10350,6 +10543,7 @@
         "laborEntries": [],
         "materialEntries": []
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 30,
@@ -10914,6 +11108,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 58,
@@ -13483,12 +13678,12 @@
       "addr": "507 N. Brower 4 Medical Lake, WA 99022",
       "unit_id": 336,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 119,
       "move_out": "2026-08-31",
-      "available_on": "2027-01-01",
-      "ready_on": "2027-01-01",
+      "available_on": "2026-12-25",
+      "ready_on": "2026-12-25",
       "target_date": "2026-09-20",
       "next_move_in": null,
       "rent": "1267.00",
@@ -13759,8 +13954,9 @@
         ]
       },
       "turn_end": "2025-08-25",
-      "stage": "Maintenance",
-      "stage_ord": 3,
+      "af_turn_end": "2026-12-28",
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -371,
       "status": "complete"
@@ -14842,7 +15038,7 @@
         "labor": 269.5,
         "materials": 1377.66,
         "total": 1647.16,
-        "estimate": 0,
+        "estimate": 4843.31,
         "laborEntries": [
           {
             "d": "2026-03-16",
@@ -15177,6 +15373,7 @@
         ]
       },
       "turn_end": "2025-08-22",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -15510,6 +15707,7 @@
         ]
       },
       "turn_end": "2025-08-15",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -16750,10 +16948,101 @@
         ]
       },
       "turn_end": "2025-06-24",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -514,
+      "status": "complete"
+    },
+    {
+      "key": "kn47|b207",
+      "prop": "kn47",
+      "unit": "B207",
+      "at_risk": [],
+      "property_name": "kn47 K2",
+      "city": "Kennewick",
+      "addr": "632 N Arthur Street B207 Kennewick, WA 99336",
+      "unit_id": 1022,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "No",
+      "vacant": true,
+      "days_vacant": 6,
+      "move_out": "2026-12-22",
+      "available_on": null,
+      "ready_on": null,
+      "target_date": "2027-01-11",
+      "next_move_in": null,
+      "rent": "1132.00",
+      "bed_bath": "1/1.00",
+      "sqft": 575,
+      "region": "Tri-Cities",
+      "pm": {
+        "projId": 230077,
+        "name": "Standard Unit Turn",
+        "status": "COMPLETE",
+        "done": 7,
+        "total": 7,
+        "first_appt": null,
+        "final_walk": null,
+        "final_walk_done": null,
+        "completed_date": null,
+        "due": "2026-08-11",
+        "next_task": null,
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "kn47-k2-B207",
+        "labor": 101.2,
+        "materials": 1301.42,
+        "total": 1402.62,
+        "estimate": 0,
+        "laborEntries": [
+          {
+            "d": "2026-02-12",
+            "emp": "Ryan G. Robson",
+            "hrs": 0.87,
+            "cost": 20.01,
+            "cat": "Turn"
+          },
+          {
+            "d": "2025-10-20",
+            "emp": "James Dunlap",
+            "hrs": 3.53,
+            "cost": 81.19,
+            "cat": "Turn"
+          }
+        ],
+        "materialEntries": [
+          {
+            "d": "2026-02-12",
+            "amt": 654.39,
+            "cat": "Turn",
+            "ln": "robson",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-12-05",
+            "amt": 297.03,
+            "cat": "Turn",
+            "ln": "robson",
+            "src": "ramp"
+          },
+          {
+            "d": "2025-10-28",
+            "amt": 350,
+            "cat": "Turn",
+            "ln": "montiel",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2025-12-11",
+      "stage": null,
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": -376,
       "status": "complete"
     },
     {
@@ -16941,6 +17230,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 70,
@@ -17525,6 +17815,7 @@
         ]
       },
       "turn_end": "2025-04-11",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -18054,6 +18345,7 @@
         ]
       },
       "turn_end": "2025-08-20",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -18551,6 +18843,7 @@
         ]
       },
       "turn_end": "2026-01-12",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -19354,6 +19647,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 116,
@@ -19582,6 +19876,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 28,
@@ -20254,6 +20549,7 @@
         ]
       },
       "turn_end": "2026-02-20",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -21531,6 +21827,44 @@
       "status": "other"
     },
     {
+      "key": "m221|21",
+      "prop": "m221",
+      "unit": "21",
+      "at_risk": [],
+      "property_name": "m221",
+      "city": "Spokane",
+      "addr": "1221 N Monroe St  - 21 Spokane, WA 99201",
+      "unit_id": 426,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2026-12-31",
+      "available_on": "2024-05-10",
+      "ready_on": "2024-05-10",
+      "target_date": "2027-01-20",
+      "next_move_in": null,
+      "rent": "1252.00",
+      "bed_bath": "2/1.00",
+      "sqft": 600,
+      "region": "Spokane",
+      "next_appt": null,
+      "cost": {
+        "code": "m221-21",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": null,
+      "status": "notice"
+    },
+    {
       "key": "m221|33",
       "prop": "m221",
       "unit": "33",
@@ -21992,6 +22326,67 @@
       "status": "complete"
     },
     {
+      "key": "m221|5",
+      "prop": "m221",
+      "unit": "5",
+      "at_risk": [],
+      "property_name": "m221",
+      "city": "Spokane",
+      "addr": "1221 N Monroe St  - 5 Spokane, WA 99201",
+      "unit_id": 425,
+      "unit_status": "Notice-Unrented",
+      "rent_ready": null,
+      "vacant": false,
+      "days_vacant": null,
+      "move_out": "2027-02-23",
+      "available_on": "2025-07-25",
+      "ready_on": "2025-07-25",
+      "target_date": "2027-03-15",
+      "next_move_in": null,
+      "rent": "1370.00",
+      "bed_bath": "2/1.00",
+      "sqft": 1049,
+      "region": "Spokane",
+      "pm": {
+        "projId": 160693,
+        "name": "Turn - 1221 N Monroe St - 5 UNIT 5",
+        "status": "COMPLETE",
+        "done": 5,
+        "total": 5,
+        "first_appt": "2025-04-02",
+        "final_walk": null,
+        "final_walk_done": "2025-04-06",
+        "completed_date": "2025-04-06",
+        "due": "2025-04-11",
+        "next_task": null,
+        "tasks": null
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "m221-5",
+        "labor": 0,
+        "materials": 77,
+        "total": 77,
+        "estimate": 0,
+        "laborEntries": [],
+        "materialEntries": [
+          {
+            "d": "2026-01-01",
+            "amt": 77,
+            "cat": "Turn",
+            "ln": "montiel",
+            "src": "ramp"
+          }
+        ]
+      },
+      "turn_end": "2025-04-06",
+      "stage": "Move-out",
+      "stage_ord": 0,
+      "days_elapsed": 0,
+      "days_to_turn": -688,
+      "status": "complete"
+    },
+    {
       "key": "m221|gd",
       "prop": "m221",
       "unit": "G-D",
@@ -22442,6 +22837,7 @@
         ]
       },
       "turn_end": "2025-10-07",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -22735,6 +23131,7 @@
         ]
       },
       "turn_end": "2025-10-13",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -23394,6 +23791,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 113,
@@ -23980,121 +24378,6 @@
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 153,
-      "days_to_turn": null,
-      "status": "ready"
-    },
-    {
-      "key": "o155|b5",
-      "prop": "o155",
-      "unit": "B5",
-      "at_risk": [],
-      "property_name": "o155-Oak",
-      "city": "Spokane",
-      "addr": "155 S Oak St B5 Spokane, WA 99201",
-      "unit_id": 1109,
-      "unit_status": "Vacant-Unrented",
-      "rent_ready": "Yes",
-      "vacant": true,
-      "days_vacant": 89,
-      "move_out": "2026-09-30",
-      "available_on": "2026-11-08",
-      "ready_on": "2026-11-08",
-      "target_date": "2026-10-20",
-      "next_move_in": null,
-      "rent": "1225.00",
-      "bed_bath": "2/1.00",
-      "sqft": 900,
-      "region": "Spokane",
-      "pm": {
-        "projId": 247583,
-        "name": "Standard Unit Turn",
-        "status": "ACTIVE",
-        "done": 0,
-        "total": 6,
-        "first_appt": "2027-01-05",
-        "final_walk": "2027-01-08",
-        "final_walk_done": null,
-        "completed_date": null,
-        "due": "2026-10-15",
-        "next_task": {
-          "date": "2026-10-08",
-          "task": "walkthrough"
-        },
-        "tasks": [
-          {
-            "task": "A - Initial walkthrough",
-            "cat": "walkthrough",
-            "done": false,
-            "date": "2026-10-08",
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "D - Maintenance",
-            "cat": "maintenance",
-            "done": false,
-            "date": "2027-01-05",
-            "who": "Ron Cramer",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "E - Carpet Cleaning",
-            "cat": "carpet",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "F - Cleaning",
-            "cat": "cleaning",
-            "done": false,
-            "date": null,
-            "who": null,
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Schedule Vendors",
-            "cat": "other",
-            "done": false,
-            "date": null,
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          },
-          {
-            "task": "Final Walkthrough",
-            "cat": "final-walk",
-            "done": false,
-            "date": "2027-01-08",
-            "who": "Matt Romme",
-            "completed": null,
-            "vendor": false
-          }
-        ]
-      },
-      "next_appt": {
-        "date": "2026-12-30",
-        "cat": "maintenance",
-        "who": "Ron Cramer",
-        "brief": "D - Maintenance"
-      },
-      "cost": {
-        "code": "o155-B5",
-        "labor": 0,
-        "materials": 0,
-        "total": 0,
-        "estimate": 0,
-        "laborEntries": [],
-        "materialEntries": []
-      },
-      "stage": "Ready",
-      "stage_ord": 7,
-      "days_elapsed": 89,
       "days_to_turn": null,
       "status": "ready"
     },
@@ -24822,11 +25105,150 @@
         "materialEntries": []
       },
       "turn_end": "2025-06-18",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -483,
       "status": "complete"
+    },
+    {
+      "key": "p705|06",
+      "prop": "p705",
+      "unit": "06",
+      "at_risk": [],
+      "property_name": "p705",
+      "city": "Spokane Valley",
+      "addr": "2715 N Pines Rd - 06 Spokane Valley, WA 99206",
+      "unit_id": 222,
+      "unit_status": "Vacant-Unrented",
+      "rent_ready": "Yes",
+      "vacant": true,
+      "days_vacant": 89,
+      "move_out": "2026-09-30",
+      "available_on": "2026-12-28",
+      "ready_on": "2026-12-28",
+      "target_date": "2026-10-20",
+      "next_move_in": null,
+      "rent": "1315.00",
+      "bed_bath": "2/1.00",
+      "sqft": 840,
+      "region": "Spokane",
+      "pm": {
+        "projId": 242070,
+        "name": "Standard Unit Turn",
+        "status": "ACTIVE",
+        "done": 1,
+        "total": 9,
+        "first_appt": "2026-12-01",
+        "final_walk": "2026-12-09",
+        "final_walk_done": null,
+        "completed_date": "2026-09-22",
+        "due": "2026-10-15",
+        "next_task": {
+          "date": "2026-12-01",
+          "task": "maintenance"
+        },
+        "tasks": [
+          {
+            "task": "A - Initial walkthrough",
+            "cat": "walkthrough",
+            "done": true,
+            "date": "2026-09-22",
+            "who": "Matt Romme",
+            "completed": "2026-09-22",
+            "vendor": false
+          },
+          {
+            "task": "Appfolio Estimate",
+            "cat": "estimate",
+            "done": false,
+            "date": null,
+            "who": "Dulce Salinas",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "C - Paint",
+            "cat": "paint",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "D - Maintenance",
+            "cat": "maintenance",
+            "done": false,
+            "date": "2026-12-01",
+            "who": "Micheal Magoon",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "E - Carpet Cleaning",
+            "cat": "carpet",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "F - Cleaning",
+            "cat": "cleaning",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "G - Verify Mailbox Lockbox & Mailbox Keys",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": null,
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Schedule Vendors",
+            "cat": "other",
+            "done": false,
+            "date": null,
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          },
+          {
+            "task": "Final Walkthrough",
+            "cat": "final-walk",
+            "done": false,
+            "date": "2026-12-09",
+            "who": "Matt Romme",
+            "completed": null,
+            "vendor": false
+          }
+        ]
+      },
+      "next_appt": null,
+      "cost": {
+        "code": "p705-06",
+        "labor": 0,
+        "materials": 0,
+        "total": 0,
+        "estimate": 2024.08,
+        "laborEntries": [],
+        "materialEntries": []
+      },
+      "af_turn_end": "2026-12-28",
+      "stage": "Ready",
+      "stage_ord": 7,
+      "days_elapsed": 89,
+      "days_to_turn": null,
+      "status": "ready"
     },
     {
       "key": "p705|11",
@@ -24837,7 +25259,7 @@
       "city": "Spokane Valley",
       "addr": "2705 N Pines Rd - 11 Spokane Valley, WA 99206",
       "unit_id": 227,
-      "unit_status": "Vacant-Unrented",
+      "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 119,
@@ -24845,7 +25267,7 @@
       "available_on": "2026-10-09",
       "ready_on": "2026-10-09",
       "target_date": "2026-09-20",
-      "next_move_in": null,
+      "next_move_in": "2027-01-10",
       "rent": "1295.00",
       "bed_bath": "2/1.00",
       "sqft": 840,
@@ -27800,6 +28222,7 @@
         ]
       },
       "turn_end": "2026-04-26",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -28167,6 +28590,7 @@
         ]
       },
       "turn_end": "2025-08-29",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -28459,6 +28883,7 @@
         ]
       },
       "turn_end": "2025-12-23",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -28527,6 +28952,7 @@
         ]
       },
       "turn_end": "2025-05-15",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -30063,6 +30489,7 @@
         "laborEntries": [],
         "materialEntries": []
       },
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 58,
@@ -30453,6 +30880,7 @@
         ]
       },
       "turn_end": "2025-09-30",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -32041,6 +32469,7 @@
         ]
       },
       "turn_end": "2025-09-13",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -33130,6 +33559,7 @@
         ]
       },
       "turn_end": "2025-05-12",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -33175,11 +33605,18 @@
       "next_appt": null,
       "cost": {
         "code": "rl16-D21",
-        "labor": 75.5,
+        "labor": 88.14,
         "materials": 2113.68,
-        "total": 2189.18,
+        "total": 2201.82,
         "estimate": 0,
         "laborEntries": [
+          {
+            "d": "2026-12-28",
+            "emp": "Jared Miller",
+            "hrs": 0.45,
+            "cost": 12.64,
+            "cat": "Turn"
+          },
           {
             "d": "2025-06-26",
             "emp": "Micheal N. Magoon",
@@ -33440,7 +33877,7 @@
       "city": "Richland",
       "addr": "2153 Stevens Drive #16 Richland, WA 99354",
       "unit_id": 770,
-      "unit_status": "Vacant-Unrented",
+      "unit_status": "Vacant-Rented",
       "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 211,
@@ -33448,7 +33885,7 @@
       "available_on": "2026-12-22",
       "ready_on": "2026-12-22",
       "target_date": "2026-06-20",
-      "next_move_in": null,
+      "next_move_in": "2027-03-01",
       "rent": "850.00",
       "bed_bath": "0/1.00",
       "sqft": 260,
@@ -35080,6 +35517,7 @@
         ]
       },
       "turn_end": "2026-10-05",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -35887,6 +36325,7 @@
         ]
       },
       "turn_end": "2025-10-07",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -36900,6 +37339,7 @@
         ],
         "materialEntries": []
       },
+      "af_turn_end": "2026-12-27",
       "stage": "Walkthrough",
       "stage_ord": 1,
       "days_elapsed": null,
@@ -39044,6 +39484,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-12",
       "stage": "Walkthrough",
       "stage_ord": 1,
       "days_elapsed": null,
@@ -39527,6 +39968,7 @@
           }
         ]
       },
+      "af_turn_end": "2026-12-12",
       "stage": "Paint",
       "stage_ord": 2,
       "days_elapsed": null,
@@ -42361,6 +42803,7 @@
         ]
       },
       "turn_end": "2026-04-08",
+      "af_turn_end": "2026-12-28",
       "stage": "Ready",
       "stage_ord": 7,
       "days_elapsed": 0,
@@ -43482,12 +43925,12 @@
       "addr": "1117 W 5th Ave - 7 Spokane, WA 9204",
       "unit_id": 448,
       "unit_status": "Vacant-Unrented",
-      "rent_ready": "No",
+      "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 101,
       "move_out": "2026-09-18",
-      "available_on": "2026-12-30",
-      "ready_on": "2026-12-30",
+      "available_on": "2026-12-28",
+      "ready_on": "2026-12-28",
       "target_date": "2026-10-08",
       "next_move_in": null,
       "rent": "925.00",
@@ -43619,8 +44062,8 @@
       },
       "turn_end": "2026-01-28",
       "af_turn_end": "2026-10-27",
-      "stage": "Maintenance",
-      "stage_ord": 3,
+      "stage": "Ready",
+      "stage_ord": 7,
       "days_elapsed": 0,
       "days_to_turn": -233,
       "status": "complete"
