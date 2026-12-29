@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-28T23:59:17.509Z",
+  "fetched_at": "2026-12-29T06:55:35.186Z",
   "summary": {
     "as_of": "2026-12-28",
     "units": 247,
@@ -9,7 +9,7 @@
     "notice": 11,
     "at_risk": 20,
     "unscheduled": 20,
-    "accruing": 7834.48,
+    "accruing": 8313.03,
     "avg_days_open": 61,
     "revenue_at_risk": 960.47
   },
@@ -84,11 +84,18 @@
       "cost": {
         "code": "c702-E203",
         "labor": 0,
-        "materials": 227.09,
-        "total": 227.09,
+        "materials": 705.64,
+        "total": 705.64,
         "estimate": 3592.72,
         "laborEntries": [],
         "materialEntries": [
+          {
+            "d": "2026-12-28",
+            "amt": 478.55,
+            "cat": "Turn",
+            "ln": "smith",
+            "src": "ramp"
+          },
           {
             "d": "2026-12-01",
             "amt": 227.09,
@@ -33877,7 +33884,7 @@
       "city": "Richland",
       "addr": "2153 Stevens Drive #16 Richland, WA 99354",
       "unit_id": 770,
-      "unit_status": "Vacant-Rented",
+      "unit_status": "Vacant-Unrented",
       "rent_ready": "Yes",
       "vacant": true,
       "days_vacant": 211,
@@ -33885,7 +33892,7 @@
       "available_on": "2026-12-22",
       "ready_on": "2026-12-22",
       "target_date": "2026-06-20",
-      "next_move_in": "2027-03-01",
+      "next_move_in": null,
       "rent": "850.00",
       "bed_bath": "0/1.00",
       "sqft": 260,
@@ -34385,7 +34392,7 @@
       "city": "Richland",
       "addr": "2153 Stevens Drive #20 Richland, WA 99354",
       "unit_id": 774,
-      "unit_status": "Notice-Unrented",
+      "unit_status": "Notice-Rented",
       "rent_ready": null,
       "vacant": false,
       "days_vacant": null,
@@ -34393,7 +34400,7 @@
       "available_on": "2027-02-20",
       "ready_on": "2027-02-20",
       "target_date": "2027-02-20",
-      "next_move_in": null,
+      "next_move_in": "2027-03-01",
       "rent": "850.00",
       "bed_bath": "0/1.00",
       "sqft": 260,
