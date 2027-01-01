@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:57:47.380Z",
+  "fetched_at": "2027-01-01T00:14:24.317Z",
   "units": {
     "2": {
       "moveOut": "2026-07-31",
@@ -603,6 +603,13 @@
       "unit": "13",
       "city": "Spokane Valley"
     },
+    "809": {
+      "moveOut": "2026-12-16",
+      "status": "Vacant-Rented",
+      "prop": "tc34",
+      "unit": "A104",
+      "city": "Tacoma"
+    },
     "860": {
       "moveOut": "2026-08-31",
       "status": "Vacant-Unrented",
@@ -666,6 +673,13 @@
       "unit": "G201",
       "city": "Kennewick"
     },
+    "922": {
+      "moveOut": "2026-12-31",
+      "status": "Notice-Unrented",
+      "prop": "kn47 K1",
+      "unit": "H104",
+      "city": "Kennewick"
+    },
     "930": {
       "moveOut": "2026-08-25",
       "status": "Vacant-Unrented",
@@ -692,13 +706,6 @@
       "status": "Vacant-Unrented",
       "prop": "kn47 K1",
       "unit": "J201",
-      "city": "Kennewick"
-    },
-    "974": {
-      "moveOut": "2027-02-20",
-      "status": "Notice-Unrented",
-      "prop": "kn47 K1",
-      "unit": "L207",
       "city": "Kennewick"
     },
     "985": {
@@ -2817,6 +2824,34 @@
       "city": "Spokane",
       "from": null,
       "was_status": "Vacant-Rented"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "moveout_new",
+      "unit_id": "809",
+      "prop": "tc34",
+      "unit": "A104",
+      "city": "Tacoma",
+      "to": "2026-12-16"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "moveout_new",
+      "unit_id": "922",
+      "prop": "kn47 K1",
+      "unit": "H104",
+      "city": "Kennewick",
+      "to": "2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "moveout_removed",
+      "unit_id": "974",
+      "prop": "kn47 K1",
+      "unit": "L207",
+      "city": "Kennewick",
+      "from": "2027-02-20",
+      "was_status": "Notice-Unrented"
     }
   ]
 }
